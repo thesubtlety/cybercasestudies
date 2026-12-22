@@ -7,7 +7,14 @@ body :is(.folio,main) {width:var(--wide);margin-inline:auto}
 body main {padding-bottom:0}
 body .resume:not([hidden]) {margin:24px 0}
 .end {display:flex;gap:12px 26px;flex-wrap:wrap;font-size:.86rem;border-top:1px solid var(--rule);padding:24px 0 54px}
-.end a:last-child {margin-left:auto}
+.end-start {margin-left:auto}
+.end p {flex-basis:100%;margin-top:5px;font-size:.81rem;line-height:1.7;color:var(--muted);text-wrap:pretty}
+.end p a {color:inherit;text-decoration:underline;text-underline-offset:.2em}
+.end p a:last-child {white-space:nowrap}
+.end p a:hover {color:var(--blue)}
+.featured-part {grid-column:1/-1;border-top:1px solid var(--rule);padding-top:19px;display:flex;align-items:baseline;gap:6px 3.2vw;flex-wrap:wrap}
+.featured-part h3 {font:italic 500 25px/1.2 var(--serif);letter-spacing:-.02em}
+.featured-part p {flex:1 1 36ch;color:#465461;font-size:.95rem;text-wrap:pretty}
 .credit {display:block;font:560 .86rem/1.55 var(--sans);color:var(--blue);letter-spacing:-.012em}
 .credit span {margin:0 3px;color:var(--muted)}
 .credit .favicon {width:17px;height:17px;margin-right:.56em;vertical-align:-.23em}
@@ -31,7 +38,7 @@ body .resume:not([hidden]) {margin:24px 0}
 .folio nav {display:flex;gap:clamp(24px,3.8vw,60px)}
 .folio nav a {color:inherit}
 .spread {display:grid;grid-template-columns:2.08fr 1fr;gap:clamp(32px,3.35vw,52px);padding:34px 0 40px}
-.lead-story img {width:100%;height:auto;aspect-ratio:2.21;object-fit:cover;display:block;margin-bottom:25px}
+.lead-story .story > img {width:100%;height:auto;aspect-ratio:2.21;object-fit:cover;display:block;margin-bottom:25px}
 .lead-story .story h1 {font-size:clamp(43px,4.2vw,68px);font-weight:500;line-height:1.01;margin:12px 0 10px;letter-spacing:-.048em;text-wrap:balance}
 .lead-story .story p {font:400 clamp(20px,1.67vw,24px)/1.32 var(--serif);max-width:62ch;color:var(--ink);letter-spacing:-.009em}
 .story-more {color:var(--blue);display:inline-block;margin-top:18px;font-size:.97rem;font-weight:560}
@@ -61,13 +68,13 @@ body .resume:not([hidden]) {margin:24px 0}
  .side-stories {border:0;padding:0;margin-top:38px}
  .side-stories h2 {font-size:25px}
  .lead-story .story h1 {font-size:clamp(36px,7vw,46px)}
- .lead-story img {margin-bottom:19px;aspect-ratio:1.82}
+ .lead-story .story > img {margin-bottom:19px;aspect-ratio:1.82}
  .lead-story .story p {font-size:20px}
  .more>div .story+.story {margin-top:25px}
  .more h2,.path-strip h2 {font-size:24px}
  .path-strip>a,.more header a {font-size:13px}
  .path-strip>div a {font-size:21px}
- .end a:last-child {margin-left:0}
+ .end-start {margin-left:0}
 }
 @media(max-width:560px){
  .path-strip>div {grid-template-columns:1fr;gap:0}

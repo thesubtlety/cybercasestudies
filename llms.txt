@@ -58,6 +58,7 @@
 - [Remote access at the British Library](https://www.thesubtlety.com/cybercasestudies/cases/british-library/index.md) · British Library, 2023 incident
 - [Tracking student Chromebooks in Centralia](https://www.thesubtlety.com/cybercasestudies/cases/centralia/index.md) · Centralia School District, 2025–2026
 - [An audit of patient chart access at CHEO](https://www.thesubtlety.com/cybercasestudies/cases/cheo-audit/index.md) · Children’s Hospital of Eastern Ontario, 2024–25
+- [Two servers in CISA’s three-month exercise](https://www.thesubtlety.com/cybercasestudies/cases/cisa-prompt/index.md) · CISA · Business systems, 2022 exercise
 - [CISA’s detection exercise at a critical infrastructure operator](https://www.thesubtlety.com/cybercasestudies/cases/cisa/index.md) · CISA · Critical infrastructure, 2024 report
 - [The missing investigation in CISA’s SILENTSHIELD exercise](https://www.thesubtlety.com/cybercasestudies/cases/silent/index.md) · CISA · SILENTSHIELD, 2023
 - [Sunderland’s precautionary shutdown during WannaCry](https://www.thesubtlety.com/cybercasestudies/cases/sunderland/index.md) · City Hospitals Sunderland, 2017
@@ -68,12 +69,14 @@
 - [Cloudflare support tickets exposed through Drift](https://www.thesubtlety.com/cybercasestudies/cases/drift-access/index.md) · Cloudflare, 2025
 - [Cloudflare’s firewall outage and restart](https://www.thesubtlety.com/cybercasestudies/cases/firewall-return/index.md) · Cloudflare, 2019
 - [Heartbleed and Cloudflare’s certificate replacements](https://www.thesubtlety.com/cybercasestudies/cases/heartbleed/index.md) · Cloudflare, 2014
+- [How two bank branches checked the same visitors](https://www.thesubtlety.com/cybercasestudies/cases/branch-check/index.md) · Coalfire, 2020 interview
 - [Coinbase’s investigation of two Firefox vulnerabilities](https://www.thesubtlety.com/cybercasestudies/cases/coinbase/index.md) · Coinbase, 2019
 - [Colonial Pipeline’s shutdown and restart](https://www.thesubtlety.com/cybercasestudies/cases/colonial/index.md) · Colonial Pipeline, 2021
 - [Retesting a bank’s ransomware defenses](https://www.thesubtlety.com/cybercasestudies/cases/bank-retest/index.md) · Commercial bank, 2026 report
 - [Unauthorized ScreenConnect installations on managed computers](https://www.thesubtlety.com/cybercasestudies/cases/screenconnect/index.md) · ConnectWise, 2026
 - [Coretelligent’s staged return to remote support](https://www.thesubtlety.com/cybercasestudies/cases/coretelligent/index.md) · Coretelligent, 2021
 - [CrowdStrike’s Falcon update and rollback](https://www.thesubtlety.com/cybercasestudies/cases/falcon/index.md) · CrowdStrike, 2024
+- [Tinker’s week inside a marketing department](https://www.thesubtlety.com/cybercasestudies/cases/tinker/index.md) · Darknet Diaries, 2019 interview
 - [Equifax’s credit dispute portal](https://www.thesubtlety.com/cybercasestudies/cases/equifax/index.md) · Equifax, 2017 incident
 - [Facebook’s investigation of the View As breach](https://www.thesubtlety.com/cybercasestudies/cases/facebook/index.md) · Facebook, 2018
 - [Retesting alerts on a file sharing portal](https://www.thesubtlety.com/cybercasestudies/cases/portal-retest/index.md) · File sharing portal, 2020
@@ -101,6 +104,7 @@
 - [Kinsta’s response to the PHP2Shell vulnerabilities](https://www.thesubtlety.com/cybercasestudies/cases/kinsta/index.md) · Kinsta, 2026
 - [How employees reported simulated phishing](https://www.thesubtlety.com/cybercasestudies/cases/workplace-phishing/index.md) · Lain, Kostiainen & Čapkun, 2019–2020 study
 - [Reconciling the Library of Congress device inventory](https://www.thesubtlety.com/cybercasestudies/cases/library-devices/index.md) · Library of Congress, 2023–2025
+- [Do warning banners shorten an intrusion?](https://www.thesubtlety.com/cybercasestudies/cases/warning-banners/index.md) · Maimon and colleagues, 2014 and 2020 studies
 - [MapRoulette’s review of exposed user data](https://www.thesubtlety.com/cybercasestudies/cases/maproulette/index.md) · MapRoulette, 2026
 - [Administrator access after Marriott bought Starwood](https://www.thesubtlety.com/cybercasestudies/cases/starwood/index.md) · Marriott, 2016–2018
 - [Mercari’s passkey rollout and account recovery](https://www.thesubtlety.com/cybercasestudies/cases/mercari/index.md) · Mercari, 2022–2026
