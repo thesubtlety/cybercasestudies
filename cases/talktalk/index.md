@@ -1,0 +1,51 @@
+# TalkTalk’s breach disclosure and the Tiscali acquisition
+
+TalkTalk / Customer data / Board and regulator / 2015–2016
+
+[Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/talktalk/)
+
+TalkTalk supplied phone and broadband services to households across the UK. In October 2015 it had to decide what to tell customers who might soon get a call from someone pretending to be their provider. [House of Commons · Inquiry](https://publications.parliament.uk/pa/cm201617/cmselect/cmcumeds/148/148.pdf#page=6) · [Dido Harding · Commons evidence](https://committees.parliament.uk/oralevidence/5154/html/)
+
+On Wednesday afternoon, October 21, 2015, TalkTalk’s chief executive, Dido Harding, spoke with her directors about an attack on the company’s website. TalkTalk took the consumer site offline. A demand for ransom arrived in Harding’s personal inbox. [House of Commons · Inquiry](https://publications.parliament.uk/pa/cm201617/cmselect/cmcumeds/148/148.pdf#page=6) · [Dido Harding · Commons evidence](https://committees.parliament.uk/oralevidence/5154/html/)
+
+The team spent the next 18 hours trying to work out what had been taken. By Thursday morning Harding thought the answer was still days away. She could already offer customers free credit monitoring and warn them about scam calls. [Dido Harding · Commons evidence](https://committees.parliament.uk/oralevidence/5154/html/)
+
+Then came a reason to wait. “The advice we received that Thursday afternoon from the Metropolitan Police was not to tell our customers,” Harding told a House of Commons committee. The police, she said, wanted to catch the people responsible. [Dido Harding · Commons evidence](https://committees.parliament.uk/oralevidence/5154/html/)
+
+Discussions with the police ran into the early evening. TalkTalk’s board decided to warn all four million customers that day. It took two weeks to establish how many had been affected. [House of Commons · Inquiry](https://publications.parliament.uk/pa/cm201617/cmselect/cmcumeds/148/148.pdf#page=6) · [Dido Harding · Commons evidence](https://committees.parliament.uk/oralevidence/5154/html/)
+
+The UK Information Commissioner’s Office traced the access to three web pages TalkTalk inherited when it bought Tiscali’s UK operations in 2009. The pages still connected to a customer database that came with the deal. [ICO · Findings](https://www.wired-gov.net/wg/news.nsf/articles/TalkTalk%2Bgets%2Brecord%2B400000%2Bfine%2Bfor%2Bfailing%2Bto%2Bprevent%2BOctober%2B2015%2Battack%2B06102016131000)
+
+The regulator found that TalkTalk’s scans had missed the pages. The company was “unaware the vulnerable pages existed” and didn’t know the database software was out of support. [ICO · Findings](https://www.wired-gov.net/wg/news.nsf/articles/TalkTalk%2Bgets%2Brecord%2B400000%2Bfine%2Bfor%2Bfailing%2Bto%2Bprevent%2BOctober%2B2015%2Battack%2B06102016131000)
+
+The supplier had a fix for the flaw. The regulator found that it would have prevented the access seen in October. Before anyone at TalkTalk could consider applying it, they would have had to know that the pages and the database behind them were still in use. [ICO · Findings](https://www.wired-gov.net/wg/news.nsf/articles/TalkTalk%2Bgets%2Brecord%2B400000%2Bfine%2Bfor%2Bfailing%2Bto%2Bprevent%2BOctober%2B2015%2Battack%2B06102016131000)
+
+The investigators also found two earlier attacks, one in July and another in September, that TalkTalk had missed. For the October 15–21 attack, they confirmed access to personal data for 156,959 customers. In 15,656 of those cases the intruder also had access to bank details. [ICO · Findings](https://www.wired-gov.net/wg/news.nsf/articles/TalkTalk%2Bgets%2Brecord%2B400000%2Bfine%2Bfor%2Bfailing%2Bto%2Bprevent%2BOctober%2B2015%2Battack%2B06102016131000)
+
+## Read alongside
+
+[Equifax’s credit dispute portal](https://www.thesubtlety.com/cybercasestudies/cases/equifax/)
+
+Equifax expected to replace its dispute portal. An audit raised a concern about how much of the network the old portal could reach.
+
+[Public employee records on New York’s Power Apps portals](https://www.thesubtlety.com/cybercasestudies/cases/power-apps/)
+
+UpGuard went back to a portal after the owner forwarded a warning and checked whether the records were still public.
+
+## Compare decisions
+
+- [Inherited settings →](https://www.thesubtlety.com/cybercasestudies/decisions/inherited-settings/)
+
+## Source notes
+
+- House of Commons · Inquiry · [Cyber Security: Protection of Personal Data Online](https://publications.parliament.uk/pa/cm201617/cmselect/cmcumeds/148/148.pdf#page=6)
+
+  House of Commons Culture, Media and Sport Committee, HC 148, June 2016, paragraphs 1 and 11–12 on the shutdown and timing of the count. Paragraphs 32–33 address the advice Harding described and the board’s decision. If the PDF is restricted, search the UK Parliament archive for HC 148, session 2016–17, paragraphs 1 and 12.
+
+- ICO · Findings · [TalkTalk gets record £400,000 fine for failing to prevent October 2015 attack](https://www.wired-gov.net/wg/news.nsf/articles/TalkTalk%2Bgets%2Brecord%2B400000%2Bfine%2Bfor%2Bfailing%2Bto%2Bprevent%2BOctober%2B2015%2Battack%2B06102016131000)
+
+  Information Commissioner’s Office, October 2016, reproduced by WiredGov. See the customer counts before Elizabeth Denham’s first statement and the paragraphs after it on Tiscali, the pages, software support and earlier attacks.
+
+- Dido Harding · Commons evidence · [Cyber security and the protection of personal data online · Oral evidence of Dido Harding](https://committees.parliament.uk/oralevidence/5154/html/)
+
+  House of Commons Culture, Media and Sport Committee, HC 587, December 15, 2015. Questions 104–105 cover the demand, timing, possible help and police advice as Harding recalled it. Question 145 gives the size of the warning. If the transcript is unavailable, look up HC 587, December 15, 2015, Q104–105 and Q145. The inquiry report, paragraphs 32–33, also discusses the police advice.

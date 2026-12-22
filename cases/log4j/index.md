@@ -1,0 +1,38 @@
+# Cloudflare’s search for Log4j
+
+Cloudflare / Infrastructure / Service operator / 2021
+
+[Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/log4j/)
+
+In December 2021 Cloudflare had two jobs. It could filter traffic on its way to customers’ websites, and it had to check the software it ran for its own staff and services. [Cloudflare · December 2021](https://blog.cloudflare.com/how-cloudflare-security-responded-to-log4j2-vulnerability/)
+
+At 16:57 UTC on December 9, a researcher reported a possible flaw in Log4j, software Java applications use to record events. The report named one website, the one Cloudflare ran for developers. [Cloudflare · December 2021](https://blog.cloudflare.com/how-cloudflare-security-responded-to-log4j2-vulnerability/)
+
+The security team began asking a much larger question. In the team’s words, “where are all the places that the vulnerable software is actually running?” [Cloudflare · December 2021](https://blog.cloudflare.com/how-cloudflare-security-responded-to-log4j2-vulnerability/)
+
+Cloudflare was already working on protection for its customers. At 09:56 UTC on December 10, the company put its first web firewall rule into service. A request blocked at the edge would tell the engineers very little about which applications inside the company needed repair. [Cloudflare · December 2021](https://blog.cloudflare.com/how-cloudflare-security-responded-to-log4j2-vulnerability/)
+
+Four minutes later Cloudflare opened an engineering incident. The engineers kept the company’s code in a central set of repositories. They used those to list the Java applications they ran, then checked which version of Log4j each application included. [Cloudflare · December 2021](https://blog.cloudflare.com/how-cloudflare-security-responded-to-log4j2-vulnerability/)
+
+Three services had vulnerable versions. At 10:33 the team deployed a patch for Logstash. The restart of Elasticsearch took fifteen minutes, from 10:50 to 11:05. At 11:45 the team finished patching Bitbucket. [Cloudflare · December 2021](https://blog.cloudflare.com/how-cloudflare-security-responded-to-log4j2-vulnerability/)
+
+Nearly ten hours later, at 21:22, Cloudflare closed the report that had named the developer site. The team had been unable to reproduce the problem there. [Cloudflare · December 2021](https://blog.cloudflare.com/how-cloudflare-security-responded-to-log4j2-vulnerability/)
+
+Background [Log4Shell on Wikipedia](https://en.wikipedia.org/wiki/Log4Shell)
+
+## Read alongside
+
+[OpenSSL’s 2022 severity downgrade](https://www.thesubtlety.com/cybercasestudies/cases/openssl/)
+
+OpenSSL revised a critical rating after organizations tested the vulnerability on platforms they used.
+
+## Compare decisions
+
+- [Asset discovery and visibility →](https://www.thesubtlety.com/cybercasestudies/decisions/asset-discovery/)
+- [Urgent patching →](https://www.thesubtlety.com/cybercasestudies/decisions/emergency-work/)
+
+## Source notes
+
+- Cloudflare · December 2021 · [How Cloudflare security responded to Log4j 2 vulnerability](https://blog.cloudflare.com/how-cloudflare-security-responded-to-log4j2-vulnerability/)
+
+  Timeline, December 9 at 16:57 UTC through December 10 at 21:22. Under “Addressing internal impact” the team describes its inventory and names the three services.

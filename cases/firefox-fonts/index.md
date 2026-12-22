@@ -1,0 +1,51 @@
+# Isolating font rendering in Firefox
+
+Mozilla / Browser security / Browser engineers / 2020–21
+
+[Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/firefox-fonts/)
+
+When Firefox displays a page, some fonts need extra work to turn a string of characters into the right shapes. Mozilla relied on a small library called Graphite to do that work. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/)
+
+Mozilla engineer Nathan Froyd described a gap in Firefox’s protection. The browser could already keep websites apart. That still left a page exposed to a mistake in the software drawing its own letters. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/)
+
+Firefox already ran audio and video software in a separate process. Doing the same for Graphite would mean reserving more memory for one tiny library. As Froyd put it, “It’s too small to put in its own process.” Rewriting it would leave Mozilla responsible for maintaining specialized font software. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/) · [Mozilla · Firefox 95](https://hacks.mozilla.org/2021/12/webassembly-and-back-again-fine-grained-sandboxing-in-firefox-95/)
+
+The engineers kept Graphite and changed what it could reach. Working with university researchers, they gave it a small, isolated space inside Firefox called a sandbox. Firefox checked what came back before using it. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/)
+
+Froyd gave an example of what that check involved. A library might return a number that was supposed to fall within a particular range. The browser now had to check the number itself, even though its own developers had chosen the library and knew exactly what it was supposed to return. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/)
+
+In 2020, Shravan Narayan and his colleagues reported that Firefox was already using their sandbox for Graphite. The team had also tested it with other libraries. [USENIX · Study](https://www.usenix.org/conference/usenixsecurity20/presentation/narayan)
+
+## Firefox 95
+
+In December 2021, Mozilla’s Bobby Holley described what reached users. The first version had gone to Mac and Linux. Firefox 95 brought the protection for Graphite to all supported desktop and mobile platforms. [Mozilla · Firefox 95](https://hacks.mozilla.org/2021/12/webassembly-and-back-again-fine-grained-sandboxing-in-firefox-95/)
+
+Holley named five components in the announcement. A footnote put three in Firefox 95, including Graphite. The other two were scheduled for the next release. [Mozilla · Firefox 95](https://hacks.mozilla.org/2021/12/webassembly-and-back-again-fine-grained-sandboxing-in-firefox-95/)
+
+## Read alongside
+
+[Ubuntu’s fixes for four printing vulnerabilities](https://www.thesubtlety.com/cybercasestudies/cases/ubuntu-print/)
+
+Ubuntu’s engineers weighed a change to the default printing settings against the work it would leave to administrators.
+
+[Using Apple’s Lockdown Mode on a hiking trip](https://www.thesubtlety.com/cybercasestudies/cases/lockdown-map/)
+
+On a hiking trip, a researcher saw a map disappear and had to decide whether to relax the protection on his phone.
+
+## Compare decisions
+
+- [Attack surface →](https://www.thesubtlety.com/cybercasestudies/decisions/attack-surface/)
+
+## Source notes
+
+- Mozilla · Design · [Securing Firefox with WebAssembly](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/)
+
+  Nathan Froyd, February 25, 2020. Opening discussion of processes and rewrites, “A new approach” and the explanation of checks on returned values.
+
+- USENIX · Study · [Retrofitting Fine Grain Isolation in the Firefox Renderer](https://www.usenix.org/conference/usenixsecurity20/presentation/narayan)
+
+  Shravan Narayan and colleagues, USENIX Security 2020. The abstract separates the evaluation of several libraries from production use in Firefox.
+
+- Mozilla · Firefox 95 · [WebAssembly and Back Again: Fine-Grained Sandboxing in Firefox 95](https://hacks.mozilla.org/2021/12/webassembly-and-back-again-fine-grained-sandboxing-in-firefox-95/)
+
+  Bobby Holley, December 6, 2021. Opening rollout summary, discussion of process costs and footnote 1 on Firefox 95 and 96.

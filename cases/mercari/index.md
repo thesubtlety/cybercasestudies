@@ -1,0 +1,53 @@
+# Mercari’s passkey rollout and account recovery
+
+Mercari / Account security / Product managers / 2022–2026
+
+[Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/mercari/)
+
+A single Mercari account could give a customer access to both a marketplace and a payment service. For customers signing in with a password, a one-time code sent by text gave Mercari another way to check who was there. [Mercari interview](https://careers.mercari.com/en/mercan/articles/52225/) · [Tatsuya Karino · 2025](https://engineering.mercari.com/en/blog/entry/20251106-mercari-phishing-resistant-accounts-with-passkey/)
+
+After phishing incidents in 2022, Mercari’s product managers took another look at the codes. Keisuke Tanaka recalled that even with them, his team couldn’t stop every scam. [Mercari interview](https://careers.mercari.com/en/mercan/articles/52225/)
+
+Tanaka told management that sending those codes cost several hundred million yen a year. Then he asked them to consider a hypothetical loss. If Mercari reimbursed customers ¥100 million after a phishing campaign, he estimated it would take roughly ¥1 billion in merchandise sales to earn that money back. [Mercari interview](https://careers.mercari.com/en/mercan/articles/52225/)
+
+The team chose passkeys, which let customers sign in by unlocking a device. Kotaro Oi recalled how the team set a target of ten million registrations. Mercari had about twenty million monthly users. The team hoped that protecting half of them would make Mercari a less attractive target. [Mercari interview](https://careers.mercari.com/en/mercan/articles/52225/)
+
+When the team set that goal, about two million people had registered. At the pace of 200,000 to 300,000 new registrations a month, Oi expected it to take three years. His team wanted to get there in one. [Mercari interview](https://careers.mercari.com/en/mercan/articles/52225/)
+
+## A change of phone
+
+By March 3, 2025, more than ten million people had registered. In June, Tanaka explained why Mercari still wanted people to be able to use the app without a passkey. A customer who switched phones could get locked out. Without another way to sign in, Mercari engineer Tatsuya Karino wrote, a customer could wait “days or even weeks” for help. [Mercari interview](https://careers.mercari.com/en/mercan/articles/52225/) · [Tatsuya Karino · 2025](https://engineering.mercari.com/en/blog/entry/20251106-mercari-phishing-resistant-accounts-with-passkey/)
+
+Registering a passkey had changed the kind of account the customer held. The old password and text code stopped working. Mercari also ruled out a sign-in link by email because someone could be tricked into handing it over. For a customer who lost the passkey, that left a person at the support desk to verify their identity. [Tatsuya Karino · 2025](https://engineering.mercari.com/en/blog/entry/20251106-mercari-phishing-resistant-accounts-with-passkey/)
+
+Mercari gave customers a way to prove their identity with Japan’s My Number card and register a replacement passkey themselves. By September it counted 10.9 million passkey accounts. Passkeys accounted for 31.6% of sign-ins. [Tatsuya Karino · 2025](https://engineering.mercari.com/en/blog/entry/20251106-mercari-phishing-resistant-accounts-with-passkey/)
+
+## July 2026
+
+In July 2026 Karino reported that financial losses from large-scale phishing were “effectively zero” where Mercari required passkeys. Where customers had a choice, he said losses fell sharply as adoption grew. He gave no loss totals for either group. [Tatsuya Karino · 2026](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
+
+Karino also saw customers abandon services when they couldn’t register. Others got locked out and contacted support. Mercari was moving accounts toward stricter sign-in requirements in stages, according to risk. [Tatsuya Karino · 2026](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
+
+## Read alongside
+
+[Google’s switch from one-time codes to security keys](https://www.thesubtlety.com/cybercasestudies/cases/google-keys/)
+
+Google paid more for hardware and followed the work that reached its support desk during the switch.
+
+## Compare decisions
+
+- [Security investment →](https://www.thesubtlety.com/cybercasestudies/decisions/security-investment/)
+
+## Source notes
+
+- Mercari interview · [Over 10 Million Passkey-Authenticated Users! The Story Behind the Success and the Future of Security Measures](https://careers.mercari.com/en/mercan/articles/52225/)
+
+  June 5, 2025. The introduction dates the ten million registrations to March 3. Keisuke Tanaka describes the annual SMS bill and a hypothetical reimbursement. Kotaro Oi gives the original target and monthly pace. See also their closing discussion of changing devices.
+
+- Tatsuya Karino · 2025 · [Mercari’s Phishing-Resistant Accounts with Passkey](https://engineering.mercari.com/en/blog/entry/20251106-mercari-phishing-resistant-accounts-with-passkey/)
+
+  November 6, 2025. See the account recovery discussion and the September registration count. The share of logins uses a different denominator.
+
+- Tatsuya Karino · 2026 · [Bridging the Gap Between Passwords and Passkeys with Risk-Based Authentication](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
+
+  July 30, 2026. The opening recap separates financial losses where passkeys were required and optional. The conclusion describes the gradual transition.

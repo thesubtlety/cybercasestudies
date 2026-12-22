@@ -1,0 +1,141 @@
+# Cybersecurity Casebook
+
+> Firsthand accounts and investigations of cybersecurity incidents, retold with inline citations.
+
+[Casebook](https://www.thesubtlety.com/cybercasestudies/) · [All cases](https://www.thesubtlety.com/cybercasestudies/cases/) · [Sources](https://www.thesubtlety.com/cybercasestudies/sources/)
+
+## Reading paths
+
+- [Start here](https://www.thesubtlety.com/cybercasestudies/paths/start/)
+- [What needs fixing first?](https://www.thesubtlety.com/cybercasestudies/paths/what-needs-fixing-first/)
+- [Did the response work?](https://www.thesubtlety.com/cybercasestudies/paths/did-the-response-work/)
+- [Who was affected?](https://www.thesubtlety.com/cybercasestudies/paths/who-was-affected/)
+- [What can keep running?](https://www.thesubtlety.com/cybercasestudies/paths/what-can-keep-running/)
+
+## Decisions
+
+- [Trusted systems](https://www.thesubtlety.com/cybercasestudies/decisions/trusted-systems/)
+- [Asset discovery and visibility](https://www.thesubtlety.com/cybercasestudies/decisions/asset-discovery/)
+- [Security investment](https://www.thesubtlety.com/cybercasestudies/decisions/security-investment/)
+- [Deferred protection](https://www.thesubtlety.com/cybercasestudies/decisions/deferred-protection/)
+- [Risk acceptance and reassessment](https://www.thesubtlety.com/cybercasestudies/decisions/risk-acceptance/)
+- [Inherited settings](https://www.thesubtlety.com/cybercasestudies/decisions/inherited-settings/)
+- [Access after departure](https://www.thesubtlety.com/cybercasestudies/decisions/offboarding/)
+- [Attack surface](https://www.thesubtlety.com/cybercasestudies/decisions/attack-surface/)
+- [Remote support](https://www.thesubtlety.com/cybercasestudies/decisions/remote-support/)
+- [Access exceptions](https://www.thesubtlety.com/cybercasestudies/decisions/access-exceptions/)
+- [Compensating controls](https://www.thesubtlety.com/cybercasestudies/decisions/compensating-controls/)
+- [Urgent patching](https://www.thesubtlety.com/cybercasestudies/decisions/emergency-work/)
+- [Combined exposures](https://www.thesubtlety.com/cybercasestudies/decisions/combined-exposures/)
+- [Recurring vulnerabilities](https://www.thesubtlety.com/cybercasestudies/decisions/recurring-vulnerabilities/)
+- [Rollout gaps](https://www.thesubtlety.com/cybercasestudies/decisions/rollout-coverage/)
+- [Remediation verification](https://www.thesubtlety.com/cybercasestudies/decisions/remediation-verification/)
+- [Adversarial assessments](https://www.thesubtlety.com/cybercasestudies/decisions/adversarial-assessments/)
+- [Detection retesting](https://www.thesubtlety.com/cybercasestudies/decisions/detection-retesting/)
+- [Phishing defenses](https://www.thesubtlety.com/cybercasestudies/decisions/phishing-defenses/)
+- [Attack path interruption](https://www.thesubtlety.com/cybercasestudies/decisions/attack-path-interruption/)
+- [Payment verification](https://www.thesubtlety.com/cybercasestudies/decisions/payment-verification/)
+- [Investigation scope](https://www.thesubtlety.com/cybercasestudies/decisions/scoping/)
+- [Log retention](https://www.thesubtlety.com/cybercasestudies/decisions/log-retention/)
+- [Impact assessment](https://www.thesubtlety.com/cybercasestudies/decisions/impact/)
+- [Supplier breaches](https://www.thesubtlety.com/cybercasestudies/decisions/supplier-access/)
+- [Security update rollback](https://www.thesubtlety.com/cybercasestudies/decisions/security-rollback/)
+- [On-call escalation](https://www.thesubtlety.com/cybercasestudies/decisions/on-call-escalation/)
+- [Containment](https://www.thesubtlety.com/cybercasestudies/decisions/containment/)
+- [Operating during isolation](https://www.thesubtlety.com/cybercasestudies/decisions/business-operations/)
+- [Reconnection](https://www.thesubtlety.com/cybercasestudies/decisions/reconnection/)
+
+## Cases
+
+- [The unexpected Okta administrator report at 1Password](https://www.thesubtlety.com/cybercasestudies/cases/onepassword/index.md) · 1Password, 2023
+- [Testing honeytokens in recorded AI agent sessions](https://www.thesubtlety.com/cybercasestudies/cases/honeytokens/index.md) · Anthropic, 2026
+- [Using Apple’s Lockdown Mode on a hiking trip](https://www.thesubtlety.com/cybercasestudies/cases/lockdown-map/index.md) · Apple, 2022–23
+- [Checking access after staff left or transferred in Atlanta](https://www.thesubtlety.com/cybercasestudies/cases/atlanta-access/index.md) · Atlanta, 2025
+- [Tracing a bank customer’s missing €21,000](https://www.thesubtlety.com/cybercasestudies/cases/attic-review/index.md) · Attic Security, 2021–22
+- [Cybersecurity spending at Australian Gas Networks](https://www.thesubtlety.com/cybercasestudies/cases/agn-security/index.md) · Australian Gas Networks, 2026
+- [Changing a Baltimore supplier’s payment details](https://www.thesubtlety.com/cybercasestudies/cases/baltimore-vendor/index.md) · Baltimore, 2024–2025
+- [Bitrise’s investigation of cloud credential use](https://www.thesubtlety.com/cybercasestudies/cases/bitrise-reads/index.md) · Bitrise, 2026
+- [Remote access at the British Library](https://www.thesubtlety.com/cybercasestudies/cases/british-library/index.md) · British Library, 2023 incident
+- [Tracking student Chromebooks in Centralia](https://www.thesubtlety.com/cybercasestudies/cases/centralia/index.md) · Centralia School District, 2025–2026
+- [An audit of patient chart access at CHEO](https://www.thesubtlety.com/cybercasestudies/cases/cheo-audit/index.md) · Children’s Hospital of Eastern Ontario, 2024–25
+- [CISA’s detection exercise at a critical infrastructure operator](https://www.thesubtlety.com/cybercasestudies/cases/cisa/index.md) · CISA · Critical infrastructure, 2024 report
+- [The missing investigation in CISA’s SILENTSHIELD exercise](https://www.thesubtlety.com/cybercasestudies/cases/silent/index.md) · CISA · SILENTSHIELD, 2023
+- [Sunderland’s precautionary shutdown during WannaCry](https://www.thesubtlety.com/cybercasestudies/cases/sunderland/index.md) · City Hospitals Sunderland, 2017
+- [Cloudflare’s second investigation after the Okta breach](https://www.thesubtlety.com/cybercasestudies/cases/cloudflare/index.md) · Cloudflare, 2023
+- [Cloudflare’s search for Log4j](https://www.thesubtlety.com/cybercasestudies/cases/log4j/index.md) · Cloudflare, 2021
+- [Phishing texts and hardware keys at Cloudflare](https://www.thesubtlety.com/cybercasestudies/cases/cloudflare-sms/index.md) · Cloudflare, 2022 incident
+- [Estimating the reach of Cloudbleed](https://www.thesubtlety.com/cybercasestudies/cases/cloudbleed/index.md) · Cloudflare, 2017
+- [Cloudflare support tickets exposed through Drift](https://www.thesubtlety.com/cybercasestudies/cases/drift-access/index.md) · Cloudflare, 2025
+- [Cloudflare’s firewall outage and restart](https://www.thesubtlety.com/cybercasestudies/cases/firewall-return/index.md) · Cloudflare, 2019
+- [Heartbleed and Cloudflare’s certificate replacements](https://www.thesubtlety.com/cybercasestudies/cases/heartbleed/index.md) · Cloudflare, 2014
+- [Coinbase’s investigation of two Firefox vulnerabilities](https://www.thesubtlety.com/cybercasestudies/cases/coinbase/index.md) · Coinbase, 2019
+- [Colonial Pipeline’s shutdown and restart](https://www.thesubtlety.com/cybercasestudies/cases/colonial/index.md) · Colonial Pipeline, 2021
+- [Retesting a bank’s ransomware defenses](https://www.thesubtlety.com/cybercasestudies/cases/bank-retest/index.md) · Commercial bank, 2026 report
+- [Unauthorized ScreenConnect installations on managed computers](https://www.thesubtlety.com/cybercasestudies/cases/screenconnect/index.md) · ConnectWise, 2026
+- [Coretelligent’s staged return to remote support](https://www.thesubtlety.com/cybercasestudies/cases/coretelligent/index.md) · Coretelligent, 2021
+- [CrowdStrike’s Falcon update and rollback](https://www.thesubtlety.com/cybercasestudies/cases/falcon/index.md) · CrowdStrike, 2024
+- [Equifax’s credit dispute portal](https://www.thesubtlety.com/cybercasestudies/cases/equifax/index.md) · Equifax, 2017 incident
+- [Facebook’s investigation of the View As breach](https://www.thesubtlety.com/cybercasestudies/cases/facebook/index.md) · Facebook, 2018
+- [Retesting alerts on a file sharing portal](https://www.thesubtlety.com/cybercasestudies/cases/portal-retest/index.md) · File sharing portal, 2020
+- [FireEye’s discovery of the SolarWinds breach](https://www.thesubtlety.com/cybercasestudies/cases/fireeye/index.md) · FireEye, 2020
+- [GitHub’s investigation of a flaw in code uploads](https://www.thesubtlety.com/cybercasestudies/cases/github-push/index.md) · GitHub, 2026
+- [Private package data and published releases at npm](https://www.thesubtlety.com/cybercasestudies/cases/npm/index.md) · GitHub and npm, 2022
+- [GitLab’s Slack security drill](https://www.thesubtlety.com/cybercasestudies/cases/gitlab-drill/index.md) · GitLab, 2019
+- [GitLab’s automated tests for security alerts](https://www.thesubtlety.com/cybercasestudies/cases/gitlab-watch/index.md) · GitLab, 2026
+- [Network exceptions during Google’s BeyondCorp rollout](https://www.thesubtlety.com/cybercasestudies/cases/beyondcorp/index.md) · Google, 2023 retrospective
+- [Testing Trusted Types on Angular’s documentation site](https://www.thesubtlety.com/cybercasestudies/cases/trusted-types/index.md) · Google, 2021
+- [Google’s switch from one-time codes to security keys](https://www.thesubtlety.com/cybercasestudies/cases/google-keys/index.md) · Google, 2014–2018
+- [A canary token alert at Grafana Labs](https://www.thesubtlety.com/cybercasestudies/cases/grafana-canary/index.md) · Grafana Labs, 2025
+- [Grafana’s repository review after the TanStack incident](https://www.thesubtlety.com/cybercasestudies/cases/grafana-freeze/index.md) · Grafana Labs, 2026
+- [HashiCorp’s signing change and Terraform downloads](https://www.thesubtlety.com/cybercasestudies/cases/hashicorp/index.md) · HashiCorp, 2021
+- [Reconnecting Ireland’s health service after ransomware](https://www.thesubtlety.com/cybercasestudies/cases/hse/index.md) · Health Service Executive, Ireland, 2021
+- [Security approval for the HealthCare.gov launch](https://www.thesubtlety.com/cybercasestudies/cases/marketplace/index.md) · HealthCare.gov, 2013–2014
+- [Restoring Heroku’s connection to GitHub](https://www.thesubtlety.com/cybercasestudies/cases/heroku/index.md) · Heroku, 2022
+- [Hugging Face’s response to the OpenAI evaluation incident](https://www.thesubtlety.com/cybercasestudies/cases/hf-alert/index.md) · Hugging Face, 2026
+- [Calculating final grades at Idaho State during the Canvas outage](https://www.thesubtlety.com/cybercasestudies/cases/idaho-state/index.md) · Idaho State University, 2026
+- [A former administrator’s access at Illuminate Education](https://www.thesubtlety.com/cybercasestudies/cases/illuminate/index.md) · Illuminate Education, 2022–26
+- [Cornell’s replacement of InCommon certificates](https://www.thesubtlety.com/cybercasestudies/cases/incommon/index.md) · InCommon, 2026
+- [A false support call using Microsoft Quick Assist](https://www.thesubtlety.com/cybercasestudies/cases/quick-assist/index.md) · InfoGuard, 2025 report
+- [Inoteq’s payment to a substituted bank account](https://www.thesubtlety.com/cybercasestudies/cases/inoteq/index.md) · Inoteq, 2022–2024
+- [Restarting Kaseya’s hosted VSA service](https://www.thesubtlety.com/cybercasestudies/cases/kaseya-cloud/index.md) · Kaseya, 2021
+- [Kinsta’s response to the PHP2Shell vulnerabilities](https://www.thesubtlety.com/cybercasestudies/cases/kinsta/index.md) · Kinsta, 2026
+- [How employees reported simulated phishing](https://www.thesubtlety.com/cybercasestudies/cases/workplace-phishing/index.md) · Lain, Kostiainen & Čapkun, 2019–2020 study
+- [Reconciling the Library of Congress device inventory](https://www.thesubtlety.com/cybercasestudies/cases/library-devices/index.md) · Library of Congress, 2023–2025
+- [MapRoulette’s review of exposed user data](https://www.thesubtlety.com/cybercasestudies/cases/maproulette/index.md) · MapRoulette, 2026
+- [Administrator access after Marriott bought Starwood](https://www.thesubtlety.com/cybercasestudies/cases/starwood/index.md) · Marriott, 2016–2018
+- [Mercari’s passkey rollout and account recovery](https://www.thesubtlety.com/cybercasestudies/cases/mercari/index.md) · Mercari, 2022–2026
+- [Microsoft’s rollout of multifactor sign-in by default](https://www.thesubtlety.com/cybercasestudies/cases/entra-defaults/index.md) · Microsoft, 2017–2023
+- [Restoring shortcuts deleted by Microsoft Defender](https://www.thesubtlety.com/cybercasestudies/cases/defender-links/index.md) · Microsoft Defender, 2023
+- [Ending unauthorized access to Exchange Online mail](https://www.thesubtlety.com/cybercasestudies/cases/exchange/index.md) · Microsoft Exchange Online, 2023
+- [Blocking compromised eMudhra certificates in Firefox](https://www.thesubtlety.com/cybercasestudies/cases/mozilla-trust/index.md) · Mozilla, 2026
+- [Isolating font rendering in Firefox](https://www.thesubtlety.com/cybercasestudies/cases/firefox-fonts/index.md) · Mozilla, 2020–21
+- [Firefox’s two updates after the DigiNotar breach](https://www.thesubtlety.com/cybercasestudies/cases/diginotar/index.md) · Mozilla, 2011
+- [Keeping Norsk Hydro’s aluminum plants running](https://www.thesubtlety.com/cybercasestudies/cases/hydro/index.md) · Norsk Hydro, 2019
+- [A former manager’s access to staff records](https://www.thesubtlety.com/cybercasestudies/cases/nwt-access/index.md) · Northwest Territories, 2014–18
+- [Ohio unemployment claims after a contractor’s departure](https://www.thesubtlety.com/cybercasestudies/cases/ohio-claims/index.md) · Ohio, 2020–26
+- [Okta’s revised count of support system exposure](https://www.thesubtlety.com/cybercasestudies/cases/okta/index.md) · Okta, 2023
+- [Two supply chain incidents at OpenAI](https://www.thesubtlety.com/cybercasestudies/cases/openai-rollout/index.md) · OpenAI, 2026
+- [OpenAI’s investigation of the Hugging Face intrusion](https://www.thesubtlety.com/cybercasestudies/cases/openai-call/index.md) · OpenAI, 2026
+- [OpenSSL’s 2022 severity downgrade](https://www.thesubtlety.com/cybercasestudies/cases/openssl/index.md) · OpenSSL and Microsoft, 2022
+- [Extending two-factor authentication across PyPI](https://www.thesubtlety.com/cybercasestudies/cases/pypi-trust/index.md) · PyPI, 2023–24
+- [React’s successive fixes for server outages](https://www.thesubtlety.com/cybercasestudies/cases/react-patches/index.md) · React, 2025–2026
+- [A missing field in a security alert](https://www.thesubtlety.com/cybercasestudies/cases/missing-field/index.md) · Reza Hosseinzadeh, 2026
+- [Patient access logs at Rouge Valley Health System](https://www.thesubtlety.com/cybercasestudies/cases/rouge-audit/index.md) · Rouge Valley Health System, 2013–14
+- [SEPA’s overnight response to ransomware](https://www.thesubtlety.com/cybercasestudies/cases/sepa-call/index.md) · Scottish Environment Protection Agency, 2020
+- [TalkTalk’s breach disclosure and the Tiscali acquisition](https://www.thesubtlety.com/cybercasestudies/cases/talktalk/index.md) · TalkTalk, 2015–2016
+- [A supplier bank change at Tandridge District Council](https://www.thesubtlety.com/cybercasestudies/cases/tandridge/index.md) · Tandridge District Council, 2023
+- [Checking former employees’ access in Texas](https://www.thesubtlety.com/cybercasestudies/cases/texas-access/index.md) · Texas Historical Commission, 2025
+- [TWCA’s overnight response to a server alert](https://www.thesubtlety.com/cybercasestudies/cases/twca-call/index.md) · TWCA, 2026
+- [Interior’s wireless inventory and the Reclamation retest](https://www.thesubtlety.com/cybercasestudies/cases/reclamation/index.md) · U.S. Bureau of Reclamation, 2019–2020
+- [Testing the Education Department’s email safeguards](https://www.thesubtlety.com/cybercasestudies/cases/education/index.md) · U.S. Department of Education, 2020–2023
+- [Security reviews during OPM’s planned migration](https://www.thesubtlety.com/cybercasestudies/cases/opm-review/index.md) · U.S. Office of Personnel Management, 2014–2017
+- [A former state employee’s administrator account](https://www.thesubtlety.com/cybercasestudies/cases/state-accounts/index.md) · U.S. state agency, 2024 report
+- [Ubuntu’s fixes for four printing vulnerabilities](https://www.thesubtlety.com/cybercasestudies/cases/ubuntu-print/index.md) · Ubuntu, 2024–2025
+- [Which Ubuntu releases needed the OpenSSH fix](https://www.thesubtlety.com/cybercasestudies/cases/openssh-review/index.md) · Ubuntu, 2024
+- [Ubuntu’s rebuild after the XZ backdoor](https://www.thesubtlety.com/cybercasestudies/cases/ubuntu-xz/index.md) · Ubuntu, 2024
+- [Restoring pharmacy claims at Change Healthcare](https://www.thesubtlety.com/cybercasestudies/cases/change-healthcare/index.md) · UnitedHealth Group, 2024
+- [Restoring Alabama’s servers after the Falcon update](https://www.thesubtlety.com/cybercasestudies/cases/alabama-falcon/index.md) · University of Alabama, 2024
+- [Exchange security changes and calendar sharing in Hamburg](https://www.thesubtlety.com/cybercasestudies/cases/hamburg/index.md) · University of Hamburg, 2026
+- [Rescheduling Illinois finals during the Canvas outage](https://www.thesubtlety.com/cybercasestudies/cases/illinois/index.md) · University of Illinois Urbana-Champaign, 2026
+- [Public employee records on New York’s Power Apps portals](https://www.thesubtlety.com/cybercasestudies/cases/power-apps/index.md) · UpGuard, 2021
+- [Restoring clinical computers at Upstate Medical University](https://www.thesubtlety.com/cybercasestudies/cases/upstate/index.md) · Upstate Medical University, 2024

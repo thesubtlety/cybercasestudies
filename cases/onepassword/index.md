@@ -1,0 +1,59 @@
+# The unexpected Okta administrator report at 1Password
+
+1Password / Workforce identity / SaaS customer / 2023
+
+[Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/onepassword/)
+
+1Password used Okta to manage access for employees. When an administrator needed help, Okta’s support staff could ask for a file recording what happened in the browser during a sign-in. [1Password · incident report · source note](https://www.thesubtlety.com/cybercasestudies/cases/onepassword/#source-onepassword) · [Okta · November 3](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
+
+On September 29, 2023, an email told a member of 1Password’s IT team they had requested an Okta report containing “a list of admins.” The employee knew they hadn’t asked for it and alerted the response team. [BleepingComputer · October 23, 2023](https://www.bleepingcomputer.com/news/security/1password-discloses-security-incident-linked-to-okta-breach/)
+
+Okta suspected malware or phishing. The employee had sent Okta a file to help troubleshoot a problem. The first logs Okta supplied showed no unauthorized access to it, so 1Password focused on the employee’s computer. [Okta · November 3](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/) · [1Password · incident report · source note](https://www.thesubtlety.com/cybercasestudies/cases/onepassword/#source-onepassword)
+
+Investigators found that someone had used an administrator’s session to change a sign-in connection. The team changed credentials and removed the connection. When the intruder tried to use it again on October 2, the attempt failed. [BetaNews · October 23, 2023](https://betanews.com/article/1password-hack-okta/) · [1Password · incident report · source note](https://www.thesubtlety.com/cybercasestudies/cases/onepassword/#source-onepassword)
+
+At Okta, investigators spent 14 days looking for suspicious downloads without finding them. Then another customer, BeyondTrust, gave them an internet address to look for. It led them to activity they’d missed in their own logs. [Okta · November 3](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
+
+Okta’s investigators had been looking at support tickets. Open an attachment from a ticket and the system made one kind of entry. Open the very same attachment from a list of files and the system recorded a different event, under a different number. [Okta · November 3](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
+
+BeyondTrust had supplied the address on October 13. On October 16 Okta matched it to a service account in the records it had overlooked. The next day it disabled the account and began revoking the sign-in tokens it found in customers’ files. [Okta · November 3](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
+
+On October 20, Okta gave 1Password more logs. The first analysis had covered only one of the file’s two identifiers. Under the other, investigators found a compromised support account had opened the file before that unexpected email arrived. [1Password · incident report · source note](https://www.thesubtlety.com/cybercasestudies/cases/onepassword/#source-onepassword) · [1Password · October 2023](https://1password.com/blog/okta-incident)
+
+1Password reported that the activity stayed within its Okta account. Investigators found no access to 1Password users’ data. [1Password · October 2023](https://1password.com/blog/okta-incident)
+
+## Read alongside
+
+[FireEye’s discovery of the SolarWinds breach](https://www.thesubtlety.com/cybercasestudies/cases/fireeye/)
+
+At FireEye it was the security team that called the employee. What they learned about a second phone started a search that led to a software update.
+
+[Cloudflare’s second investigation after the Okta breach](https://www.thesubtlety.com/cybercasestudies/cases/cloudflare/)
+
+After the same supplier breach, Cloudflare found credentials that still connected one application to another.
+
+## Compare decisions
+
+- [Supplier breaches →](https://www.thesubtlety.com/cybercasestudies/decisions/supplier-access/)
+
+## Source notes
+
+- 1Password · October 2023 · [Okta Support System incident and 1Password](https://1password.com/blog/okta-incident)
+
+  Read the September 29 detection date and the October update about new logs.
+
+- 1Password · incident report · Okta Incident Report, updated October 27, 2023 · [Publisher update](https://1password.com/blog/okta-incident)
+
+  Executive summary, October 2 return attempt and October 25 addendum, p. 4. The former PDF address redirects to the general blog. The update confirms the new logs. Only the addendum describes the two identifiers.
+
+- BleepingComputer · October 23, 2023 · [1Password discloses security incident linked to Okta breach](https://www.bleepingcomputer.com/news/security/1password-discloses-security-incident-linked-to-okta-breach/)
+
+  The quoted incident report describes the email to the IT employee. The preceding list covers the change to a sign-in connection. See 1Password’s October 25 update for the later log evidence.
+
+- BetaNews · October 23, 2023 · [1Password thwarts hacking attempt linked to Okta security breach](https://betanews.com/article/1password-hack-okta/)
+
+  Brian Fagioli’s account of the October 2 attempt to use the removed sign-in connection draws on the same incident report.
+
+- Okta · November 3 · [Unauthorized Access to Okta’s Support Case Management System](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
+
+  See the account of the two ways to open an attachment and the investigation timeline from September 29 to October 17. BeyondTrust supplied an address on October 13. Okta identified the account on October 16.
