@@ -33,7 +33,7 @@ function createSearch(search,result,topics){
  const cards=[...document.querySelectorAll('#shelf-all .caserow')].map(link=>{
   const id=link.dataset.case || link.hash.slice(6);
   const content=link.dataset.passages ? JSON.parse(link.dataset.passages).map(normalize)
-     : fields(document.getElementById('read-'+id),'.reading p,.sourcebox li>a');
+     : fields(document.getElementById('read-'+id),'.reading p,.case-decisions details,.sourcebox li>a');
   const names=fields(link,'.org,h3');
   if(link.dataset.aliases)names.push(...link.dataset.aliases.split('|').map(normalize));
   const passages=[...names,...fields(link,'.summary,.attrs>span,.taclabel'),
@@ -82,6 +82,46 @@ function createSearch(search,result,topics){
   result.textContent=count?heading+count+' matching '+(count===1?'case':'cases'):
    'No cases found. Try patch, retest or containment.';
  }
+}
+
+const sourceQuery = document.querySelector('.source-tools input');
+if (sourceQuery) {
+  const status = document.querySelector('.source-result');
+  const groups = [...document.querySelectorAll('.refgroup')].map(group => {
+    const button = document.querySelector('[data-jump="' + group.dataset.group + '"]');
+    const rows = [...group.querySelectorAll('li')].map(el => {
+      const text = [...el.children].map(c => c.textContent).join(' ').toLowerCase();
+      return {el, text};
+    });
+    button.addEventListener('click', () => {
+      group.open = true;
+      group.querySelector('summary').focus();
+      group.scrollIntoView();
+    });
+    return {group, button, rows};
+  });
+  function filterSources() {
+    const query = sourceQuery.value.trim().toLowerCase();
+    const words = query.split(/\s+/);
+    const counts = groups.map(({group, button, rows}) => {
+      let count = 0;
+      for (const {el, text} of rows) {
+        el.hidden = !words.every(word => text.includes(word));
+        if (!el.hidden) count++;
+      }
+      group.hidden = button.disabled = !count;
+      if (query && count) group.open = true;
+      return count;
+    });
+    status.hidden = !query;
+    const cases = counts.pop();
+    const works = counts.reduce((total, n) => total + n, 0);
+    status.textContent = works || cases ?
+      works + (works === 1 ? ' publication' : ' publications') + ' · ' +
+      cases + (cases === 1 ? ' case' : ' cases') : 'No matches. Try an organization or a year.';
+  }
+  sourceQuery.addEventListener('input', filterSources);
+  window.addEventListener('pageshow', filterSources);
 }
 // Static links work without this script. Enhance search, old bookmarks and reading position.
 document.documentElement.classList.add('js');
@@ -154,16 +194,22 @@ if (step) {
   const pause = document.querySelector('[data-next]');
   pause?.addEventListener('click', () => remember(pause.dataset.next));
 }
-const notes = document.querySelector('.sourcebox');
-if (notes) {
-  function revealNotes() {
-    if (location.hash === '#' + notes.id) {
-      notes.open = true;
-      notes.scrollIntoView();
+if (document.querySelector('.sourcebox')) {
+  const story = document.createElement('a');
+  story.className = 'full-story';
+  story.href = '#main';
+  story.textContent = '↑ Read the full story · ' + document.querySelector('article h1').textContent;
+  function revealDetail() {
+    story.remove();
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.matches('.sourcebox, .case-decisions details')) {
+      if (target.closest('.case-decisions')) target.append(story);
+      target.open = true;
+      target.scrollIntoView();
     }
   }
-  revealNotes();
-  window.addEventListener('hashchange', revealNotes);
+  revealDetail();
+  window.addEventListener('hashchange', revealDetail);
 }
 
 // A direct visit has a useful default return link. Preserve the reader's actual

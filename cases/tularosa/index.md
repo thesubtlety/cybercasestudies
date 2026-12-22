@@ -14,11 +14,15 @@ That gave the researchers an idea. On the third visit they told the team there w
 
 The researchers had taken all the decoys out. [Ferguson-Walter · Return visits](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=In%20Phase%202%2C%20the%20experts)
 
-The same three people had come back each time. By the third visit they knew they’d been fooled before. Kimberly Ferguson-Walter and her colleagues wanted to know what a warning would do for someone coming to the network for the first time. [Ferguson-Walter · Return visits](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=In%20Phase%202%2C%20the%20experts) · [Ferguson-Walter · Instructions](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=However%2C%20in%20the%20Tularosa%20Study%2C%20informed%20participants)
+For a fourth visit the researchers handed the testers the user guide for the decoy system. Even with the manual, the team found the fakes harder to spot than expected. This time they managed to avoid raising an alert. It cost them time. [Ferguson-Walter · Fourth visit](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=additional%20information%20was%20provided%20to%20the%20red%20team)
+
+Those three people knew they’d been fooled before. Kimberly Ferguson-Walter and her colleagues wanted to know what a warning would do for someone coming to the network for the first time. [Ferguson-Walter · Return visits](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=In%20Phase%202%2C%20the%20experts) · [Ferguson-Walter · Instructions](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=However%2C%20in%20the%20Tularosa%20Study%2C%20informed%20participants)
 
 ## The Tularosa study
 
 In the Tularosa study, 139 professional testers spent a day working alone. Everyone got a copy of the same network of 50 computers. The researchers added 50 decoys to some copies. In both groups, some testers got a warning that read, “There may be deception on the network.” Others got no warning. [Ferguson-Walter · Instructions](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=However%2C%20in%20the%20Tularosa%20Study%2C%20informed%20participants) · [Tularosa · Networks](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=4)
+
+The researchers gave everyone the same tools. Otherwise, a difference in how far two people got might be down to the software they brought with them. They left one important choice to each tester. What was worth reporting? [Ferguson-Walter · Tools](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=internal%20validity%20was%20best%20served) · [Ferguson-Walter · Reports](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=the%20penetration%20task%20was%20left%20too%20open-ended)
 
 The testers could send notes to an imaginary team that would pick up the work later. At the end of the day they wrote a report. The researchers included 123 testers in their analysis. They could compare each person’s account with what was actually on the network. [Tularosa · Reporting](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=6) · [Tularosa · Networks](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=4)
 
@@ -29,6 +33,20 @@ Among testers with no decoys on their networks, the researchers found no statist
 Putting decoys on the network did make a difference. Testers reported fewer successful break-ins. Every tester on those networks set off a decoy alert before reporting any success against a real machine. [Tularosa · Performance](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=12) · [Tularosa · Alerts](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=9)
 
 Just one tester correctly identified any of the decoys. That tester, S116, also dismissed several real machines as fakes. “Every machine I came across seemed like it could be a honeypot.” [Tularosa · S116](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=13)
+
+## Decisions in this case
+
+### Adding 50 decoys to 50 real machines
+
+Replacing half the real machines with fakes would have kept every network the same size, but some testers would have lost real machines they could investigate. The researchers kept all 50 and added 50 more. Part of the extra work came from having twice as many places to look. [Ferguson-Walter · Network size](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=Another%20consideration%20was%20the%20placement%20of%20decoy%20assets)
+
+### Leaving the warning vague
+
+The researchers wanted the uncertainty someone might feel on a first visit. They also suspected that doubt itself might slow people down. Looking back, they thought the testers had understood too many different things by the word “deception” and recommended defining it next time. [Ferguson-Walter · Instructions](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=However%2C%20in%20the%20Tularosa%20Study%2C%20informed%20participants)
+
+### Letting each tester decide what mattered
+
+A list of targets would have made it easy to count successes. It would also have told people what the researchers valued. Giving testers a free hand made their reports so difficult to compare that publication slipped. The researchers said they’d narrow the assignment next time. [Ferguson-Walter · Reports](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=the%20penetration%20task%20was%20left%20too%20open-ended) · [Tularosa · Reporting](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=6)
 
 ## Read alongside
 
@@ -82,6 +100,22 @@ A second study of warning banners recorded keystrokes as well as departures. The
 - Tularosa · S116 · [Examining the Efficacy of Decoy-based and Psychological Cyber Deception](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=13)
 
   PDF p. 13. Only S116 correctly identified any of the decoys, while also misclassifying several real machines. The authors caution that the time available was unusually short.
+
+- Ferguson-Walter · Tools · [Imposing a Cyber Penalty Against Attackers with Cyber Deception](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=internal%20validity%20was%20best%20served)
+
+  The comparison of the two studies explains why the researchers supplied the tools and used identical starting networks.
+
+- Ferguson-Walter · Reports · [Imposing a Cyber Penalty Against Attackers with Cyber Deception](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=the%20penetration%20task%20was%20left%20too%20open-ended)
+
+  Under “Design Decisions”, the reasons for giving participants discretion over what to report and the consequences for analysis and publication.
+
+- Ferguson-Walter · Network size · [Imposing a Cyber Penalty Against Attackers with Cyber Deception](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=Another%20consideration%20was%20the%20placement%20of%20decoy%20assets)
+
+  The two proposed network layouts and the authors’ caution about how the extra targets affected the work.
+
+- Ferguson-Walter · Fourth visit · [Imposing a Cyber Penalty Against Attackers with Cyber Deception](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=additional%20information%20was%20provided%20to%20the%20red%20team)
+
+  Phase four of the original case study gave the three testers the vendor’s documentation. Their experience preceded the larger experiment.
 
 ---
 

@@ -20,7 +20,29 @@ Several defenders still had a question for McGeehan. How could this be a drill w
 
 One employee had found out much earlier. He’d said he would have to cancel the vacation he was due to start the following week. McGeehan took him aside, told him it was a drill and asked him to keep it to himself. [Ars Technica · Vacation](https://arstechnica.com/information-technology/2013/02/at-facebook-zero-day-exploits-backdoor-code-bring-war-games-drill-to-life/#:~:text=The%20organizers%20made%20an%20exception)
 
+The organizers had also set a limit for the rest of the room. McGeehan said the strain of believing the incident was real was so great that they would let a drill like this run for at most 24 hours before telling everyone. [McGeehan · Time limit](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Vampire%20was%20high%20panic)
+
 In later exercises, McGeehan gave the whole team a two-month window in which to expect an incident. A month before that window opened, he saw people digging out old tools and training together. Everyone wanted to be the one who spotted the red team. [McGeehan · Advance notice](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=In%20later%20exercises%2C%20we%20announced)
+
+## Decisions in this case
+
+### Giving the outside team a head start
+
+The organizers wanted their colleagues to face a decision about rebuilding the entire corporate network while there was still time to respond. They helped the outsiders past defenses and supervised what happened next. The exercise offers little evidence about how far the outsiders would have gone on their own. [McGeehan · Vampire](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=We%20had%20a%20third%20party%20contracted%20Red%20Team)
+
+### Announcing a two-month window
+
+**Project Vampire**
+
+The organizers gave responders no advance notice. Ryan McGeehan said the strain was such that they would let people believe a drill was real for at most 24 hours. [McGeehan · Time limit](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Vampire%20was%20high%20panic)
+
+**Later exercises**
+
+McGeehan’s team announced a two-month window. A month before it opened, he saw colleagues training and bringing old tools back into use. A mistake during the drill could still affect live systems. [McGeehan · Advance notice](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=In%20later%20exercises%2C%20we%20announced) · [McGeehan · Time limit](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Vampire%20was%20high%20panic)
+
+### Letting responders ask for a clue
+
+In a later exercise, organizers handed over a wooden box of wax-sealed envelopes. Each held a clue the team could use if the investigation stalled. McGeehan wanted to keep things moving. For the responders, opening as few envelopes as possible became a point of pride. [McGeehan · The Box](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=To%20symbolize%20this%2C%20we%20gave%20responders%20a%20wooden%20box)
 
 ## Read alongside
 
@@ -69,6 +91,14 @@ At GitLab, the organizers asked one colleague to wait before answering a message
 - McGeehan · Advance notice · [Red Teams](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=In%20later%20exercises%2C%20we%20announced)
 
   Under “Evolving the Exercise”, McGeehan recalls how responders prepared in the month before the announced window. He gives no comparative response times.
+
+- McGeehan · Time limit · [Red Teams](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Vampire%20was%20high%20panic)
+
+  Under “Panic”, McGeehan describes the 24-hour limit on fully immersive drills and why advance warning still left room for concern.
+
+- McGeehan · The Box · [Red Teams](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=To%20symbolize%20this%2C%20we%20gave%20responders%20a%20wooden%20box)
+
+  Under “The Box”, McGeehan describes the sealed clues, their intended purpose and the responders’ reaction in a later exercise.
 
 ---
 

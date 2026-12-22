@@ -32,19 +32,59 @@ At 14:11, responders rolled back the service. In all, 24 minutes had passed sinc
 
 Responders also suspended the system that delivered new versions to production. At 14:17, six minutes after the rollback, the intruder tried to ship another release. “The workflow ran successfully, but because of the suspension, it had no impact on production,” 1Password wrote. [1Password · Timeline](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=First%20use%20of%20the%20stolen%20token) · [1Password · Rollback](https://1password.com/blog/security-incident-technical-analysis-nov-2026#stage-8)
 
+The intruder also tried to change the same service from a different code repository. That request ran into a rule that was already in place. Each service had its own space on the servers, and the system rejected a change coming from a repository responsible for a different service. [1Password · Rollback](https://1password.com/blog/security-incident-technical-analysis-nov-2026#stage-8) · [1Password · Service isolation](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Service%20isolation)
+
 At 14:23 the intruder was still downloading logs containing credentials from other jobs. As responders revoked access, the intruder switched from the developer’s token to credentials belonging to applications. In less than two minutes, the intruder tried eleven times to reactivate one suspended application. [1Password · Timeline](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=First%20use%20of%20the%20stolen%20token) · [1Password · Rollback](https://1password.com/blog/security-incident-technical-analysis-nov-2026#stage-8)
 
 Responders disabled the developer’s account and revoked the stolen token. Which other secrets would they have to replace? For many automated jobs at 1Password, the answer was in the company’s own product. Each of those jobs fetched secrets from a vault set aside for its use. The team could see every secret an exposed token could retrieve and treated the entire set as exposed. [1Password · Account access](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=Malicious%20service%20rolled%20back%20and%20credentials%20rotated) · [1Password · Credential review](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Secrets%20delivered%20by%201Password)
 
 ## The customer notices
 
-The last sign of an attempt to regain access in 1Password’s records was on November 26. By December 1 the company said it had finished notifying affected customers. [1Password · Account access](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=Malicious%20service%20rolled%20back%20and%20credentials%20rotated) · [1Password · Notifications](https://1password.com/blog/update-on-nov-2026-security-incident#:~:text=We%20have%20completed%20notifying%20all%20customers)
+On November 25, 1Password told customers they could leave their account settings alone. It asked them to watch for invitations and account recovery messages they hadn’t requested. [1Password · Customer advice](https://1password.com/blog/update-on-nov-2026-security-incident#:~:text=You%20do%20not%20need%20to%20update%20anything)
+
+On November 26 investigators recorded the last attempt they saw to regain access. By December 1, 1Password said it had finished notifying affected customers. [1Password · Account access](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=Malicious%20service%20rolled%20back%20and%20credentials%20rotated) · [1Password · Notifications](https://1password.com/blog/update-on-nov-2026-security-incident#:~:text=We%20have%20completed%20notifying%20all%20customers)
 
 The altered code ran in a single service on 1Password’s servers. It left customers’ apps and browser extensions unchanged. [1Password · Account records](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=The%20data%20came%20from%20our%20U.S.%20environment)
 
 The intruder had copied account records for some users in 1Password’s U.S. environment. These included names, email addresses, account permissions and tokens from some invitation and recovery emails. The download also contained records linking files to vault items. When investigators checked the logs, they found no evidence that the intruder had accessed or downloaded customers’ vault data. [1Password · Account records](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=The%20data%20came%20from%20our%20U.S.%20environment) · [1Password · Vault data](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=We%20reviewed%20our%20access%20logs)
 
-On December 17, 1Password described what had changed at both ends of the incident. Company devices now blocked incoming remote connections. In 1Password’s main GitHub organization, a developer could still request a release. Only approved automation could create the tag, and it had to verify that the code had passed review. [1Password · Release approval](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Release%20tag%20names%20are%20also%20now%20reserved) · [1Password · Device policy](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=Inbound%20remote%20access%20blocked)
+On December 17, 1Password described changes at both ends of the incident. Company devices now blocked incoming remote connections. Linux computers needed the full set of security tools to reach sensitive resources. In the main GitHub organization, a developer could still request a release. Only approved automation could create the release tag, after checking that the code had passed review. [1Password · Release approval](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Release%20tag%20names%20are%20also%20now%20reserved) · [1Password · Device policy](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=Inbound%20remote%20access%20blocked)
+
+The system also began issuing a fresh publishing credential for each build that qualified. A job that built one repository’s software could use that credential to publish only that repository’s images. [1Password · Publishing credentials](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Publishing%20credentials%20are%20now%20issued)
+
+## Decisions in this case
+
+### Enforcing the remote access policy
+
+**At the time**
+
+1Password already prohibited incoming remote connections to work computers. Investigators believe an existing connection from a personal computer let the intruder reach the developer’s work machine. [1Password · The interview](https://1password.com/blog/security-incident-technical-analysis-nov-2026#stage-0) · [1Password · Device policy](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=Inbound%20remote%20access%20blocked)
+
+**By December 17**
+
+1Password reported that company devices now blocked incoming remote connections automatically. [1Password · Device policy](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=Inbound%20remote%20access%20blocked)
+
+### A flagged key that stayed active
+
+1Password’s scanner had found an AWS key in the code. The company doesn’t say why the key went unchanged. When the intruder tried it on November 19, the key could only list filenames in one storage bucket outside production. Responders broadened their search to include passwords and other secrets without a recognizable format. [1Password · Scanning](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=The%20first%20AWS%20access%20token%20was%20detected) · [1Password · Key permissions](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=The%20key%20could%20only%20list%20file%20names)
+
+### Choosing which secrets to replace
+
+For jobs that used a dedicated vault, responders treated every secret the token could reach as exposed. Revoking the token cut off future access. Replacing the secrets was a separate job. Engineers could change each secret once in the vault, however many repositories relied on it. [1Password · Credential review](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Secrets%20delivered%20by%201Password)
+
+### Restricting changes to shared build files
+
+A team could review every line of a change and still ship something it hadn’t reviewed. A build might reuse files left by an earlier job. After the incident, only reviewed code from the repository that owned a shared cache or base image could update it. [1Password · Build inputs](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Shared%20build%20caches%20and%20the%20base%20images)
+
+### Lengthening the recovery codes
+
+**At the time**
+
+A stolen link alone couldn’t complete an account recovery. For customers asked to confirm by email, the second check was a six-digit code. [1Password · Customer advice](https://1password.com/blog/update-on-nov-2026-security-incident#:~:text=You%20do%20not%20need%20to%20update%20anything)
+
+**By November 25**
+
+1Password had lengthened those codes to ten characters, a mix of letters and numbers. It described this as a precaution. Investigators found no evidence that anyone had tried to guess a code. [1Password · Customer advice](https://1password.com/blog/update-on-nov-2026-security-incident#:~:text=You%20do%20not%20need%20to%20update%20anything) · [1Password · Verification tokens](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=The%20token%20itself%20does%20not%20give%20access)
 
 ## Read alongside
 
@@ -120,6 +160,34 @@ Grafana also stopped deployments. Before work could resume, each repository need
 - 1Password · Downloads · [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026#stage-7)
 
   Stage seven. The service wrote copies into storage. The files reached the intruder through the content delivery network.
+
+- 1Password · Scanning · [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=The%20first%20AWS%20access%20token%20was%20detected)
+
+  The remediation section identifies the unrotated key and the additional search for secrets without a recognizable format. It gives no reason for the earlier omission.
+
+- 1Password · Key permissions · [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=The%20key%20could%20only%20list%20file%20names)
+
+  In stage two the November 19 test records one successful listing outside production and the requests that failed.
+
+- 1Password · Service isolation · [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Service%20isolation)
+
+  In the account of existing safeguards, each service had its own Kubernetes namespace and a change requested from a different repository was rejected.
+
+- 1Password · Customer advice · [Update on a security incident involving 1Password’s backend systems. Customer vaults were not affected and all vault contents remain secure.](https://1password.com/blog/update-on-nov-2026-security-incident#:~:text=You%20do%20not%20need%20to%20update%20anything)
+
+  The November 25 advice to customers and the account of which invitation and recovery links were affected. The message explains the additional check and the longer confirmation codes.
+
+- 1Password · Verification tokens · [November 2026 security incident: Root cause and remediation](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=The%20token%20itself%20does%20not%20give%20access)
+
+  Under “Verification Tokens”, 1Password reports finding no evidence of attempts to abuse the confirmation process. See also the change to code length.
+
+- 1Password · Publishing credentials · [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Publishing%20credentials%20are%20now%20issued)
+
+  The remediation section describes the restrictions on publishing from the main internal GitHub organization. It also distinguishes projects with custom release tags.
+
+- 1Password · Build inputs · [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Shared%20build%20caches%20and%20the%20base%20images)
+
+  Under “Build inputs”, the authors explain the restriction on changing shared caches and base images. They describe a precaution. They do not report that either was altered during the incident.
 
 ---
 

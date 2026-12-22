@@ -8,7 +8,7 @@ On October 18, 2023, Cloudflare’s security team traced suspicious activity in 
 
 On November 23, Thanksgiving Day in the US, Cloudflare’s security team got an alert at 16:00 UTC. Two minutes earlier, someone had added a service account used by Smartsheet to an administrators’ group. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
-At 16:35 the team disabled the service account. At 17:23 it found and disabled a second account the intruder had created. The logs showed that the intruder had been in Jira and Confluence eight days earlier. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+Investigators started work at 16:12. At 16:35 they disabled the service account. At 17:23 they found and disabled a second account the intruder had created. Cloudflare formally declared an incident at 17:43. By then both accounts were off. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
 Cloudflare had intended to rotate every credential exposed in the Okta breach. The team had skipped a service token and three service accounts because “it was believed they were unused.” The Smartsheet account was one of the three. It still had administrator privileges in Jira. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
@@ -16,11 +16,27 @@ On November 15, the intruder had used the token and the Smartsheet account to ge
 
 The intruder had also copied 76 code repositories onto Cloudflare’s Atlassian server. Investigators couldn’t tell whether the copies had left the company. Cloudflare decided to act as though they had. Engineers checked the repositories for embedded credentials and replaced the ones they found. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
-Cloudflare brought in CrowdStrike to review the investigation. CrowdStrike put the last evidence of intruder activity at 10:44 UTC on November 24. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+Cloudflare asked CrowdStrike to review the investigation. CrowdStrike put the last evidence of intruder activity at 10:44 UTC on November 24. At 11:59 Cloudflare removed the software the intruder had installed for remote access. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
-Cloudflare set out to rotate all of its production credentials this time, more than 5,000 in total. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+Cloudflare’s engineers knew how much the intruder had learned about their network. They also knew their logs might have missed something. The company set out to replace every production credential, more than 5,000 in all. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
-Cloudflare also counted 4,893 systems that went through an initial forensic review. It separated its test environments and rebuilt and restarted machines across its network. The list of equipment the company chose to work on was much longer than the list of systems it knew the intruder had reached. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+Engineers conducted an initial forensic review of 4,893 systems. They separated test environments from production and rebuilt machines across the network. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+In São Paulo, the intruder had tried and failed to reach a console in a new data center that hadn’t opened yet. Cloudflare sent the equipment back to the manufacturers. Their examiners found no sign that anyone had gained access or left a way back. Cloudflare replaced the hardware anyway. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+## Decisions in this case
+
+### Four exceptions to the October rotation
+
+Cloudflare meant to replace every exposed credential. The four it left alone had quite different powers. One belonged to an isolated AWS environment. Another, the Smartsheet account, could administer Jira. The company explains why the team skipped them but gives no account of how it checked for use. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+### Rotating secrets in the 76 copied repositories
+
+The intruder viewed 120 repositories and made archives of 76. Cloudflare gave those 76 priority. Some contained secrets that were already strongly encrypted. The engineers replaced those immediately, while the question of whether anyone had taken the archives off the server was still open. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+### Removing old support files
+
+An employee had sent a browser recording to Okta for help. Recordings of the same kind also turned up on Cloudflare’s internal wiki. Since they could contain tokens, the team examined and removed every one it found there. [Cloudflare · 20 Oct 2023](https://blog.cloudflare.com/how-cloudflare-mitigated-yet-another-okta-compromise/) · [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
 ## Read alongside
 

@@ -41,7 +41,7 @@ html:not(.js):not(.web) :is(.step,.step-nav,.search,.picker,.all-decisions),
 .mast [aria-current=page] {box-shadow:inset 0 -2px var(--blue)}
 .hero {display:grid;grid-template-columns:46% 54%;align-items:center;padding:clamp(36px,4cqw,60px) 0}
 .hero>svg {width:100%;height:auto}
-.eyebrow,.meta,.reading h2,small,.org,.path-menu>div span,.result {
+.eyebrow,.meta,.reading h2,.case-decisions h2,small,.org,.path-menu>div span,.result {
  font:600 .75rem/1.5 var(--mono);letter-spacing:.065em;text-transform:uppercase;color:var(--blue)
 }
 .eyebrow {display:flex;align-items:center;gap:10px}
@@ -179,6 +179,16 @@ h2 {font-size:1.58rem;font-weight:600;letter-spacing:-.04em;line-height:1.2}
 .reading p {font:normal 1.28rem/1.63 var(--serif);margin:.92em 0}
 .reading h2 {margin-top:2rem}
 .background {display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:1.75rem 0;font-size:.94rem}
+.case-decisions {margin:36px 0 0;scroll-margin-top:36px}
+.case-decisions h2 {margin-bottom:12px}
+.case-decisions details {border-top:1px solid var(--rule);scroll-margin-top:32px}
+.case-decisions summary {display:flex;align-items:center;justify-content:space-between;gap:18px;list-style:none;padding:15px 0;color:var(--blue);font:normal 1.24rem/1.35 var(--serif)}
+.case-decisions summary::-webkit-details-marker {display:none}
+.case-decisions summary::after {content:"";flex:none;width:8px;height:8px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 5px 4px 0}
+.case-decisions details[open] summary::after {transform:rotate(225deg);margin:4px 5px 0 0}
+.case-decisions summary:hover,.case-decisions details[open] summary {color:var(--ink)}
+.case-decisions .full-story {display:inline-block;margin:-4px 0 16px;font:normal .88rem/1.5 var(--sans)}
+.case-decisions p {font:normal 1.1rem/1.6 var(--serif);margin:-4px 0 20px;max-width:68ch}
 .cit {font:.82rem/1.5 var(--sans)}
 .cit a {display:inline-block;max-width:100%;text-decoration:underline;text-decoration-color:var(--underline)}
 .cit a:hover {text-decoration-color:currentColor}
@@ -270,6 +280,29 @@ html:not(.js) .related {display:none}
 @media (prefers-reduced-motion:reduce) {* {transition:none!important}}
 @media print {.mast,.return,.skip,.search,.picker,.resume,.step-nav {display:none!important}}
 
+.then-now {display:grid;grid-template-columns:134px 1fr;gap:16px 10px;margin:2px 0 20px}
+.then-now dt {font:550 .9rem/1.5 var(--sans);color:var(--muted);padding-top:4px}
+.then-now dd {margin:0;font:normal 1.1rem/1.6 var(--serif);text-wrap:pretty}
+@media (max-width:760px) {
+ .then-now {display:block}
+ .then-now dt {margin:12px 0 4px}
+}
+
+.source-tools {display:none}
+.js .source-tools {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;margin:20px 0}
+.source-tools input {background:white;border:1px solid var(--underline);border-radius:8px;flex:1 1 270px;min-width:0;padding:11px 12px;font-size:1rem}
+.source-tools nav {display:flex;flex-wrap:wrap;gap:4px 16px}
+.source-tools button {border:0;background:transparent;color:var(--blue);font-size:.92rem;padding:10px 0}
+.source-tools button:hover {text-decoration:underline}
+.source-tools button:disabled {color:var(--muted);opacity:.65;cursor:default}
+.source-result {font-size:.94rem;color:var(--muted)}
+.refgroup {scroll-margin-top:16px}
+.refgroup summary {font:normal 1.5rem/1.35 var(--serif)}
+.refgroup li>a:first-child {font:normal 1.22rem/1.35 var(--serif)}
+.refgroup li small {font:normal .88rem/1.55 var(--sans);text-transform:none;letter-spacing:0;margin:6px 0 4px}
+.refgroup .notes-link {font-size:.94rem}
+.refgroup li span a {color:inherit;text-decoration:underline;text-decoration-color:var(--underline);text-underline-offset:.18em}
+
 /* Web-only utilities. The reading column and typography match the offline reader. */
 .formats {display:flex;flex-wrap:wrap;gap:8px 24px;border-top:1px solid var(--rule);padding:16px 0}
 .formats {font-size:.92rem}
@@ -277,6 +310,13 @@ html:not(.js) .related {display:none}
 .catalog-head form {margin-left:auto}
 @media (max-width:660px) {
  .catalog-head form {margin-left:0}
+}
+
+.case-jumps,.moment-link {display:block;margin:-9px 0 16px;font-size:.93rem;color:var(--blue)}
+.case-jumps summary,.moment-link {padding:6px 0;width:fit-content}
+.case-jumps a {display:block;width:fit-content;padding:6px 0;margin-left:17px}
+@media (max-width:760px) {
+ .case-jumps summary,.moment-link,.case-jumps a {padding:10px 0}
 }
 
 .favicon {display:inline-block;width:18px;height:18px;vertical-align:-4px;object-fit:contain;margin-right:.55em;background:center/contain no-repeat;letter-spacing:0}
