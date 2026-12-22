@@ -1,0 +1,75 @@
+# Facebook’s Project Vampire exercise
+
+Facebook / Incident response / Exercise organizers / 2012
+
+[Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/facebook-vampire/)
+
+Around 9:30 one morning in April 2012, a security employee at Facebook found a laptop behind a cabinet. It was plugged in and connected to the corporate network. Facebook hadn’t issued it. [Threatpost · Discovery](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=a%20Facebook%20security%20employee%20found%20a%20laptop)
+
+Investigators saw the laptop calling out to a server on the internet. When they checked the firewall logs, they found other computers on the corporate network talking to the same server. [Threatpost · Discovery](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=a%20Facebook%20security%20employee%20found%20a%20laptop)
+
+By 11:30, investigators knew that some of the responders’ own computers had been compromised. “One of those laptops was mine,” recalled Chad Greene, who managed Facebook’s computer emergency response team. The team’s log searches kept failing. Greene said someone on the server was stopping them. [Greene · Response](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=One%20of%20those%20laptops%20was%20mine)
+
+Hours after the laptop was disconnected, an email arrived claiming to be from a group Facebook had publicly identified earlier that year. The sender wanted a retraction. One of the attached screenshots showed the system Facebook used to put new code into production. [Ars Technica · Email](https://arstechnica.com/information-technology/2013/02/at-facebook-zero-day-exploits-backdoor-code-bring-war-games-drill-to-life/#:~:text=a%20few%20hours%20after%20the%20laptop%20was%20disconnected) · [Threatpost · Demands](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=The%20email%20contained%20several%20screenshots)
+
+Some responders checked their personal email and bank accounts. At work they had to decide which systems to shut down. Ryan McGeehan, Facebook’s incident response director, recalled that by the next day the team had decided to rebuild the domain that managed corporate accounts. [Threatpost · Demands](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=The%20email%20contained%20several%20screenshots) · [McGeehan · Vampire](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=We%20had%20a%20third%20party%20contracted%20Red%20Team)
+
+That morning McGeehan and the other organizers told the room that the incident was an exercise. They called it Project Vampire. McGeehan himself had helped plant the laptop. The organizers had guided an outside red team to administrator access so they could see how their colleagues would cope with losing control of the network. [McGeehan · Vampire](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=We%20had%20a%20third%20party%20contracted%20Red%20Team) · [Ars Technica · Vacation](https://arstechnica.com/information-technology/2013/02/at-facebook-zero-day-exploits-backdoor-code-bring-war-games-drill-to-life/#:~:text=The%20organizers%20made%20an%20exception) · [McGeehan · Debrief](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Next%20morning%2C%20we%20broke%20the%20news)
+
+Several defenders still had a question for McGeehan. How could this be a drill when they’d found malware they’d never seen before? He told them the organizers had commissioned it for the occasion. [McGeehan · Debrief](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Next%20morning%2C%20we%20broke%20the%20news)
+
+One employee had found out much earlier. He’d said he would have to cancel the vacation he was due to start the following week. McGeehan took him aside, told him it was a drill and asked him to keep it to himself. [Ars Technica · Vacation](https://arstechnica.com/information-technology/2013/02/at-facebook-zero-day-exploits-backdoor-code-bring-war-games-drill-to-life/#:~:text=The%20organizers%20made%20an%20exception)
+
+In later exercises, McGeehan gave the whole team a two-month window in which to expect an incident. A month before that window opened, he saw people digging out old tools and training together. Everyone wanted to be the one who spotted the red team. [McGeehan · Advance notice](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=In%20later%20exercises%2C%20we%20announced)
+
+## Read alongside
+
+[CISA’s detection exercise at a critical infrastructure operator](https://www.thesubtlety.com/cybercasestudies/cases/cisa/)
+
+CISA’s testers lost contact with six servers. Without an independent observer they had to reconstruct what the defenders had done.
+
+[GitLab’s Slack security drill](https://www.thesubtlety.com/cybercasestudies/cases/gitlab-drill/)
+
+At GitLab, the organizers asked one colleague to wait before answering a message. The red team found out at the debrief what responders had done in the meantime.
+
+## Compare decisions
+
+- [Adversarial assessments →](https://www.thesubtlety.com/cybercasestudies/decisions/adversarial-assessments/)
+
+## Source notes
+
+- Threatpost · Discovery · [How Facebook Prepared to Be Hacked](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=a%20Facebook%20security%20employee%20found%20a%20laptop)
+
+  Dennis Fisher, March 8, 2013. Reporting on Chad Greene and Ryan McGeehan’s CanSecWest talk. The discovery at about 9:30, the network connection and the firewall records.
+
+- Greene · Response · [How Facebook Prepared to Be Hacked](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=One%20of%20those%20laptops%20was%20mine)
+
+  Greene describes the team’s findings by 11:30, his own laptop and the interrupted log searches.
+
+- Ars Technica · Email · [At Facebook, zero-day exploits, backdoor code bring war games drill to life](https://arstechnica.com/information-technology/2013/02/at-facebook-zero-day-exploits-backdoor-code-bring-war-games-drill-to-life/#:~:text=a%20few%20hours%20after%20the%20laptop%20was%20disconnected)
+
+  Dan Goodin, February 11, 2013. Under “Stress testing Facebook’s incident response”, Goodin dates the message relative to the disconnection and identifies the group the organizers impersonated.
+
+- Threatpost · Demands · [How Facebook Prepared to Be Hacked](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=The%20email%20contained%20several%20screenshots)
+
+  Fisher describes the deployment screenshot, the demand to retract the identification, personal account checks and the decision McGeehan recounts about rebuilding the domain.
+
+- McGeehan · Vampire · [Red Teams](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=We%20had%20a%20third%20party%20contracted%20Red%20Team)
+
+  Ryan McGeehan, March 30, 2015. Under “Red Team One”, the organizers’ role in arranging access, discussions about production shutdowns and the recovery plan. Medium may restrict access. See the sections “Red Team One” and “Evolving the Exercise” in Ryan McGeehan’s March 30, 2015 account.
+
+- McGeehan · Debrief · [Red Teams](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Next%20morning%2C%20we%20broke%20the%20news)
+
+  The next morning’s meeting and the explanation for the unfamiliar malware. The photograph in Goodin’s account shows McGeehan and a colleague placing the laptop.
+
+- Ars Technica · Vacation · [At Facebook, zero-day exploits, backdoor code bring war games drill to life](https://arstechnica.com/information-technology/2013/02/at-facebook-zero-day-exploits-backdoor-code-bring-war-games-drill-to-life/#:~:text=The%20organizers%20made%20an%20exception)
+
+  The account of the exception McGeehan made for one employee follows the photograph of the organizers planting the laptop.
+
+- McGeehan · Advance notice · [Red Teams](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=In%20later%20exercises%2C%20we%20announced)
+
+  Under “Evolving the Exercise”, McGeehan recalls how responders prepared in the month before the announced window. He gives no comparative response times.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -24,9 +24,9 @@ ATT&CK context · [Controlling remote systems · Command and Control (TA0011)](h
 
 ## Read alongside
 
-[GitLab’s automated tests for security alerts](https://www.thesubtlety.com/cybercasestudies/cases/gitlab-watch/)
+[Facebook’s Project Vampire exercise](https://www.thesubtlety.com/cybercasestudies/cases/facebook-vampire/)
 
-GitLab’s engineers could time an alert from the start of a test to its arrival, even when no responder was expected to act.
+Facebook’s organizers could see the effect of the exercise on individual responders. They made an exception for one of them.
 
 [Ending unauthorized access to Exchange Online mail](https://www.thesubtlety.com/cybercasestudies/cases/exchange/)
 

@@ -22,9 +22,9 @@ Restricting the comparison to sessions with typing left just 25 distinct network
 
 ## Read alongside
 
-[Two servers in CISA’s three-month exercise](https://www.thesubtlety.com/cybercasestudies/cases/cisa-prompt/)
+[How red teams responded to decoys](https://www.thesubtlety.com/cybercasestudies/cases/tularosa/)
 
-On one server the testers could name the exact prompt that had stopped them. The other server needed a different explanation.
+At Tularosa the researchers had something the banner studies lacked. They could read the testers’ own accounts of what they thought they had encountered.
 
 [Tinker’s week inside a marketing department](https://www.thesubtlety.com/cybercasestudies/cases/tinker/)
 

@@ -79,6 +79,7 @@
 - [Tinker’s week inside a marketing department](https://www.thesubtlety.com/cybercasestudies/cases/tinker/index.md) · Darknet Diaries, 2019 interview
 - [Equifax’s credit dispute portal](https://www.thesubtlety.com/cybercasestudies/cases/equifax/index.md) · Equifax, 2017 incident
 - [Facebook’s investigation of the View As breach](https://www.thesubtlety.com/cybercasestudies/cases/facebook/index.md) · Facebook, 2018
+- [Facebook’s Project Vampire exercise](https://www.thesubtlety.com/cybercasestudies/cases/facebook-vampire/index.md) · Facebook, 2012
 - [Retesting alerts on a file sharing portal](https://www.thesubtlety.com/cybercasestudies/cases/portal-retest/index.md) · File sharing portal, 2020
 - [FireEye’s discovery of the SolarWinds breach](https://www.thesubtlety.com/cybercasestudies/cases/fireeye/index.md) · FireEye, 2020
 - [GitHub’s investigation of a flaw in code uploads](https://www.thesubtlety.com/cybercasestudies/cases/github-push/index.md) · GitHub, 2026
@@ -129,6 +130,7 @@
 - [TalkTalk’s breach disclosure and the Tiscali acquisition](https://www.thesubtlety.com/cybercasestudies/cases/talktalk/index.md) · TalkTalk, 2015–2016
 - [A supplier bank change at Tandridge District Council](https://www.thesubtlety.com/cybercasestudies/cases/tandridge/index.md) · Tandridge District Council, 2023
 - [Checking former employees’ access in Texas](https://www.thesubtlety.com/cybercasestudies/cases/texas-access/index.md) · Texas Historical Commission, 2025
+- [How red teams responded to decoys](https://www.thesubtlety.com/cybercasestudies/cases/tularosa/index.md) · Tularosa Study, 2021 findings
 - [TWCA’s overnight response to a server alert](https://www.thesubtlety.com/cybercasestudies/cases/twca-call/index.md) · TWCA, 2026
 - [Interior’s wireless inventory and the Reclamation retest](https://www.thesubtlety.com/cybercasestudies/cases/reclamation/index.md) · U.S. Bureau of Reclamation, 2019–2020
 - [Testing the Education Department’s email safeguards](https://www.thesubtlety.com/cybercasestudies/cases/education/index.md) · U.S. Department of Education, 2020–2023
