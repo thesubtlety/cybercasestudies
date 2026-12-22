@@ -24,11 +24,39 @@ Engineers conducted an initial forensic review of 4,893 systems. They separated 
 
 In São Paulo, the intruder had tried and failed to reach a console in a new data center that hadn’t opened yet. Cloudflare sent the equipment back to the manufacturers. Their examiners found no sign that anyone had gained access or left a way back. Cloudflare replaced the hardware anyway. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
+## The two accounts Cloudflare disabled on Thanksgiving
+
+Reconstructed timeline · 2023 · UTC
+
+Cloudflare’s investigators later traced the November access to credentials the team had set aside after the Okta breach. They had thought those credentials were out of use. [1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+**Nov 15 16:28** · Investigators traced the intruder’s entry into Jira and Confluence to a service token and the Smartsheet account. [1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+**Nov 16 14:36** · The intruder created a second account that looked like an ordinary employee’s. [1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+**Nov 23 15:58** · The intruder added the Smartsheet account to an administrators’ group. [1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+**16:00** · An automated alert reached the security team. Analysts began investigating at 16:12. [1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+**16:35** · Analysts disabled the Smartsheet account that had triggered the alert. [1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+**17:23** · They found and disabled the account the intruder had created a week earlier. [1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+**17:43** · Cloudflare formally declared an incident. Both accounts were already off. [1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+**21:31** · The team added firewall rules blocking the addresses it had linked to the intruder. [1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+**Nov 24 10:44** · This was the last trace of intruder activity that CrowdStrike found when it independently reviewed Cloudflare’s investigation. [1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+**11:59** · Cloudflare removed Sliver, the software the intruder had installed to control the server remotely. [1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
 ## Decisions in this case
 
 ### Four exceptions to the October rotation
 
 Cloudflare meant to replace every exposed credential. The four it left alone had quite different powers. One belonged to an isolated AWS environment. Another, the Smartsheet account, could administer Jira. The company explains why the team skipped them but gives no account of how it checked for use. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+
+[Compare with Grafana →](https://www.thesubtlety.com/cybercasestudies/cases/grafana-freeze/#decision-rotation-scope) The team thought a particular job was safe. When a ransom demand arrived, investigators went back to the credentials that job could use.
 
 ### Rotating secrets in the 76 copied repositories
 
@@ -39,6 +67,10 @@ The intruder viewed 120 repositories and made archives of 76. Cloudflare gave th
 An employee had sent a browser recording to Okta for help. Recordings of the same kind also turned up on Cloudflare’s internal wiki. Since they could contain tokens, the team examined and removed every one it found there. [Cloudflare · 20 Oct 2023](https://blog.cloudflare.com/how-cloudflare-mitigated-yet-another-okta-compromise/) · [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
 ## Read alongside
+
+[Okta’s revised count of support system exposure](https://www.thesubtlety.com/cybercasestudies/cases/okta/)
+
+Okta was still finding downloads when Cloudflare detected activity in its own account. [Open the timeline →](https://www.thesubtlety.com/cybercasestudies/cases/okta/#timeline)
 
 [The unexpected Okta administrator report at 1Password](https://www.thesubtlety.com/cybercasestudies/cases/onepassword/)
 

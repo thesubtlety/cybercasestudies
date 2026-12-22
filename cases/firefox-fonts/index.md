@@ -22,6 +22,12 @@ In December 2021, Mozilla’s Bobby Holley described what reached users. The fir
 
 Holley named five components in the announcement. A footnote put three in Firefox 95, including Graphite. The other two were scheduled for the next release. [Mozilla · Firefox 95](https://hacks.mozilla.org/2021/12/webassembly-and-back-again-fine-grained-sandboxing-in-firefox-95/)
 
+## Decisions in this case
+
+### Paying for a test of the boundary itself
+
+Mozilla wanted to know whether the isolation would hold even if a library went wrong. It changed its reward program. Researchers could qualify by showing a failure of the sandbox itself, without first having to find a flaw in the library inside it. [Mozilla · Firefox 95](https://hacks.mozilla.org/2021/12/webassembly-and-back-again-fine-grained-sandboxing-in-firefox-95/)
+
 ## Read alongside
 
 [Ubuntu’s fixes for four printing vulnerabilities](https://www.thesubtlety.com/cybercasestudies/cases/ubuntu-print/)
@@ -48,7 +54,7 @@ On a hiking trip, a researcher saw a map disappear and had to decide whether to 
 
 - Mozilla · Firefox 95 · [WebAssembly and Back Again: Fine-Grained Sandboxing in Firefox 95](https://hacks.mozilla.org/2021/12/webassembly-and-back-again-fine-grained-sandboxing-in-firefox-95/)
 
-  Bobby Holley, December 6, 2021. Opening rollout summary, discussion of process costs and footnote 1 on Firefox 95 and 96.
+  Bobby Holley, December 6, 2021. Opening rollout summary, discussion of process costs and footnote 1 on Firefox 95 and 96. The opening also explains the change to the bug bounty program.
 
 ---
 

@@ -18,6 +18,12 @@ The researchers split those 1,209 cases by timing. In 1,112 the stop would have 
 
 That left 85 escapes in which the check would never have stopped the session. The researchers attributed 54 to limits of the decoys themselves. They attributed the other 31 to the way they had set up the experiment. [Anthropic · December 3](https://www.anthropic.com/research/honeytokens)
 
+## Decisions in this case
+
+### Limiting who could interrupt a session
+
+Someone who knew the decoy could deliberately interrupt other people’s work. Anthropic described letting each organization choose its own markers. A marker would stop a session only at the organization checking for it. If the marker became public, that organization could replace it. [Anthropic · December 3](https://www.anthropic.com/research/honeytokens)
+
 ## Read alongside
 
 [A canary token alert at Grafana Labs](https://www.thesubtlety.com/cybercasestudies/cases/grafana-canary/)
@@ -32,7 +38,7 @@ Grafana’s canary alerted people during a real incident. The team’s account s
 
 - Anthropic · December 3 · [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)
 
-  December 3, 2026. See “How effective are honeytokens?” and the figure caption. The 1,209 figure includes 11 stops estimated to occur after exposure. The check was replayed. If direct access is restricted, look up Anthropic’s “Containing AI agents with honeytokens”, December 3, 2026.
+  December 3, 2026. See “How effective are honeytokens?” and the figure caption. The 1,209 figure includes 11 stops estimated to occur after exposure. The check was replayed. The discussion of custom refusal strings covers organization-specific tokens and their replacement. If direct access is restricted, look up Anthropic’s “Containing AI agents with honeytokens”, December 3, 2026.
 
 - Anthropic · November 24 · [Measuring and mitigating agent sandbox escape with Siren](https://safeguards.anthropic.com/2026/siren/)
 

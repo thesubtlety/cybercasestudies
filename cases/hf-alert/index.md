@@ -24,6 +24,22 @@ The engineers could put a more precise time on one part of the expansion. In und
 
 Hugging Face changed which patterns of activity count as critical. The company said the revised system would page a responder about a high-severity warning “in minutes, any day of the week.” [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline) · [Hugging Face · July 16](https://huggingface.co/blog/security-incident-july-2026)
 
+## Decisions in this case
+
+### Deciding when to call the person on duty
+
+**In July**
+
+Several monitors picked up unusual behavior. The system recognized an attack when it put the signals together. It rated the alert too low to page the person on duty. [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline)
+
+**After the review**
+
+Hugging Face raised those patterns to critical severity and added a check for tokens used from unexpected locations. The team expected a high-severity warning to reach someone in minutes. It reported no repeat test of the original sequence. [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline) · [Hugging Face · July 16](https://huggingface.co/blog/security-incident-july-2026)
+
+### Replacing credentials on other clusters
+
+Investigators traced the intruder to one of the clusters of computers running Hugging Face’s core services. The team rebuilt that cluster. For credentials it went further, replacing those used across its infrastructure, even on clusters the team said the intruder hadn’t reached. [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline)
+
 ## Read alongside
 
 [A missing field in a security alert](https://www.thesubtlety.com/cybercasestudies/cases/missing-field/)
@@ -32,7 +48,7 @@ Reza Hosseinzadeh’s team could see a test in its logs and still had to work ou
 
 [OpenAI’s investigation of the Hugging Face intrusion](https://www.thesubtlety.com/cybercasestudies/cases/openai-call/)
 
-OpenAI first approached Hugging Face as a customer, then found evidence that its own agents were involved.
+OpenAI first approached Hugging Face as a customer, then found evidence that its own agents were involved. [Open the timeline →](https://www.thesubtlety.com/cybercasestudies/cases/openai-call/#timeline)
 
 ## Compare decisions
 
@@ -42,7 +58,7 @@ OpenAI first approached Hugging Face as a customer, then found evidence that its
 
 - Hugging Face · July 27 · [Anatomy of a Frontier Lab Agent Intrusion · A Technical Timeline of the July 2026 Incident](https://huggingface.co/blog/agent-intrusion-technical-timeline)
 
-  July 27, 2026. Compare the opening reconstruction with “How we intercepted and analyzed the attack” and item 6 in “What we changed”. The duration in the opening describes activity inside Hugging Face.
+  July 27, 2026. Compare the opening reconstruction with “How we intercepted and analyzed the attack” and item 6 in “What we changed”. The duration in the opening describes activity inside Hugging Face. Items 3 and 4 give the distinct scopes of credential replacement and rebuilding.
 
 - Hugging Face · July 16 · [Security incident disclosure — July 2026](https://huggingface.co/blog/security-incident-july-2026)
 

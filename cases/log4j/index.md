@@ -20,6 +20,12 @@ Nearly ten hours later, at 21:22, Cloudflare closed the report that had named th
 
 Background [Log4Shell on Wikipedia](https://en.wikipedia.org/wiki/Log4Shell)
 
+## Decisions in this case
+
+### Checking whose server had answered
+
+One report included a screenshot of a network lookup. The address belonged to Google. The documentation site used Google’s analytics library, and Cloudflare’s logging servers could contact only a short list of internal services. The team suspected the lookup came from Google. [Cloudflare · December 2021](https://blog.cloudflare.com/how-cloudflare-security-responded-to-log4j2-vulnerability/)
+
 ## Read alongside
 
 [OpenSSL’s 2022 severity downgrade](https://www.thesubtlety.com/cybercasestudies/cases/openssl/)
@@ -35,7 +41,7 @@ OpenSSL revised a critical rating after organizations tested the vulnerability o
 
 - Cloudflare · December 2021 · [How Cloudflare security responded to Log4j 2 vulnerability](https://blog.cloudflare.com/how-cloudflare-security-responded-to-log4j2-vulnerability/)
 
-  Timeline, December 9 at 16:57 UTC through December 10 at 21:22. Under “Addressing internal impact” the team describes its inventory and names the three services.
+  Timeline, December 9 at 16:57 UTC through December 10 at 21:22. Under “Addressing internal impact” the team describes its inventory and names the three services. See also the screenshot of the lookup involving the developer site and the discussion of Google’s analytics library immediately after it.
 
 ---
 

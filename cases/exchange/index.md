@@ -16,6 +16,18 @@ On June 27 Microsoft blocked tokens signed with that key in the web version of O
 
 In September, Microsoft suggested the key might have escaped in a file saved during a software crash. In March 2024 the investigators added a correction. They wrote that “we have not found a crash dump containing the impacted key material.” How the group got the key remained open. [Microsoft Security Response Center · 6 Sep 2023, updated 12 Mar 2024](https://www.microsoft.com/en-us/msrc/blog/2023/09/results-of-major-technical-investigations-for-storm-0558-key-acquisition) · [Cyber Safety Review Board · 2024](https://www.cisa.gov/sites/default/files/2025-03/CSRBReviewOfTheSummer2023MEOIntrusion508.pdf#page=8)
 
+## Decisions in this case
+
+### Which checks the shared software performed
+
+**In 2022**
+
+Microsoft’s mail developers thought the shared software checked whether a credential was valid for the service accepting it. The software checked the signature. The application still had to check where the credential belonged. [Microsoft Security Response Center · 6 Sep 2023, updated 12 Mar 2024](https://www.microsoft.com/en-us/msrc/blog/2023/09/results-of-major-technical-investigations-for-storm-0558-key-acquisition)
+
+**After the incident**
+
+Microsoft said it added the missing check to the shared software and updated the mail system to use it. That answered why the mail system had accepted the credential. How the signing key left Microsoft remained unresolved. [Microsoft Security Response Center · 6 Sep 2023, updated 12 Mar 2024](https://www.microsoft.com/en-us/msrc/blog/2023/09/results-of-major-technical-investigations-for-storm-0558-key-acquisition)
+
 ## Read alongside
 
 [CISA’s detection exercise at a critical infrastructure operator](https://www.thesubtlety.com/cybercasestudies/cases/cisa/)
@@ -38,7 +50,7 @@ CISA’s operators could name six management servers they temporarily lost acces
 
 - Microsoft Security Response Center · 6 Sep 2023, updated 12 Mar 2024 · [Results of Major Technical Investigations for Storm-0558 Key Acquisition](https://www.microsoft.com/en-us/msrc/blog/2023/09/results-of-major-technical-investigations-for-storm-0558-key-acquisition)
 
-  Start with the dated correction at the top. It qualifies the account below it and explains what changed in Microsoft’s assessment.
+  Start with the dated correction at the top. It qualifies the account below it and explains what changed in Microsoft’s assessment. See also the account of the mail system’s 2022 change and the library update under remediation.
 
 ---
 

@@ -22,6 +22,12 @@ On January 26, 2026, React disclosed more ways the server could stop responding 
 
 The researchers had been examining an earlier emergency patch for React2Shell. React said that patch still protected against the original remote code execution flaw. The repeated corrections concerned availability. [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
 
+## Decisions in this case
+
+### Limiting the update in a shared project
+
+A team keeping a mobile app and a website in the same repository had a second concern. Updating React itself could leave the mobile app with incompatible versions. The React team told those developers to update just the affected server packages if they were present. [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
+
 ## Read alongside
 
 [Which Ubuntu releases needed the OpenSSH fix](https://www.thesubtlety.com/cybercasestudies/cases/openssh-review/)
@@ -36,7 +42,7 @@ Ubuntu traced an OpenSSH flaw to a change made fourteen years after the original
 
 - React team · [Denial of Service and Source Code Exposure in React Server Components](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
 
-  December 11, 2025, updated January 26, 2026. Compare the opening update with “Denial of Service” and “Timeline” for December 4–11 and January 26.
+  December 11, 2025, updated January 26, 2026. Compare the opening update with “Denial of Service” and “Timeline” for December 4–11 and January 26. The React Native section distinguishes a shared repository from a standalone app.
 
 - Next.js team · [Next.js Security Update · December 11, 2025](https://nextjs.org/blog/security-update-2025-12-11)
 

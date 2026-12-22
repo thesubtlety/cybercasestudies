@@ -18,6 +18,18 @@ Low put the dates in perspective for the community. “The logs only go back 29 
 
 Low told ordinary users they had nothing to do. For people who ran tools that relied on MapRoulette’s old API keys, reopening the site left a problem. The service had stopped accepting those keys. [Jake Low · MapRoulette](https://community.openstreetmap.org/t/maproulette-security-incident-october-2026/148566)
 
+## Decisions in this case
+
+### Retiring the old keys
+
+**Before the outage**
+
+Some contributors used keys to run tools outside the MapRoulette website. A key could also be stored in a contributor’s OpenStreetMap preferences. [Jake Low · MapRoulette](https://community.openstreetmap.org/t/maproulette-security-incident-october-2026/148566)
+
+**When the site returned**
+
+MapRoulette had stopped accepting all its old keys. A contributor could still see a key in OpenStreetMap preferences and use the website again, yet the same key would fail in an outside tool. [Jake Low · MapRoulette](https://community.openstreetmap.org/t/maproulette-security-incident-october-2026/148566)
+
 ## Read alongside
 
 [GitHub’s investigation of a flaw in code uploads](https://www.thesubtlety.com/cybercasestudies/cases/github-push/)

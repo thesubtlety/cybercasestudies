@@ -16,6 +16,12 @@ If an expected alert never arrived, the engineers got a message in Slack. For al
 
 Engineers could also repeat a simulation after a red-team review to check a new detection. WATCH kept recognized test alerts out of the live incident queue. The timer ended at delivery, before any responder had to investigate or stop the activity. [Evan Baltman · GitLab](https://about.gitlab.com/blog/automated-detection-testing-framework/)
 
+## Decisions in this case
+
+### Keeping test alerts out of the incident queue
+
+GitLab wanted a test warning to make the whole trip through its monitoring systems. At the receiving end, the team compared the arrival time, the identity involved and the rule that fired with a registered test. That let engineers count the delivery without asking an incident responder to investigate it. [Evan Baltman · GitLab](https://about.gitlab.com/blog/automated-detection-testing-framework/)
+
 ## Read alongside
 
 [A missing field in a security alert](https://www.thesubtlety.com/cybercasestudies/cases/missing-field/)

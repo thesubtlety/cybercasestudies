@@ -20,6 +20,18 @@ Staff posted the notice by hand on April 27. Grafana restored automation after r
 
 On May 12 the team finished its investigation. Grafana reported finding no changes to its code, unauthorized access to production systems or exposure of customer data. [Grafana Labs · May 16](https://grafana.com/blog/grafana-security-update-post-incident-review-for-github-workflow-vulnerability-and-whats-next/)
 
+## Decisions in this case
+
+### What had to run before automation returned
+
+**April 26**
+
+An automated job on GitHub exposed credentials. A decoy alerted Grafana when someone tried it. Responders still needed to check the jobs themselves. [Grafana Labs · May 16](https://grafana.com/blog/grafana-security-update-post-incident-review-for-github-workflow-vulnerability-and-whats-next/) · [Grafana Labs · August 25](https://grafana.com/blog/canary-tokens-learn-all-about-the-unsung-heroes-of-security-at-grafana-labs/)
+
+**On restarting**
+
+Grafana ran three tools to check for exposed secrets and risky workflows. It made two checks routine. Gato-X would inspect all its GitHub Actions, and zizmor became a required step in the build process. [Grafana Labs · May 16](https://grafana.com/blog/grafana-security-update-post-incident-review-for-github-workflow-vulnerability-and-whats-next/)
+
 ## Read alongside
 
 [Testing honeytokens in recorded AI agent sessions](https://www.thesubtlety.com/cybercasestudies/cases/honeytokens/)
@@ -42,7 +54,7 @@ Cloudflare could match the employees who received suspicious texts to sign-in re
 
 - Grafana Labs · May 16 · [Post-incident review for GitHub workflow vulnerability and what’s next](https://grafana.com/blog/grafana-security-update-post-incident-review-for-github-workflow-vulnerability-and-whats-next/)
 
-  Joe McManus, May 16, 2025. Read “Integrity” and “Availability” for the review of code changes, deployment pause, manual notice and conditions for restarting automation.
+  Joe McManus, May 16, 2025. Read “Integrity” and “Availability” for the review of code changes, deployment pause, manual notice and conditions for restarting automation. The account of the vulnerable workflow describes the required checks.
 
 - Grafana Labs · August 25 · [Canary tokens at Grafana Labs](https://grafana.com/blog/canary-tokens-learn-all-about-the-unsung-heroes-of-security-at-grafana-labs/)
 

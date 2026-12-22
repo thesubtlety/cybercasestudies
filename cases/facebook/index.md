@@ -26,6 +26,18 @@ In December 2024, Ireland’s Data Protection Commission put the number of accou
 
 ATT&CK context · [Stealing credentials · Credential Access (TA0006)](https://attack.mitre.org/tactics/TA0006/)
 
+## Decisions in this case
+
+### Which profile preview to restore
+
+**Before the suspension**
+
+People could check how their profile looked to the public or pick a particular person and see it through that person’s eyes. Facebook suspended the whole feature during the review. [Facebook · security update](https://about.fb.com/news/2018/09/security-update/)
+
+**May 2019**
+
+Facebook announced the return of the public preview alone. The company said that version had escaped the flaw and that far more people used it. [Facebook · security update](https://about.fb.com/news/2018/09/security-update/)
+
 ## Read alongside
 
 [Coinbase’s investigation of two Firefox vulnerabilities](https://www.thesubtlety.com/cybercasestudies/cases/coinbase/)

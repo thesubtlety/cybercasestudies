@@ -34,6 +34,28 @@ During the incident, customers had suspended about 3,000 sites. With firewall ru
 
 After deploying the updates, staff went back through the suspensions. They brought back the sites customers had taken offline because of the PHP flaws. They left sites suspended for other reasons alone. [Kinsta · October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
 
+## How Kinsta decided the sites were protected
+
+Reconstructed timeline · 2026 · UTC
+
+Kinsta saw requests targeting the flaws before patches were available. Engineers put firewall rules and a temporary change to PHP in place while they waited. [October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
+
+**Oct 21 14:24** · The first patched version, PHP 8.5.12, reached Kinsta’s own package server. [October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
+
+**15:54** · Engineers began installing it on sites running PHP 8.5. They would test and deploy each version as it arrived. [October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
+
+**By 17:45** · The team had updated tens of thousands of containers. Sites using PHP 8.3 joined the rollout that evening. [October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
+
+**22:28** · The team began updating sites on three older versions, PHP 7.4, 8.0 and 8.1. Kinsta relied on Freexian to keep those versions patched. [October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
+
+**23:25** · The fixes for PHP 8.2 and 8.4 arrived together. [October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
+
+**Oct 22 01:37** · Engineers began installing those two versions. [October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
+
+**04:31** · About half a percent of the containers still needed attention. At Kinsta that meant 1,888 installations. [October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
+
+**08:26** · Kinsta closed the incident. Patches and temporary safeguards together covered every site. Engineers kept checking individual installations with the safeguards in place. [October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
+
 ## Read alongside
 
 [Exchange security changes and calendar sharing in Hamburg](https://www.thesubtlety.com/cybercasestudies/cases/hamburg/)

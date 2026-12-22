@@ -22,6 +22,12 @@ Azets, the agency’s internal auditor, found that the failed calls “did not i
 
 The auditors’ recommendations extended to the plans themselves. They wanted paper copies of the emergency and incident procedures kept off site, where people could get at them even if the agency’s own systems were unavailable. [Azets · Internal audit](https://www.sepa.org.uk/media/ukwpk0f3/azets-cyber-attack-response.pdf#page=18)
 
+## Decisions in this case
+
+### Getting the emergency team together
+
+SEPA had arranged for a conferencing service that ran separately from its network. Two members of the emergency team had the software on an isolated device. They could call the 9:30 meeting while the agency’s own services were down. [Azets · Emergency meeting](https://www.sepa.org.uk/media/ukwpk0f3/azets-cyber-attack-response.pdf#page=7)
+
 ## Read alongside
 
 [Hugging Face’s response to the OpenAI evaluation incident](https://www.thesubtlety.com/cybercasestudies/cases/hf-alert/)
@@ -41,6 +47,10 @@ At Hugging Face, the monitoring system recognized an attack but failed to give i
 - SEPA · Recovery report · [SEPA’s response and recovery from a major cyber-attack](https://www.sepa.org.uk/media/fjcc1aef/sepas-response-and-recovery-from-a-major-cyber-attack.pdf#page=5)
 
   October 27, 2021. See chief executive Terry A’Hearn’s foreword (PDF p. 2) and the timeline (p. 5) for the first meeting and the later finding about data theft.
+
+- Azets · Emergency meeting · [SEPA Internal Audit Report 2020/21 · Cyber Attack – Response](https://www.sepa.org.uk/media/ukwpk0f3/azets-cyber-attack-response.pdf#page=7)
+
+  PDF p. 7, “Invocation of the Emergency Management Team”. The auditors describe the separate conferencing service and the isolated device.
 
 ---
 

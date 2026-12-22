@@ -22,7 +22,17 @@ On October 20, Okta gave 1Password more logs. The first analysis had covered onl
 
 1Password reported that the activity stayed within its Okta account. Investigators found no access to 1Password users’ data. [1Password · October 2023](https://1password.com/blog/okta-incident)
 
+## Decisions in this case
+
+### Asking an administrator to sign in again
+
+After investigating the support incident, Okta offered customers an early-access setting. With it turned on, a change in network location would make an administrator sign in again. Okta’s announcement doesn’t tell us whether 1Password turned it on. [Okta · November 3](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
+
 ## Read alongside
+
+[Okta’s revised count of support system exposure](https://www.thesubtlety.com/cybercasestudies/cases/okta/)
+
+A second customer gave Okta an address that led investigators to the missing download records. [Open the timeline →](https://www.thesubtlety.com/cybercasestudies/cases/okta/#timeline)
 
 [1Password’s November 2026 production breach](https://www.thesubtlety.com/cybercasestudies/cases/onepassword-release/)
 
@@ -56,7 +66,7 @@ After the same supplier breach, Cloudflare found credentials that still connecte
 
 - Okta · November 3 · [Unauthorized Access to Okta’s Support Case Management System](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
 
-  See the account of the two ways to open an attachment and the investigation timeline from September 29 to October 17. BeyondTrust supplied an address on October 13. Okta identified the account on October 16.
+  See the account of the two ways to open an attachment and the investigation timeline from September 29 to October 17. BeyondTrust supplied an address on October 13. Okta identified the account on October 16. The remediation section describes the optional early-access setting for administrator sessions.
 
 ---
 

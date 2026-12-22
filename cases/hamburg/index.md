@@ -30,6 +30,12 @@ On December 7 Hamburg warned that it was about to introduce restrictions. Shared
 
 Microsoft released another security update the next day. The release notes said the fix for the new webmail flaw was still to come. “Until then, mitigation is required.” [Exchange Team · December 8](https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442)
 
+## Decisions in this case
+
+### Keeping the emergency update service working
+
+A server could keep a protection it had already downloaded and still miss the next one. Microsoft said a change to its delivery service meant servers needed the June update or a later one to use new protection files from July onward. Existing measures would keep working. [Exchange Team · June 9](https://techcommunity.microsoft.com/blog/exchange/released-june-2026-exchange-server-security-updates/4524491)
+
 ## Read alongside
 
 [Kinsta’s response to the PHP2Shell vulnerabilities](https://www.thesubtlety.com/cybercasestudies/cases/kinsta/)
@@ -52,7 +58,7 @@ Kinsta kept two safeguards in place while checking installations. It also had to
 
 - Exchange Team · June 9 · [Released · June 2026 Exchange Server security updates](https://techcommunity.microsoft.com/blog/exchange/released-june-2026-exchange-server-security-updates/4524491)
 
-  See “CVE-2026-42897 mitigations after installation” and the FAQ about known issues. The team recommends retaining protection even after the June update.
+  See “CVE-2026-42897 mitigations after installation” and the FAQ about known issues. The team recommends retaining protection even after the June update. See also the update about continued operation of the Exchange Emergency Mitigation service.
 
 - Exchange Team · July 14 · [Released · July 2026 Exchange Server security updates](https://techcommunity.microsoft.com/blog/Exchange/released-july-2026-exchange-server-security-updates/4534146)
 

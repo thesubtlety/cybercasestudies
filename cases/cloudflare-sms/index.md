@@ -18,6 +18,16 @@ Responders matched the recipients against the sign-in logs. They saw that “the
 
 ATT&CK context · [Stealing credentials · Credential Access (TA0006)](https://attack.mitre.org/tactics/TA0006/)
 
+## Decisions in this case
+
+### How Cloudflare responded to the three employees
+
+Responders started scans on the devices of the three people who entered their passwords. Cloudflare said none of the three received a reprimand. The company wanted employees who made mistakes to feel safe telling the security team what had happened. [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
+
+### When the website block took effect
+
+Cloudflare’s web filter recognized the new domain and blocked it. Some employees had already clicked. When the intruder tried the passwords, the hardware keys those employees already used for sign-in stopped the attempt. [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
+
 ## Read alongside
 
 [A canary token alert at Grafana Labs](https://www.thesubtlety.com/cybercasestudies/cases/grafana-canary/)
@@ -37,7 +47,7 @@ The workplace study counted employees who reported a simulated phish immediately
 
 - Cloudflare · August 2022 · [The mechanics of a sophisticated phishing scam and how we stopped it](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
 
-  See the opening paragraphs on routine reports and family members, the sign-in log review and the response timeline. The timeline says 22:49 UTC for sending and 22:50 for employee reports. The opening narrative uses 22:50 for the start.
+  See the opening paragraphs on routine reports and family members, the sign-in log review and the response timeline. The timeline says 22:49 UTC for sending and 22:50 for employee reports. The opening narrative uses 22:50 for the start. See response steps 1 and 2 for the timing of the block and the device scans, then the third lesson on reporting mistakes.
 
 ---
 

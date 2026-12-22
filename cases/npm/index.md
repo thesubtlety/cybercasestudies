@@ -16,6 +16,12 @@ For people installing software, the important copy was the one still on npm. Git
 
 ATT&CK context · [Taking data out · Exfiltration (TA0010)](https://attack.mitre.org/tactics/TA0010/)
 
+## Decisions in this case
+
+### Resetting passwords from a seven-year-old list
+
+The archive dated to 2015. By March 2022 npm had already introduced email verification for accounts without two-factor authentication. When investigators found the old records in the stolen backup, GitHub reset the affected users’ passwords and began emailing them. [GitHub · 26 May–2 Jun 2022](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
+
 ## Read alongside
 
 [Ubuntu’s rebuild after the XZ backdoor](https://www.thesubtlety.com/cybercasestudies/cases/ubuntu-xz/)
@@ -34,7 +40,7 @@ Facebook’s investigators worked out whose profile information someone had read
 
 - GitHub · 26 May–2 Jun 2022 · [npm security update on the stolen OAuth tokens](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
 
-  “Unauthorized access to npm infrastructure” dates the backup and inventory separately. Its last two paragraphs distinguish private copies from the integrity checks on published versions.
+  “Unauthorized access to npm infrastructure” dates the backup and inventory separately. Its last two paragraphs distinguish private copies from the integrity checks on published versions. The discussion of the 2015 archive and the notifications section describe password resets.
 
 ---
 

@@ -52,6 +52,32 @@ On December 17, 1Password described changes at both ends of the incident. Compan
 
 The system also began issuing a fresh publishing credential for each build that qualified. A job that built one repository’s software could use that credential to publish only that repository’s images. [1Password · Publishing credentials](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Publishing%20credentials%20are%20now%20issued)
 
+## What the rollback stopped
+
+Reconstructed timeline · 2026 · UTC
+
+1Password began investigating on November 19. Its reports give no time for the first warning. The 24 minutes measure how long the altered service ran in production. [First notice](https://1password.com/blog/update-on-nov-2026-security-incident#:~:text=1Password%20began%20investigating%20indications) · [Timeline](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=First%20use%20of%20the%20stolen%20token)
+
+**Nov 14** · A developer ran a fake interview exercise on a personal computer. Investigators believe the intruder used an existing connection to reach the work computer. [The interview](https://1password.com/blog/security-incident-technical-analysis-nov-2026#stage-0)
+
+**Nov 17 20:35** · Investigators traced the first use of the stolen GitHub token to 20:35. The intruder began copying code eight minutes later. [Timeline](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=First%20use%20of%20the%20stolen%20token)
+
+**Nov 19 13:46** · The altered service went live. One second later it began copying account records. [Timeline](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=First%20use%20of%20the%20stolen%20token)
+
+**13:53** · The intruder began downloading the copies. [Timeline](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=First%20use%20of%20the%20stolen%20token)
+
+**14:11** · 1Password rolled back the service and paused new deployments. [Timeline](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=First%20use%20of%20the%20stolen%20token) · [Rollback](https://1password.com/blog/security-incident-technical-analysis-nov-2026#stage-8)
+
+**14:17** · The intruder’s next release job succeeded. The pause kept it out of production. [Timeline](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=First%20use%20of%20the%20stolen%20token) · [Rollback](https://1password.com/blog/security-incident-technical-analysis-nov-2026#stage-8)
+
+**14:23** · The intruder was still downloading logs containing credentials. [Timeline](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=First%20use%20of%20the%20stolen%20token)
+
+**15:09** · The intruder tried to deploy the same service from a different repository. An existing rule blocked the change. [Timeline](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=First%20use%20of%20the%20stolen%20token) · [Service isolation](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Service%20isolation)
+
+**15:41** · In under two minutes the intruder tried eleven times to reactivate a suspended application. [Timeline](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=First%20use%20of%20the%20stolen%20token) · [Rollback](https://1password.com/blog/security-incident-technical-analysis-nov-2026#stage-8)
+
+**Nov 26** · 1Password recorded the last attempt it saw to regain access. [Account access](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026#:~:text=Malicious%20service%20rolled%20back%20and%20credentials%20rotated)
+
 ## Decisions in this case
 
 ### Enforcing the remote access policy
@@ -71,6 +97,8 @@ The system also began issuing a fresh publishing credential for each build that 
 ### Choosing which secrets to replace
 
 For jobs that used a dedicated vault, responders treated every secret the token could reach as exposed. Revoking the token cut off future access. Replacing the secrets was a separate job. Engineers could change each secret once in the vault, however many repositories relied on it. [1Password · Credential review](https://1password.com/blog/security-incident-technical-analysis-nov-2026#:~:text=Secrets%20delivered%20by%201Password)
+
+[Compare with Bitrise →](https://www.thesubtlety.com/cybercasestudies/cases/bitrise-reads/#decision-rotation-scope) A production counter showed 46 reads in twelve minutes. It couldn’t name a single secret.
 
 ### Restricting changes to shared build files
 

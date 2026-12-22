@@ -26,6 +26,12 @@ The House investigation had already counted how often a search turned up persona
 
 Background [The Equifax breach on Wikipedia](https://en.wikipedia.org/wiki/2017_Equifax_data_breach)
 
+## Decisions in this case
+
+### Taking the dispute portal offline
+
+On July 29, 2017, Equifax renewed a certificate on a device that inspected the portal’s traffic. Staff immediately saw suspicious transfers. The following day they found problems in the application and saw more traffic involving a second address. Equifax took the portal offline for emergency maintenance. [House Oversight · July 29–30](https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf#page=3)
+
 ## Read alongside
 
 [Remote access at the British Library](https://www.thesubtlety.com/cybercasestudies/cases/british-library/)
@@ -53,6 +59,10 @@ The British Library’s governance group flagged a change in supplier access bef
 - US indictment · Allegations · [United States v. Wu Zhiyong et al. · Indictment](https://www.justice.gov/d9/press-releases/attachments/2020/02/10/wu_zhiyong_indictment.pdf#page=8)
 
   Northern District of Georgia, January 28, 2020. Paragraphs 9 and 14(c), (g) and (p), PDF pp. 6, 8, 9 and 11. The dates and actions are allegations. The House report supplies the count of queries that returned personal information.
+
+- House Oversight · July 29–30 · [The Equifax Data Breach · Emergency shutdown](https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf#page=3)
+
+  The executive summary on page 3 describes the certificate renewal, the two observations and the shutdown.
 
 ---
 

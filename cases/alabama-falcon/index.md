@@ -20,6 +20,18 @@ CrowdStrike gave customers a way to delay those changes too. Alabama split the r
 
 Background [The CrowdStrike outage on Wikipedia](https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages)
 
+## Decisions in this case
+
+### Which updates the campus could delay
+
+**July 19**
+
+Alabama had already chosen to hold back major versions of the sensor on critical machines. That setting left the daily changes to what the sensor looked for untouched. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
+
+**After the outage**
+
+CrowdStrike let customers delay content updates too. Alabama put test machines first, then less critical machines in use. Critical systems would receive the update last. The campus didn’t specify what would halt that sequence. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
+
 ## Read alongside
 
 [Kinsta’s response to the PHP2Shell vulnerabilities](https://www.thesubtlety.com/cybercasestudies/cases/kinsta/)

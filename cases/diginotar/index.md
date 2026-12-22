@@ -20,6 +20,12 @@ On September 6 Mozilla announced a second set of updates. This time Firefox woul
 
 Background [DigiNotar on Wikipedia](https://en.wikipedia.org/wiki/DigiNotar)
 
+## Decisions in this case
+
+### Ending trust in the issuer
+
+Mozilla had worked with other issuers to block individual certificates. DigiNotar had revoked some six weeks earlier without telling Mozilla. The full extent was still uncertain, and Mozilla had reports of actual use. It decided to remove DigiNotar from its program permanently. [Mozilla · September 2](https://blog.mozilla.org/security/2011/09/02/diginotar-removal-follow-up/)
+
 ## Read alongside
 
 [Cornell’s replacement of InCommon certificates](https://www.thesubtlety.com/cybercasestudies/cases/incommon/)
@@ -42,7 +48,7 @@ When Mozilla blocked eight eMudhra certificates, it could time delivery to Firef
 
 - Mozilla · September 2 · [DigiNotar Removal Follow Up](https://blog.mozilla.org/security/2011/09/02/diginotar-removal-follow-up/)
 
-  See the account of the initial Google report and the section “Staat der Nederlanden Certificates” for the government request, the separate issuing process and the audit. September 2. See the three paragraphs on the Dutch government’s PKIoverheid program.
+  See the account of the initial Google report and the section “Staat der Nederlanden Certificates” for the government request, the separate issuing process and the audit. The three reasons at the beginning explain permanent removal. September 2. See the three paragraphs on the Dutch government’s PKIoverheid program.
 
 - Mozilla · September 6 · [Additional protection against fraudulent DigiNotar certificates](https://www.mozilla.org/en-US/security/advisories/mfsa2011-35/)
 

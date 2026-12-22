@@ -28,11 +28,39 @@ On May 26, with the review of code changes complete, Grafana began to lift the f
 
 Grafana asked Mandiant to check its logs independently. According to Grafana, Mandiant found no evidence of code tampering in public organizations or production repositories delivered to users. The review could address what users received. The intruder already had a copy of the private material. [Grafana Labs · June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
 
+## When could a repository reopen?
+
+Reconstructed timeline · 2026 · UTC
+
+The June review gives two different dates for when Grafana finished suspending all its GitHub apps. It dates the decisions to widen credential checks and freeze changes separately. [June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
+
+**May 11 19:21** · Compromised software ran on Grafana’s build machines. The team replaced the credentials it believed had leaked. [June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/) · [May 19](https://grafana.com/blog/grafana-labs-security-update-latest-on-tanstack-npm-supply-chain-ransomware-incident/)
+
+**May 14 13:28** · Grafana later traced the start of the repository downloads to this afternoon, two days before its security team learned of the ransom demand. [June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
+
+**May 15 20:57** · The group that had copied the code published a ransom demand. [June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
+
+**May 16 08:30** · Grafana’s security team learned of the demand and set out to verify it. [June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
+
+**17:39** · The team confirmed the intrusion and declared an incident. [June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
+
+**19:33** · Responders had replaced or suspended the credentials and apps they knew were affected. They widened the review to everything the intruder could have reached. [June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
+
+**May 17 17:51** · Investigators had identified the malicious build jobs and rotated the secrets they exposed. Other credentials in those repositories were still under review. [June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
+
+**23:23** · The team confirmed that it had replaced or suspended the last credential the intruder might have reached. [June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
+
+**May 18 03:08** · Grafana began freezing all but critical code changes and deployments. [June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
+
+**May 26 10:58** · With the code review complete, Grafana began reopening repositories one at a time. Each also had to use short-lived credentials limited to the work at hand. [June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
+
 ## Decisions in this case
 
 ### Going beyond the list of exposed credentials
 
 At 17:51 UTC on May 17, the team had identified every malicious run it knew of and replaced the secrets on its final list. It took another five and a half hours to account for the wider set of credentials that might have been accessible. [Grafana Labs · June 23](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
+
+[Compare with Cloudflare →](https://www.thesubtlety.com/cybercasestudies/cases/cloudflare/#decision-rotation-exceptions) Responders left four credentials alone because they thought nobody used them. One still gave its holder administrator access to Jira.
 
 ### Checking what reached customers
 
@@ -65,7 +93,7 @@ In Grafana’s separate 2025 incident, a decoy credential sounded the alarm. The
 
 - Grafana Labs · June 23 · [Post-incident review for TanStack npm supply chain ransom incident](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
 
-  Joe McManus, June 23, 2026. See the opening account of Mandiant’s review, the revised scope of the download and the May 16–27 timeline. The summary and timeline disagree on the day all apps were suspended. Both describe the wider action.
+  Joe McManus, June 23, 2026. See the opening account of Mandiant’s review, the revised scope of the download and the May 11–27 timeline. The summary and timeline disagree on the day all apps were suspended. Both describe the wider action.
 
 ---
 

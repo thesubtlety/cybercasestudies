@@ -26,7 +26,15 @@ Mercari gave customers a way to prove their identity with Japan’s My Number ca
 
 In July 2026 Karino reported that financial losses from large-scale phishing were “effectively zero” where Mercari required passkeys. Where customers had a choice, he said losses fell sharply as adoption grew. He gave no loss totals for either group. [Tatsuya Karino · 2026](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
 
-Karino also saw customers abandon services when they couldn’t register. Others got locked out and contacted support. Mercari was moving accounts toward stricter sign-in requirements in stages, according to risk. [Tatsuya Karino · 2026](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
+Karino also saw customers abandon services when they couldn’t register. Others got locked out and contacted support. [Tatsuya Karino · 2026](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
+
+Mercari had changed its mind about email links. A customer could now register a passkey, lose the password option and still have a way back in by email. For accounts that met Mercari’s risk threshold, the email option disappeared too. Two customers who had both registered passkeys could now have different ways to sign in. [Tatsuya Karino · 2026](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
+
+## Decisions in this case
+
+### What a customer could recover
+
+By July 2026 a customer who had lost a passkey and access to both email and phone could prove identity with a My Number card or an identity document and a selfie. Mercari let the customer restore contact details and register a passkey. Recovery left the password disabled. [Tatsuya Karino · 2026](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
 
 ## Read alongside
 
@@ -50,7 +58,7 @@ Google paid more for hardware and followed the work that reached its support des
 
 - Tatsuya Karino · 2026 · [Bridging the Gap Between Passwords and Passkeys with Risk-Based Authentication](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
 
-  July 30, 2026. The opening recap separates financial losses where passkeys were required and optional. The conclusion describes the gradual transition.
+  July 30, 2026. The opening recap separates financial losses where passkeys were required and optional. The conclusion describes the gradual transition. The table of account types and the login and recovery sections explain when an email link stayed available and what recovery restored.
 
 ---
 

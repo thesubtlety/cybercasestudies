@@ -28,6 +28,12 @@ Instructors got one extra day to file grades, until 5 p.m. Wednesday. The regist
 
 Spring grades appeared in the student portal after 5 p.m. Idaho State told students in the first summer session that the delay had pushed their aid payments to May 14. A later notice confirmed full Canvas access for faculty and students. [Idaho State · Academic Affairs](https://www.isu.edu/academicaffairs/canvas-cybersecurity-incident/) · [Idaho State IT](https://tigertracks.isu.edu/TDClient/1950/Portal/KB/Article/170030/Canvas-Security-Incident)
 
+## Decisions in this case
+
+### Grading work students had already handed in
+
+Students could arrange to resubmit work they had turned in but that an instructor hadn’t graded. They had until 9 a.m. on May 11. If an instructor had to leave an assignment out, the guide said to remove its possible points from the course total too. [Idaho State · Academic Affairs](https://www.isu.edu/academicaffairs/canvas-cybersecurity-incident/)
+
 ## Read alongside
 
 [Rescheduling Illinois finals during the Canvas outage](https://www.thesubtlety.com/cybercasestudies/cases/illinois/)

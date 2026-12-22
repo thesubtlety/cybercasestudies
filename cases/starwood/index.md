@@ -28,6 +28,12 @@ Six days later the investigators could read them. One held guest data. The other
 
 In his Senate testimony Sorenson explained why the first figure guests heard had changed. Investigators initially allowed for about 500 million guest records. Removing duplicates and doing further analysis brought the estimate down to 383 million. Even then a guest who appeared more than once could still account for several records. [Arne Sorenson · Senate testimony](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Soresnson%20Testimony.pdf#page=2)
 
+## Decisions in this case
+
+### What the offer to Canadian guests covered
+
+Marriott offered affected Canadians a year of monitoring for their information appearing online. Canada’s privacy commissioner pointed out that someone applying for credit in a guest’s name might never post that information publicly. A service watching for credit applications could catch something the first service missed. [Canada · Privacy finding](https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2022/pipeda-2022-005/?wbdisable=true)
+
 ## Read alongside
 
 [A former state employee’s administrator account](https://www.thesubtlety.com/cybercasestudies/cases/state-accounts/)
@@ -46,7 +52,7 @@ UnitedHealth could identify the first portal the intruders used and the sign-in 
 
 - Canada · Privacy finding · [Hotel chain discovers breach of customer database following acquisition of a competitor](https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2022/pipeda-2022-005/?wbdisable=true)
 
-  Office of the Privacy Commissioner of Canada, PIPEDA findings 2022-005, July 15, 2022. Read paragraphs 30–31 and 58(4) for the assurances and account groups, 21, 26 and 39 for the intrusion and alert, and 7 and 65 for the response and its limits.
+  Office of the Privacy Commissioner of Canada, PIPEDA findings 2022-005, July 15, 2022. Read paragraphs 30–31 and 58(4) for the assurances and account groups, 21, 26 and 39 for the intrusion and alert, and 7 and 65 for the response and its limits. The discussion of monitoring distinguishes online searches from credit monitoring.
 
 - Arne Sorenson · Senate testimony · [Testimony of Arne Sorenson, President and CEO of Marriott International](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Soresnson%20Testimony.pdf#page=2)
 

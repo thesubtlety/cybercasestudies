@@ -26,6 +26,12 @@ By March 1 the company reported removing more than 80,000 distinct cached pages.
 
 Background [Cloudbleed on Wikipedia](https://en.wikipedia.org/wiki/Cloudbleed)
 
+## Decisions in this case
+
+### Clearing copies outside Cloudflare
+
+Cloudflare worked with search engines to remove most of the cached pages it knew about before announcing the leak. For some sites the team asked the search engine to clear and revisit the entire site. Those requests made even the count of 80,000 pages an underestimate. [Cloudflare · 2017](https://blog.cloudflare.com/quantifying-the-impact-of-cloudbleed/)
+
 ## Read alongside
 
 [MapRoulette’s review of exposed user data](https://www.thesubtlety.com/cybercasestudies/cases/maproulette/)

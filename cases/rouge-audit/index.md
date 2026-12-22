@@ -24,6 +24,12 @@ Rouge Valley notified 669 more patients at Centenary. Then the hospital told the
 
 The hospital tested a change that would record the selection of a name. When the commissioner reviewed it, the hospital was still waiting for its host to accept the change. [Ontario IPC · Audit findings](https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/169162/1/document.do#page=31)
 
+## Decisions in this case
+
+### Who had to keep the audit history
+
+Ontario’s privacy commissioner ordered the hospital to record even the selection of a patient’s name. The order also reached the contract with the company hosting the system. The two parties had to spell out who would keep the records and make them available for an audit. [Ontario IPC · Order](https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/169162/1/document.do#page=45)
+
 ## Read alongside
 
 [An audit of patient chart access at CHEO](https://www.thesubtlety.com/cybercasestudies/cases/cheo-audit/)
@@ -47,6 +53,10 @@ At the Children’s Hospital of Eastern Ontario, clicks inside patient records l
 - Ontario IPC · Audit findings · [PHIPA Order HO-013 · Rouge Valley Health System](https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/169162/1/document.do#page=31)
 
   Printed pp. 24–28, especially pp. 27–28 on the six months of logs, the missing selection and the test. See also order provisions 1 and 2(a) on audit coverage and the hosting agreement.
+
+- Ontario IPC · Order · [PHIPA Order HO-013 · Rouge Valley Health System](https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/169162/1/document.do#page=45)
+
+  PDF p. 45, provisions 1 and 2(a). The commissioner specifies what must be recorded and who must settle the terms for keeping it.
 
 ---
 

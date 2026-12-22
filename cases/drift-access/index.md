@@ -20,6 +20,18 @@ Over the next four days, Cloudflare began reconnecting other services with fresh
 
 On September 2, Cloudflare notified affected customers by email and through its dashboard. It advised customers to treat anything they had shared in the case text as compromised. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
 
+## Decisions in this case
+
+### Replacing credentials for connected services
+
+**Before the warning**
+
+Drift could reach Cloudflare’s Salesforce account. Salesloft disconnected it on August 20. Other services still had connections of their own. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
+
+**During recovery**
+
+Cloudflare disconnected the other integrations too. It issued fresh credentials and set up weekly replacements for those services. The 104 Cloudflare API tokens found in customer messages were a separate group. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
+
 ## Read alongside
 
 [Cloudflare’s second investigation after the Okta breach](https://www.thesubtlety.com/cybercasestudies/cases/cloudflare/)
@@ -38,7 +50,7 @@ Mozilla could block a set of certificates in Firefox within hours, then had to r
 
 - Cloudflare · Incident report · [The impact of the Salesloft Drift breach on Cloudflare and our customers](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
 
-  September 2025. Opening scope and “Cloudflare’s response and remediation,” then the dated entries for August 20, 23, 25, 26–29 and September 2.
+  September 2025. Opening scope and “Cloudflare’s response and remediation,” then the dated entries for August 20, 23, 25, 26–29 and September 2. The second response priority describes weekly rotation for connected services.
 
 ---
 

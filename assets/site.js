@@ -33,7 +33,7 @@ function createSearch(search,result,topics){
  const cards=[...document.querySelectorAll('#shelf-all .caserow')].map(link=>{
   const id=link.dataset.case || link.hash.slice(6);
   const content=link.dataset.passages ? JSON.parse(link.dataset.passages).map(normalize)
-     : fields(document.getElementById('read-'+id),'.reading p,.case-decisions details,.sourcebox li>a');
+     : fields(document.getElementById('read-'+id),'.reading p,.case-timeline,.case-decisions summary,.case-decisions p,.case-decisions dl,.sourcebox li>a');
   const names=fields(link,'.org,h3');
   if(link.dataset.aliases)names.push(...link.dataset.aliases.split('|').map(normalize));
   const passages=[...names,...fields(link,'.summary,.attrs>span,.taclabel'),
@@ -202,8 +202,8 @@ if (document.querySelector('.sourcebox')) {
   function revealDetail() {
     story.remove();
     const target = document.getElementById(location.hash.slice(1));
-    if (target?.matches('.sourcebox, .case-decisions details')) {
-      if (target.closest('.case-decisions')) target.append(story);
+    if (target?.matches('.sourcebox, .case-decisions details, .case-timeline')) {
+      if (target.closest('.case-decisions, .case-timeline')) target.append(story);
       target.open = true;
       target.scrollIntoView();
     }

@@ -20,6 +20,12 @@ Once again the team had to account for the certificates it used to sign its soft
 
 OpenAI had already blocked new notarizations with the previous certificate. That stopped the old certificate from being used to have another app approved for distribution. People who still had an older copy on their Mac had time to move to a newly signed version. [OpenAI · May 13, amended](https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack/)
 
+## Decisions in this case
+
+### Giving Mac users time to update in April
+
+Apple had already blocked new approvals using the old certificate. Revoking it could also disrupt downloads and first launches of legitimate apps. OpenAI allowed a 30-day window so copies already on people’s Macs could fetch replacements through the built-in updater. [OpenAI · April 10](https://openai.com/index/axios-developer-tool-compromise/)
+
 ## Read alongside
 
 [Kinsta’s response to the PHP2Shell vulnerabilities](https://www.thesubtlety.com/cybercasestudies/cases/kinsta/)
@@ -35,7 +41,7 @@ Kinsta had to account for sites running older software while it waited for a sec
 
 - OpenAI · April 10 · [Our response to the Axios developer tool compromise](https://openai.com/index/axios-developer-tool-compromise/)
 
-  “What happened and what we are doing” gives the sequence of the March 31 job. “Investigation and remediation efforts” covers the new certificate and replacement builds.
+  “What happened and what we are doing” gives the sequence of the March 31 job. “Investigation and remediation efforts” covers the new certificate and replacement builds. The question about immediate revocation explains the update window and the block on new notarizations.
 
 - OpenAI · May 13, amended · [Our response to the TanStack npm supply chain attack](https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack/)
 
