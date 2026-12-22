@@ -39,3 +39,7 @@ CISA’s operators could name six management servers they temporarily lost acces
 - Microsoft Security Response Center · 6 Sep 2023, updated 12 Mar 2024 · [Results of Major Technical Investigations for Storm-0558 Key Acquisition](https://www.microsoft.com/en-us/msrc/blog/2023/09/results-of-major-technical-investigations-for-storm-0558-key-acquisition)
 
   Start with the dated correction at the top. It qualifies the account below it and explains what changed in Microsoft’s assessment.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -51,3 +51,7 @@ At PyPI, the authority to send someone new software belonged even to the maintai
 - eMudhra · Update 6 · [eMudhra Statement on Recent Certificate Security Incident](https://emudhra.com/en/post/certificate-security-incident)
 
   October 28, 2026, Update 6. See “Affected G3 certificates and the alternate G1 pathway” and “Voluntary wind-down of G1 issuance.”
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

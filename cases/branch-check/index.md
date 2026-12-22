@@ -59,3 +59,7 @@ At GitLab, the person who could confirm the CEO’s request knew all about the e
 - Justin · Assessment · [Darknet Diaries 59 · The Courthouse](https://darknetdiaries.com/transcript/59/#:~:text=she%20did%20a%20great%20job%20handling)
 
   Around 18 minutes. Both testers praise the assistant manager. They acknowledge that they cannot say what she thought.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

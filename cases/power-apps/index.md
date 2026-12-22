@@ -41,3 +41,7 @@ Microsoft went back to older customers when it changed the sign-in defaults and 
 - Microsoft · Scope · [Securing lists](https://learn.microsoft.com/en-us/power-pages/configure/securing-lists)
 
   Microsoft Learn, Power Pages. Opening paragraphs and the note on release 9.3.7.x. The rule covers newly created sites and trial conversions. Owners can still grant anonymous access explicitly.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

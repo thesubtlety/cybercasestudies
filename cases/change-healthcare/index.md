@@ -55,3 +55,7 @@ TalkTalk’s problem began one step earlier. The buyer didn’t know three of th
 - Community pharmacists · February 22 · [Timeline of Change Healthcare cyberattack events for community pharmacy](https://ncpa.org/sites/default/files/2024-04/change-healthcare-cyberattack-timeline.pdf#page=1)
 
   National Community Pharmacists Association, April 2024. The February 22 entry records the association’s own outreach about the pharmacy locator, the twelve-hour window and what Healthcare Ready ultimately did. If the PDF is unavailable, look up the association’s April 2024 timeline of the Change Healthcare cyberattack, February 22 entry.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

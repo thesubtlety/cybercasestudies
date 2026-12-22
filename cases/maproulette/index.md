@@ -37,3 +37,7 @@ Cloudflare had deleted older requests but could still check hourly traffic total
 - Jake Low · MapRoulette · [MapRoulette security incident – October 2026](https://community.openstreetmap.org/t/maproulette-security-incident-october-2026/148566)
 
   Jake Low, OpenStreetMap Community Forum, October 9, 2026. Opening post, “Summary”, “Server log analysis”, “Actions taken” and “Impact on users”. The review followed the fixes.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

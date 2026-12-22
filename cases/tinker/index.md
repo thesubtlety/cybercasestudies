@@ -60,3 +60,7 @@ Tinker could explain why he stopped for the night. Researchers watching thousand
 - Tinker · Debrief · [Darknet Diaries 36 · Jeremy from Marketing](https://darknetdiaries.com/transcript/36/#:~:text=finance%20doesn%E2%80%99t%20run%20PowerShell)
 
   Closing interview. Tinker recalls the explanation the defenders gave him and their reaction to his findings. The defenders do not speak separately.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

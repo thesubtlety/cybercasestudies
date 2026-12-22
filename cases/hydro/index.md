@@ -53,3 +53,7 @@ At one Irish hospital, the patients’ appointment letters stood in for the miss
 - Hydro staff · Microsoft interview · [Hackers hit Norsk Hydro with ransomware. The company responded with transparency](https://news.microsoft.com/source/features/digital-transformation/hackers-hit-norsk-hydro-ransomware-company-responded-transparency/)
 
   December 16, 2019. See the opening phone call, Molland on safety, the warning signs and the captions on the Norwegian and Portland plants. Hydro supplied the photographs.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

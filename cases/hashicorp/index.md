@@ -45,3 +45,7 @@ Cloudflare found a different kind of authority in the text of support tickets th
 - HashiCorp · Terraform · [Terraform Updates for HCSEC-2021-12](https://discuss.hashicorp.com/t/terraform-updates-for-hcsec-2021-12/23570)
 
   April 2021. Impact on Terraform and the table under “What should I do as a Terraform 0.X user?” Compare the two entries for 0.12.0 through 0.12.30.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

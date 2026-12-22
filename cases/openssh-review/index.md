@@ -37,3 +37,7 @@ On Angular.io, engineers made a browser test fail if a security rule was broken 
 - Ubuntu security team · [CVE-2024-6387](https://ubuntu.com/security/CVE-2024-6387)
 
   See the OpenSSH package status by release and the note by sbeattie on the October 2020 logging change and Ubuntu 24.04 LTS.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -37,3 +37,7 @@ At Illuminate Education, investigators traced actual cloud access to credentials
 - CISA and MS-ISAC · Review · [Threat Actor Leverages Compromised Account of Former Employee to Access State Government Organization](https://www.cisa.gov/sites/default/files/2024-02/aa24-046a-threat-actor-leverages-compromised%20account-of%20former-employee.pdf#page=2)
 
   Joint advisory AA24-046A, February 15, 2024. Summary and overview on pp. 1–2, account status and response on pp. 3–4, and administrator protections on p. 7. If the PDF is restricted, search for the public copy of joint advisory AA24-046A, February 15, 2024.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

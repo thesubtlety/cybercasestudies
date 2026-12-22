@@ -45,3 +45,7 @@ Google used requests for extra time to find the people who still depended on old
 - Information Commissioner’s Office · April 2025 · [Statement on the British Library’s 2023 ransomware attack](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/04/statement-on-british-library-s-2023-ransomware-attack/)
 
   The regulator addresses escalation and its decision to close the matter. The Library’s own review sets out the limits of its evidence about entry. If the publisher restricts access, look up ICO, “Statement on British Library’s 2023 ransomware attack”, April 2025.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

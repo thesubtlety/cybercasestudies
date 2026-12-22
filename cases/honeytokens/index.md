@@ -37,3 +37,7 @@ Grafana’s canary alerted people during a real incident. The team’s account s
 - Anthropic · November 24 · [Measuring and mitigating agent sandbox escape with Siren](https://safeguards.anthropic.com/2026/siren/)
 
   November 24, 2026. The original evaluation describes routine tasks inside deliberately weakened environments. Its broader measure of reaching outside differs from the December escape count. If direct access is restricted, look up Anthropic’s “Measuring and mitigating agent sandbox escape with Siren”, November 24, 2026.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

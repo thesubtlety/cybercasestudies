@@ -38,3 +38,7 @@ Okta’s investigators tried to recreate a report after publishing their finding
 - GitHub · April 2026 · [Securing the git push pipeline](https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/)
 
   See “Receiving the bug bounty report” and “Responding to the vulnerability” for the March 4 times. “Investigating for exploitation” describes the log search. “Defense in depth” explains why the extra code was there.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

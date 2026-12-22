@@ -53,3 +53,7 @@ Mozilla issued a second Firefox update two days after the first. Coinbase’s re
 - CVE Program · Rejection record · [CVE-2024-47177 · Rejected as a duplicate](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/47xxx/CVE-2024-47177.json)
 
   May 12, 2025. The official record lists the rejection date under dateRejected and all three earlier identifiers under rejectedReasons.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -51,3 +51,7 @@ Bitrise used storage records to separate two customer files from 65 files in its
 - Ontario IPC · Wider audit · [PHIPA Decision 334 · Children’s Hospital of Eastern Ontario](https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/522336/1/document.do#page=5)
 
   Paragraphs 18–19 and note 3, pp. 5–6. See the date range, the two types of access, the additional 247 patients, 107 further letters and arrangements for the next visit.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

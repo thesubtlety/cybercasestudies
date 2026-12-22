@@ -3,15 +3,11 @@
 @font-face{font-family:Public;src:url(fonts/public-sans-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
 
 body {--serif:Newsreader,Georgia,serif;--sans:Public,Arial,sans-serif;--rule:#cdd7df;--wide:min(90%,1190px);font:400 16px/1.52 var(--sans);background:#fff}
-body :is(.folio,main) {width:var(--wide);margin-inline:auto}
+body :is(.folio,main,.site-footer) {width:var(--wide);margin-inline:auto}
 body main {padding-bottom:0}
 body .resume:not([hidden]) {margin:24px 0}
-.end {display:flex;gap:12px 26px;flex-wrap:wrap;font-size:.86rem;border-top:1px solid var(--rule);padding:24px 0 54px}
+.end {display:flex;gap:12px 26px;flex-wrap:wrap;font-size:.86rem;margin-bottom:17px}
 .end-start {margin-left:auto}
-.end p {flex-basis:100%;margin-top:5px;font-size:.81rem;line-height:1.7;color:var(--muted);text-wrap:pretty}
-.end p a {color:inherit;text-decoration:underline;text-underline-offset:.2em}
-.end p a:last-child {white-space:nowrap}
-.end p a:hover {color:var(--blue)}
 .featured-part {grid-column:1/-1;border-top:1px solid var(--rule);padding-top:19px;display:flex;align-items:baseline;gap:6px 3.2vw;flex-wrap:wrap}
 .featured-part h3 {font:italic 500 25px/1.2 var(--serif);letter-spacing:-.02em}
 .featured-part p {flex:1 1 36ch;color:#465461;font-size:.95rem;text-wrap:pretty}
@@ -58,7 +54,7 @@ body .resume:not([hidden]) {margin:24px 0}
  .path-strip>div {grid-template-columns:1fr 1fr}
 }
 @media(max-width:760px) {
- body :is(.folio,main) {width:89%}
+ body :is(.folio,main,.site-footer) {width:89%}
  .folio .name {font-size:clamp(29px,8.35vw,62px);padding:29px 0 16px}
  .folio nav {width:100%;justify-content:space-between;gap:0}
  .folio nav a {font-size:clamp(12px,3.3vw,15px)}

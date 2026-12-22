@@ -44,3 +44,7 @@ Kinsta had to account for sites running older software while it waited for a sec
 - TanStack · May 11–15 · [Postmortem: TanStack npm supply-chain compromise](https://tanstack.com/blog/npm-supply-chain-compromise-postmortem)
 
   Opening status update of May 15 and the May 11 timeline. TanStack identifies the affected releases. OpenAI describes what happened on its own devices.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

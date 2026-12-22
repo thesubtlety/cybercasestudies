@@ -47,3 +47,7 @@ A separate GitLab test in 2026 measured how long an alert took to arrive and del
 - Fahey · The response · [Agile iteration · My unique onboarding experience at GitLab](https://gitlab.com/gitlab-com/www-gitlab-com/-/raw/9c5c5b8e3955864e4aad19413faddc8e1f00376f/source/posts/2019-04-26-agile-iteration-unique-onboarding-experience.html.md.erb#:~:text=What%20actually%20happened)
 
   Lines 61–80. Compare the ticket, the instructions to the executive assistant and the list of observations about the delay.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

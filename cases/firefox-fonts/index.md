@@ -49,3 +49,7 @@ On a hiking trip, a researcher saw a map disappear and had to decide whether to 
 - Mozilla · Firefox 95 · [WebAssembly and Back Again: Fine-Grained Sandboxing in Firefox 95](https://hacks.mozilla.org/2021/12/webassembly-and-back-again-fine-grained-sandboxing-in-firefox-95/)
 
   Bobby Holley, December 6, 2021. Opening rollout summary, discussion of process costs and footnote 1 on Firefox 95 and 96.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

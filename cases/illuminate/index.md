@@ -49,3 +49,7 @@ Texas auditors found a former employee’s account that quarterly reviewers had 
 - California · Judgment · [People v. Illuminate Education, Inc. — Final Judgment and Permanent Injunction](https://oag.ca.gov/system/files/attachments/press-docs/Order_FINAL_JUD__AND_PERMANENT_INJUNCTION.pdf#page=7)
 
   2025. Opening stipulation, paragraphs 6–7 on the covered network and users, and 24(b)–(c) on removal and review, pp. 7–8.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -41,3 +41,7 @@ CrowdStrike could stop sending new instructions, but customers still had to reco
 - Cloudflare · Review · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/)
 
   John Graham-Cumming, July 12, 2019. See What happened from 13:42 to 14:52 UTC, the discussion of simulation and WAF Threats, and the proposed changes to deployment at the end of the account.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

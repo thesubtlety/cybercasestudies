@@ -35,3 +35,7 @@ In an earlier GitLab exercise, Michael Fahey could time the wait for a reply on 
 - Evan Baltman · GitLab · [Build an automated detection testing framework with GitLab CI/CD and Duo](https://about.gitlab.com/blog/automated-detection-testing-framework/)
 
   April 30, 2026. See “A gap in detection validation,” steps 4–6 in “How WATCH works,” the two dashboards and the discussion of replay after a review. The examples describe staging. Matched test alerts were kept out of the live incident queue.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -41,3 +41,7 @@ Mercari’s team could compare phishing losses after rollout in services with di
 - South Australia · Office of the Technical Regulator · [Submission on the draft decision and revised proposal for Australian Gas Networks, 2026–31](https://www.aer.gov.au/system/files/2026-02/The%20Office%20of%20the%20Technical%20Regulator%20-%20Submission%20on%20AER%27s%20Draft%20Decision%20and%20AGN%28SA%29%202026-31%20Access%20Arrangement%20Revised%20Proposal%20-%20February%202026.pdf#page=2)
 
   February 12, 2026. See p. 2, “Capital Expenditure – Cyber security”, for the safety regulator’s account of the role of network controls.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

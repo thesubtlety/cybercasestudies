@@ -43,3 +43,7 @@ HashiCorp replaced a signing key without finding evidence that anyone had misuse
 - Cloudflare · April 17 · [The Heartbleed Aftermath · All CloudFlare certificates revoked and reissued](https://blog.cloudflare.com/the-heartbleed-aftermath-all-cloudflare-certificates-revoked-and-reissued/)
 
   See the account of the challenge and the certificate work beginning on the same Friday. April 17. The opening paragraphs distinguish managed certificates from customers’ custom certificates.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

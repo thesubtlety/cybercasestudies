@@ -45,3 +45,7 @@ At another state agency, investigators traced activity to a former employee’s 
 - Ohio · 2026 update · [Pandemic Unemployment Assistance Fraudsters Sentenced to Prison for Roles in Defrauding the Government of Nearly Seven Million Dollars](https://dam.assets.ohio.gov/image/upload/watchdog.ohio.gov/Newsroom/2026/2023-CA00011press.pdf)
 
   Office of the Ohio Inspector General, April 27, 2026. Page 1 compares payments during and after employment. Page 2 records the plea and sentencing.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

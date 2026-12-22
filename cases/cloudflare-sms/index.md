@@ -38,3 +38,7 @@ The workplace study counted employees who reported a simulated phish immediately
 - Cloudflare · August 2022 · [The mechanics of a sophisticated phishing scam and how we stopped it](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
 
   See the opening paragraphs on routine reports and family members, the sign-in log review and the response timeline. The timeline says 22:49 UTC for sending and 22:50 for employee reports. The opening narrative uses 22:50 for the start.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

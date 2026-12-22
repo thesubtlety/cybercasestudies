@@ -45,3 +45,7 @@ Australian Gas Networks had to justify a million dollars in additional protectio
 - Brian Krebs · KrebsOnSecurity · [Google · Security Keys Neutralized Employee Phishing](https://krebsonsecurity.com/2018/07/google-security-keys-neutralized-employee-phishing/)
 
   July 23, 2018. The opening paragraphs date the workforce requirement. The account takeover observation comes from a Google spokesperson.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

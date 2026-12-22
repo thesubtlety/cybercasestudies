@@ -46,3 +46,7 @@ Microsoft inferred that access had been disrupted when it saw new attempts to re
 - CISA · Table 1, p. 19 · [AA24-326A · Ransomware simulation](https://www.cisa.gov/sites/default/files/2024-11/aa24-326a-enhancing-cyber-resilience-insights-from-cisa-red-team-assessment_0.pdf#page=19)
 
   The last row of Table 1 gives the user reports, defender identification of the affected hosts and the limit of the simulation. This is another observation from the same assessment.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

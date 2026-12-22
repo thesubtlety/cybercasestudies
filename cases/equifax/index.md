@@ -53,3 +53,7 @@ The British Library’s governance group flagged a change in supplier access bef
 - US indictment · Allegations · [United States v. Wu Zhiyong et al. · Indictment](https://www.justice.gov/d9/press-releases/attachments/2020/02/10/wu_zhiyong_indictment.pdf#page=8)
 
   Northern District of Georgia, January 28, 2020. Paragraphs 9 and 14(c), (g) and (p), PDF pp. 6, 8, 9 and 11. The dates and actions are allegations. The House report supplies the count of queries that returned personal information.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

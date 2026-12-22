@@ -51,3 +51,7 @@ A tester describes the result that made him stop on Wednesday and the conversati
 - Vetterl · Keystrokes · [Honeypots in the age of universal attacks and the Internet of Things](https://www.cst.cam.ac.uk/techreports/UCAM-CL-TR-944.pdf#page=43)
 
   Alexander Vetterl, University of Cambridge technical report 944, February 2020. Pages 40–43. The 25 addresses, limits on the interactive-only analysis and regularly repeated commands. No count of unique people.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

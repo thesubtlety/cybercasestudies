@@ -41,3 +41,7 @@ Microsoft told customers when a protection could go back on even while the short
 - Upstate · Response · [Bringing Upstate Medical University Back Online](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
 
   SUNY Upstate Information Management and Technology, August 2024. Read the opening report, How the Outage Impacted Upstate Medical University and Behind the Scenes of IMT ‘At the Ready’ for the 8:02 message and the two counts. If the site restricts access, search the Upstate IMT news archive for Bringing Upstate Medical University Back Online, August 2024.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

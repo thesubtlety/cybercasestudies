@@ -42,3 +42,7 @@ Education’s inspectors compared a closed finding with the results of a new tes
 - Interior OIG · November 2019 · [Major management and performance challenges facing Interior, FY 2019 · 2019-ER-052](https://www.oversight.gov/sites/default/files/documents/reports/2020-01/FinalReport_TopManagementChallengesFY19_111519.pdf#page=21)
 
   See “Vulnerabilities in Wireless Computer Networks” and “The DOI’s Plans and Progress.” This account names the bureau, describes the retest and records the separate direction to all bureaus.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

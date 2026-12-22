@@ -49,3 +49,7 @@ UpGuard went back to a portal after the owner forwarded a warning and checked wh
 - Dido Harding · Commons evidence · [Cyber security and the protection of personal data online · Oral evidence of Dido Harding](https://committees.parliament.uk/oralevidence/5154/html/)
 
   House of Commons Culture, Media and Sport Committee, HC 587, December 15, 2015. Questions 104–105 cover the demand, timing, possible help and police advice as Harding recalled it. Question 145 gives the size of the warning. If the transcript is unavailable, look up HC 587, December 15, 2015, Q104–105 and Q145. The inquiry report, paragraphs 32–33, also discusses the police advice.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -41,3 +41,7 @@ Ubuntu traced an OpenSSH flaw to a change made fourteen years after the original
 - Next.js team · [Next.js Security Update · December 11, 2025](https://nextjs.org/blog/security-update-2025-12-11)
 
   The addendum addresses people who already upgraded. It identifies the replacement fix for CVE-2025-55184.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

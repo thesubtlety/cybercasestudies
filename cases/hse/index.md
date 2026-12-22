@@ -52,3 +52,7 @@ Heroku could reopen its service and leave each customer to decide when to reconn
 - PwC · Recovery timeline · [Independent post-incident review of the HSE ransomware attack](https://about.hse.ie/api/v2/download-file/file_based_publications/conti_cyber_attack_on_the_hse_full_report.pdf#page=37)
 
   PDF page 37, May 24 release of the recovery requirements and Figure 9, progress at one, two and three months.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

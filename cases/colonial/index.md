@@ -47,3 +47,7 @@ At Hydro, employees at one plant found enough information on paper to keep filli
 - Blount · Senate · [Threats to Critical Infrastructure · Examining the Colonial Pipeline Cyberattack](https://www.govinfo.gov/content/pkg/CHRG-117shrg46569/html/CHRG-117shrg46569.htm)
 
   Joseph Blount, June 8, 2021. See the exchange with Senator Lankford on pressure readings and the answer to Senator Hawley about moving fuel manually on small sections.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -41,3 +41,7 @@ Baltimore’s investigators went back to the day the city approved a new contact
 - A&O Shearman · Case note · [Business email compromise and invoice fraud – a duty of care on the innocent?](https://www.aoshearman.com/en/insights/ao-shearman-on-tech/business-email-compromise-and-invoice-fraud-a-duty-of-care-on-the-innocent)
 
   January 14, 2025. Factual background and An accounts payable issue discuss the reply on false letterhead and the court’s findings in Mobius Group Pty Ltd v Inoteq Pty Ltd \[2024\] WADC 114. Both accounts discuss the same case.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

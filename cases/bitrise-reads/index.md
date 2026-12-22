@@ -71,3 +71,7 @@ MapRoulette’s maintainer revoked credentials across the service before reviewi
 - Bitrise · December 4 · [Anatomy of an AI-driven attack · What ARTEX looks like in action](https://bitrise.io/artex-incident-report#changes)
 
   Version 1.7, December 4, 2026. “Changes to this report”, version 1.7, step 46A. The signing files appeared in version 1.0.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

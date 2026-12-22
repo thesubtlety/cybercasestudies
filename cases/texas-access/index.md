@@ -37,3 +37,7 @@ In the Northwest Territories, a former manager still needed his own records whil
 - Texas · State audit · [An Audit Report on Offboarding Processes at the Texas Historical Commission](https://sao.texas.gov/Reports/Main/26-007.pdf#page=7)
 
   Texas State Auditor’s Office, 26-007, November 2025. Chapter 2, “Disabling of System Access,” printed pp. 7–8, finding and management response. If the PDF does not open, search for Texas State Auditor’s Office report 26-007, chapter 2, November 2025.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

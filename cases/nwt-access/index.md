@@ -45,3 +45,7 @@ Atlanta’s auditors checked application accounts separately and found an old ac
 - Commissioner · Review · [Northwest Territories Information and Privacy Commissioner — Annual Report 2018/2019](https://oipc-nt.ca/wp-content/uploads/2019/12/Annual-Report.pdf#page=23)
 
   Review Report 18-184, printed pp. 19–20. The commissioner distinguishes continued access to staff information from the separate risks to email correspondents.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

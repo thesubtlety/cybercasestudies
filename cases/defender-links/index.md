@@ -41,3 +41,7 @@ Cloudflare tested its rollback in one city while the web firewall was still off 
 - Microsoft · Follow-up · [Recovering from Attack Surface Reduction rule shortcut deletions](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/recovering-from-attack-surface-reduction-rule-shortcut-deletions/3716011)
 
   Scott Woodgate, Microsoft Defender Blog, January 14, updated January 23, 2023. See the opening scope, The updated security intelligence build and To recover deleted start menu and taskbar shortcuts. The correction starts with build 1.381.2164.0. If Community Hub restricts access, search for Scott Woodgate’s January 2023 post on shortcut deletions in the Microsoft Defender Blog.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

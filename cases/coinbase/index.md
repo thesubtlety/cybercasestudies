@@ -43,3 +43,7 @@ Ubuntu’s security team could account for a fourth vulnerability report by poin
 - Mozilla · June 20 · [Firefox 67.0.4 and ESR 60.7.2 · MFSA 2019-19](https://www.mozilla.org/en-US/security/advisories/mfsa2019-19/)
 
   June 20, 2019. Mozilla rated CVE-2019-11708 high and credited Coinbase Security. The description qualifies the impact when other flaws are present.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

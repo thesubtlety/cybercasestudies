@@ -29,3 +29,7 @@ The team testing a file sharing portal got alerts to appear on a dashboard and t
 - Reza Hosseinzadeh · [Purple Team Exercise Highlights Telemetry Gap and Rapid Detection](https://www.linkedin.com/posts/drrezahosseinzadeh_purpleteam-detectionengineering-mitreattack-activity-7507470751860531200-N058)
 
   September 20, 2026. In the short first-person account, compare the missing field with the timing after the same procedure was repeated. The author gives no organization name or responder timeline. LinkedIn may ask readers to sign in.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

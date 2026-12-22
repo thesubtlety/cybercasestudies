@@ -51,3 +51,7 @@ UnitedHealth could identify the first portal the intruders used and the sign-in 
 - Arne Sorenson · Senate testimony · [Testimony of Arne Sorenson, President and CEO of Marriott International](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Soresnson%20Testimony.pdf#page=2)
 
   Senate Permanent Subcommittee on Investigations, March 7, 2019. Sections A–C, printed pp. 2–4. The hotel count and September alert precede the November 13 discovery and November 19 identification of the two files. See also PDF page 5 for Sorenson’s explanation of duplicate guest records. If the PDF is restricted, look for Arne Sorenson’s March 7, 2019 testimony on the Marriott breach, sections A–C.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -35,3 +35,7 @@ The British Library documented a change in who depended on privileged access whi
 - Google authors · USENIX · June 2023 · [BeyondCorp and the long tail of Zero Trust](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust)
 
   “Exception Management” covers shared exceptions and the loss of usage data. See the list of replacements for printers and emergency IRC, then the four migration steps and the account of expiring opt-outs.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -53,3 +53,7 @@ The Office of Personnel Management tied security reviews to a move that it later
 - GAO · follow-up · [GAO-14-730 · Status of the recommendation for a comprehensive assessment](https://www.gao.gov/products/gao-14-730)
 
   Under “Recommendations,” see the entry on testing the marketplace, its infrastructure, platform and all deployed software. The status identifies work in October and November 2014. If direct access fails, search GAO for GAO-14-730 and open the recommendation status.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

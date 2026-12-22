@@ -43,3 +43,7 @@ The Next.js team had to reach people who’d already installed a patch when Reac
 - Krzysztof Kotowicz · Google · [Trusted Types · Mid 2021 report](https://storage.googleapis.com/gweb-research2023-media/pubtools/6259.pdf#page=2)
 
   July 6, 2021. PDF pp. 2–4 cover browser reports, enforcement across services and exceptions for older code.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

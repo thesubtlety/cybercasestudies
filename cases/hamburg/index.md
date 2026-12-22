@@ -69,3 +69,7 @@ Kinsta kept two safeguards in place while checking installations. It also had to
 - Exchange Team · December 8 · [Released · December 2026 Exchange Server security updates](https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442)
 
   Opening FAQ on whether the December release addresses CVE-2026-145693. The answer applies to that release.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

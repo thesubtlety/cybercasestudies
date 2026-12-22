@@ -53,3 +53,7 @@ GitHub could compare the fingerprints of every version of every package on npm w
 - Release team · April 12 · [Ubuntu 24.04 LTS (Noble Numbat) Beta released](https://lists.ubuntu.com/archives/ubuntu-announce/2024-April/000300.html)
 
   Steve Langasek’s message to ubuntu-announce, 01:02 UTC. See the first paragraph. April 12 UTC. The announcement establishes availability of the beta.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -57,3 +57,7 @@ Idaho State’s faculty guide starts with a different problem. Some students had
 - Illinois · May 8 · [Update on Canvas outage and next steps](https://massmail.illinois.edu/massmail/195390352.html)
 
   John Coleman, May 8 at 8:56 p.m. The first paragraph separates the test connection from public access. The two scenarios set out the 4 p.m. cutoff and the alternative if the service could not safely reopen.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

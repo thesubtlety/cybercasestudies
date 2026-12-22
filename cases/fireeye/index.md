@@ -41,3 +41,7 @@ At 1Password the employee got the warning directly. It said they had requested a
 - Mandia · 60 Minutes · [SolarWinds · How Russian spies hacked US government departments](https://www.cbsnews.com/news/solarwinds-hack-russia-cyberattack-60-minutes-2021-02-14/)
 
   Bill Whitaker’s interview with Kevin Mandia, February 14, 2021. Mandia recalls the call to the employee and answers how the team traced the intrusion to SolarWinds.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

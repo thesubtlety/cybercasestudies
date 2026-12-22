@@ -39,3 +39,7 @@ At the Library of Congress, network activity gave auditors a reason to check dev
 - School board · October 2026 · [Centralia School District · Study Session Meeting Minutes](https://app2.boardontrack.com/org/HLSOmb/attachment/publicDownload/516597?s=HLSOmb#page=1)
 
   October 8, 2026, “Chromebook Inventory Update.” The minutes name both presenters and record the request for first trimester data at the January study session.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

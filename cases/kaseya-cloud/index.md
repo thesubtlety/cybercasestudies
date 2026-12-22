@@ -55,3 +55,7 @@ Coretelligent ran its own VSA servers and recorded separate dates for technician
 - Kaseya · Startup guide · [VSA SaaS Startup Guide – July 7, 2021](https://helpdesk.kaseya.com/hc/en-gb/articles/4403709476369-VSA-SaaS-Startup-Guide-July-7-2021)
 
   Introduction on the queue and suspended agents. Steps 2–4 describe the proposed trial group and remote control check. The guide covers the hosted service.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

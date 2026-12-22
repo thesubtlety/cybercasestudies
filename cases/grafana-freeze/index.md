@@ -43,3 +43,7 @@ In Grafana’s separate 2025 incident, a decoy credential sounded the alarm. The
 - Grafana Labs · June 23 · [Post-incident review for TanStack npm supply chain ransom incident](https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident/)
 
   Joe McManus, June 23, 2026. See the opening account of Mandiant’s review, the revised scope of the download and the May 16–27 timeline. The summary and timeline disagree on the day all apps were suspended. Both describe the wider action.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

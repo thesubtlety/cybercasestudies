@@ -47,3 +47,7 @@ Illinois set a Saturday deadline for deciding whether Friday’s exams could sti
 - Idaho State · Academic Affairs · [Canvas Cybersecurity Incident](https://www.isu.edu/academicaffairs/canvas-cybersecurity-incident/)
 
   See the May 9 access notice and the Faculty Decision Guide, especially steps on submitted work, resubmission, possible points and the questions about exams, pass grades and extensions. The student notices cover May 13 grades and May 14 aid.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

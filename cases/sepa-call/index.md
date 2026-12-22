@@ -41,3 +41,7 @@ At Hugging Face, the monitoring system recognized an attack but failed to give i
 - SEPA · Recovery report · [SEPA’s response and recovery from a major cyber-attack](https://www.sepa.org.uk/media/fjcc1aef/sepas-response-and-recovery-from-a-major-cyber-attack.pdf#page=5)
 
   October 27, 2021. See chief executive Terry A’Hearn’s foreword (PDF p. 2) and the timeline (p. 5) for the first meeting and the later finding about data theft.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -50,3 +50,7 @@ Okta’s count of customers whose files had been opened still held up. A second 
 - NHS England · Review · [Lessons learned review of the WannaCry ransomware cyber attack](https://www.england.nhs.uk/wp-content/uploads/2018/02/lessons-learned-review-wannacry-ransomware-cyber-attack-cio-review.pdf#page=13)
 
   February 2018, paragraph 2.18. The count here is of trusts across England, separate from the following figures for other NHS organizations.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

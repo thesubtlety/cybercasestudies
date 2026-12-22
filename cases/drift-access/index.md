@@ -39,3 +39,7 @@ Mozilla could block a set of certificates in Firefox within hours, then had to r
 - Cloudflare · Incident report · [The impact of the Salesloft Drift breach on Cloudflare and our customers](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
 
   September 2025. Opening scope and “Cloudflare’s response and remediation,” then the dated entries for August 20, 23, 25, 26–29 and September 2.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

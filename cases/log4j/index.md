@@ -36,3 +36,7 @@ OpenSSL revised a critical rating after organizations tested the vulnerability o
 - Cloudflare · December 2021 · [How Cloudflare security responded to Log4j 2 vulnerability](https://blog.cloudflare.com/how-cloudflare-security-responded-to-log4j2-vulnerability/)
 
   Timeline, December 9 at 16:57 UTC through December 10 at 21:22. Under “Addressing internal impact” the team describes its inventory and names the three services.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

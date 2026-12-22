@@ -49,3 +49,7 @@ In Scotland the next contacts were unreachable for hours, but the responder alre
 - TWCA · December 17 · [Weekly update · Exercise status](https://bugzilla.mozilla.org/show_bug.cgi?id=2086949#c10)
 
   Comment 10, action item 11. The after-hours exercise was still being planned on December 17, 2026.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

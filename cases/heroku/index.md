@@ -35,3 +35,7 @@ Ireland’s health service set one test for a single system and another for the 
 - Heroku · May 2022 · [Plans to Re-enable the GitHub Integration](https://www.heroku.com/blog/github-integration-update/)
 
   The May 19 explanation details permissions and the alternate deployment method. The May 25 update confirms reopening.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

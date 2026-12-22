@@ -47,3 +47,7 @@ When Mozilla blocked eight eMudhra certificates, it could time delivery to Firef
 - Mozilla · September 6 · [Additional protection against fraudulent DigiNotar certificates](https://www.mozilla.org/en-US/security/advisories/mfsa2011-35/)
 
   See “Fixed in” and the final paragraph of the description. Firefox 6.0.2 and 3.6.22 both appear in the release list. MFSA 2011-35, September 6. See the description of the intermediates and the list of fixed releases.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

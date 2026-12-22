@@ -45,3 +45,7 @@ Interior’s inspectors could name the network where they verified the fix. Othe
 - Williams Adley · 2023 · [Education information security audit, FY 2023 · A23IT0118](https://oig.ed.gov/sites/default/files/reports/2023-12/FY-2023-Department-Education-FISMA-Audit-Report-A23IT0118Redacted-508-Compliant.pdf#page=34)
 
   Appendix B, opening explanation of how the auditors tested corrective actions and the row for FY 2020 recommendation 7.4. The table gives no individual test results for that row.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

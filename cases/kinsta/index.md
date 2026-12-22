@@ -63,3 +63,7 @@ At OpenAI, two employee devices still waiting for a change were caught in a seco
 - Freexian · October 22 · [Get access to fixes for PHP2shell with Freexian’s PHP LTS](https://www.freexian.com/blog/php2shell-updates/)
 
   Opening paragraphs on availability for long-term support customers on October 21. Kinsta supplies the times its own engineers received and deployed packages.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

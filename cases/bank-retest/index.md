@@ -37,3 +37,7 @@ Reza Hosseinzadeh’s team repeated one check after a repair and timed the alert
 - Snipeyes · [Threat-based testing · Rehearsing the attack your real adversary would run](https://snipeyes.com/case-studies/threat-based-testing)
 
   Published September 28, 2026, updated November 15. See “Planning the test around the attacker”, “How far the emulated attackers got” and “What the bank changed”. The provider anonymized the bank and gives no date for the exercise.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

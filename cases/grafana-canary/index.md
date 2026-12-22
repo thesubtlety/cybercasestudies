@@ -47,3 +47,7 @@ Cloudflare could match the employees who received suspicious texts to sign-in re
 - Grafana Labs · August 25 · [Canary tokens at Grafana Labs](https://grafana.com/blog/canary-tokens-learn-all-about-the-unsung-heroes-of-security-at-grafana-labs/)
 
   Mostafa Moradian, August 25, 2025. The opening incident recap and explanation of the alert identify the decoy and describe the response. This is a retrospective on April 26.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

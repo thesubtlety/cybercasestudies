@@ -49,3 +49,7 @@ At Rouge Valley, keeping months of history still left investigators unable to id
 - Cloudflare · 2017 · [Quantifying the Impact of “Cloudbleed”](https://blog.cloudflare.com/quantifying-the-impact-of-cloudbleed/)
 
   Matthew Prince, March 1, 2017. See “Identifying Patterns of Malicious Behavior”, “Reviewing the Logs”, “Reviewing Customer Analytics”, “Reviewing Crash Data”, “Purging Search Engine Caches” and “Interim Conclusion”.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -45,3 +45,7 @@ Cornell’s websites were displaying normally again while its certificate servic
 - Mozilla · Policy discussion · [Compromised eMudhra Intermediate Certificates](https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/0R3XLJL6FuE/m/0XofdebrAAAJ)
 
   Dennis Jackson, October 20, 2026. Opening post, especially the paragraph on applications using Mozilla’s trust store without OneCRL and the expected impact on availability.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -37,3 +37,7 @@ An Inoteq employee reached the supplier by phone but couldn’t hear the answer 
 - Tandridge · Finance report · [Fraud Update Mid-Year 2023/24](https://tandridge.moderngov.co.uk/documents/s10937/Annual%20Fraud%20Report%20202223.pdf#page=5)
 
   Chief Finance Officer, Audit & Scrutiny Committee, November 28, 2023, item 8, paragraph 13, Supplier payment attempted fraud. The report describes the contact details used without specifying whether the team called or wrote. Paragraph 12 covers the April refund request, followed by the supplier case in paragraph 13. If the PDF is restricted, search the November 28, 2023 Audit & Scrutiny Committee papers for item 8, paragraph 13.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

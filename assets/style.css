@@ -9,8 +9,14 @@
 }
 * {box-sizing:border-box}
 body {margin:0 auto;background:var(--paper);color:var(--ink);font:1rem/1.52 var(--sans);container-type:inline-size}
-main,.mast {width:min(89%,1180px);margin:auto}
+main,.mast,.site-footer {width:min(89%,1180px);margin:auto}
 main {padding-bottom:44px}
+.site-footer {border-top:1px solid var(--rule);padding:24px 0 54px}
+.site-footer p {font:400 .81rem/1.7 var(--sans);color:var(--muted);text-wrap:pretty}
+.site-footer p a {color:inherit;text-decoration:underline;text-underline-offset:.2em}
+.site-footer p a:last-child {white-space:nowrap}
+.site-footer p a:hover {color:var(--blue)}
+main:has(> :is(.reader,.path,.appendix).active) + .site-footer {max-width:700px}
 /* Keep the masthead visible on direct links to a screen or its heading. */
 .screen,.path-menu:target,#library,.shelf h1 {scroll-margin-top:320px}
 h1,h2,h3,p,ul,ol {margin:0}
@@ -206,7 +212,7 @@ html:not(.js) .related {display:none}
  .attrs {display:flex;gap:6px 14px;flex-wrap:wrap;margin-top:12px;font-size:.83rem}
 }
 @container (max-width:720px) {
- main,.mast {width:90%}
+ main,.mast,.site-footer {width:90%}
  .mast {flex-wrap:wrap;min-height:0;padding:16px 0 6px;gap:6px}
  .mast nav {width:100%;gap:clamp(8px,4cqw,28px);flex-wrap:wrap}
  .mast nav a {font-size:clamp(.81rem,3.9cqw,.91rem)}

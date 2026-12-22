@@ -42,3 +42,7 @@ GitHub could name one event its servers would record every time someone used the
 - CISA · 11 Jul 2024 · [SILENTSHIELD assessment of a federal civilian organization (AA24-193A)](https://www.cisa.gov/sites/default/files/2024-07/csa-cisa-red-team%27s-operations-against-a-fceb-organization-highlights-the-necessity-of-defense-in-depth_0.pdf#page=13)
 
   Printed pp. 12–15, joint review and weekly discussions. See the finding about the separation between IT and security operations and finding 12 on p. 17 for the missing investigation and the significance of adjacent systems. If the publisher restricts access, look up CISA advisory AA24-193A, Operation SILENTSHIELD, July 11, 2024.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

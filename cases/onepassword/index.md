@@ -57,3 +57,7 @@ After the same supplier breach, Cloudflare found credentials that still connecte
 - Okta · November 3 · [Unauthorized Access to Okta’s Support Case Management System](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
 
   See the account of the two ways to open an attachment and the investigation timeline from September 29 to October 17. BeyondTrust supplied an address on October 13. Okta identified the account on October 16.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

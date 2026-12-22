@@ -37,3 +37,7 @@ Cloudflare found production services to patch while the researcher’s original 
 - Microsoft · November 2022 · [Microsoft’s guidance on OpenSSL 3.0–3.0.6](https://www.microsoft.com/en-us/msrc/blog/2022/11/microsoft-guidance-related-to-openssl-risk-cve-2022-3786-and-cve-2202-3602/)
 
   Opening paragraphs on the rollout in progress, followed by guidance for customer-managed environments.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

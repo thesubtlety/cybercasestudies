@@ -53,3 +53,7 @@ At HealthCare.gov, officials pulled two parts of the service from launch when th
 - OPM inspector general · 2017 · [OPM’s Compliance with the Federal Information Security Modernization Act · FY 2017](https://www.oversight.gov/sites/default/files/documents/reports/2017-11/opms-compliance-with-federal-information-security-modernization-act-fisma-fy-2017.pdf#page=16)
 
   4A-CF-00-17-020, pp. 10–11. The third-quarter figure covers major systems with current approval. The next paragraph addresses independent testing.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

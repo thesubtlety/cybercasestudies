@@ -59,3 +59,7 @@ Kaseya took its whole hosted service offline and left each customer to decide wh
 - ConnectWise · Nov 16 · [ScreenConnect security advisory · Precautionary extension disabling and partner guidance](https://www.connectwise.com/company/trust/advisories#screenconnect-update-2026-11-16-investigation-complete)
 
   November 16, 2026, 20:00 UTC. See the status, five extensions to remain disabled and what closing the investigation established for individual environments.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

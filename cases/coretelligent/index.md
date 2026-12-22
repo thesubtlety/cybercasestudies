@@ -43,3 +43,7 @@ In InfoGuard’s investigation, an employee had to decide whether the person alr
 - Coretelligent · Client updates · [Coretelligent Kaseya RMM – Proactive Security Hardening Updates](https://www.coretelligent.com/blog/coretelligent-kaseya-rmm-proactive-security-hardening-updates/)
 
   July 3 morning and evening updates, July 12 afternoon decision, July 13–14 testing and staff access, July 15–16 server and workstation status, and final July 19 update. Read the dated entries from the bottom up.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -39,3 +39,7 @@ At Upstate Medical University the choice was which computers to repair first whe
 - Alabama · Campus review · [How OIT Resolved a Critical Incident with Crowdstrike and Enhanced Security Protocols](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
 
   University of Alabama Office of Information Technology, July 2024. Read the opening account and What We’ve Done to Prevent Future Incidents for the local recovery times, the original setting and the three groups.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

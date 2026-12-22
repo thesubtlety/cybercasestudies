@@ -43,3 +43,7 @@ Centralia had a list of Chromebooks assigned to students. A summer count turned 
 - Library · FY 2027 budget · [Library of Congress Fiscal 2027 Budget Justification](https://www.loc.gov/static/portals/about/reports-and-budgets/documents/budgets/fy2027.pdf#page=147)
 
   See the table of open recommendations, report 2023-IT-101, item 2.2. The Library records the September 2025 submission and the request for more documentation. The entry concerns inventory procedures.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

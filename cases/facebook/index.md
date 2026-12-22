@@ -58,3 +58,7 @@ GitHub knew someone had copied private software. It still had to check whether t
 - US District Court · Settlement order · [Adkins v. Facebook, Inc. · Final settlement approval](https://law.justia.com/cases/federal/district-courts/california/candce/3%3A2018cv05982/332800/349/)
 
   Northern District of California, No. C 18-05982 WHA, May 6, 2021. Judge William Alsup’s order, p. 2, items 2, 5 and 6. The court lists Facebook’s commitments. The order gives no count of permissions later removed. Text reproduced by Justia. If the reproduction is unavailable, look up Adkins v. Facebook, Inc., 3:18-cv-05982-WHA, May 6, 2021, final settlement approval, p. 2.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

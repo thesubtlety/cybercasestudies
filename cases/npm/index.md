@@ -35,3 +35,7 @@ Facebook’s investigators worked out whose profile information someone had read
 - GitHub · 26 May–2 Jun 2022 · [npm security update on the stolen OAuth tokens](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
 
   “Unauthorized access to npm infrastructure” dates the backup and inventory separately. Its last two paragraphs distinguish private copies from the integrity checks on published versions.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

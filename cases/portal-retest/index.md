@@ -37,3 +37,7 @@ A bank’s second exercise ended so early that the testers had less evidence abo
 - William Jardine · [Application-level Purple Teaming · A case study](https://reversec.com/labs/posts/2020/09/application-level-purple-teaming-a-case-study)
 
   September 29, 2020. In each iteration, see “Enumeration” for the file checks. Compare the two alert examples with the discussion of false positives and the chart “Logged/Alerted/Responded by Category” in “The results”. The updated bars are on the left.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

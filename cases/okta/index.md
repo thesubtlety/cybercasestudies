@@ -56,3 +56,7 @@ On GitHub.com, engineers traced every occurrence of an unusual server action to 
 - Okta · 29 Nov 2023 · [October Customer Support Security Incident — Update and Recommended Actions](https://sec.okta.com/articles/october-security-incident-recommended-actions/)
 
   How we discovered this. Compare the size of the recorded download with filtered and unfiltered reconstructions. The opening paragraphs define the affected support system and its exceptions.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -14,4 +14,8 @@ For offline reading, download [offline.html](https://raw.githubusercontent.com/t
 
 ## Corrections and contributions
 
-[Pull requests are welcome](https://github.com/thesubtlety/cybercasestudies/pulls). For a correction, edit the case’s Markdown file and include the source passage, page or timestamp in your pull request. The editors will carry accepted changes into the next build.
+Use the issue tracker to suggest a case or flag a correction. For a correction, include the case link and the source passage, page or timestamp that helped you spot it.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

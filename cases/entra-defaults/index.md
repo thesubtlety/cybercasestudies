@@ -41,3 +41,7 @@ Marriott had reports covering a whole environment. Its investigators could ident
 - Microsoft · Rollout · [Raising the Baseline Security for all Organizations in the World](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/raising-the-baseline-security-for-all-organizations-in-the-world/3299048)
 
   Alex Weinert, Microsoft Entra Blog, May 25, 2022. Opening announcement and the paragraphs around the administrator and user notices describing the October 2019 cutoff and the two grace periods. If Community Hub restricts access, search the Microsoft Entra Blog for Alex Weinert’s May 25, 2022 post on security defaults.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

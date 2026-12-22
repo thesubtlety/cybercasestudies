@@ -53,3 +53,7 @@ Alabama’s security team had already chosen to delay upgrades on critical serve
 - US House · Testimony · [An Outage Strikes: Assessing the Global Impact of CrowdStrike’s Faulty Software Update](https://www.govinfo.gov/content/pkg/CHRG-118hhrg60030/pdf/CHRG-118hhrg60030.pdf#page=15)
 
   House Homeland Security Committee, September 24, 2024, serial 118–81, printed 2025. Adam Meyers’s prepared statement, printed pp. 11–12, and his explanation of early adopters on pp. 22–23.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -47,3 +47,7 @@ OpenAI first approached Hugging Face as a customer, then found evidence that its
 - Hugging Face · July 16 · [Security incident disclosure — July 2026](https://huggingface.co/blog/security-incident-july-2026)
 
   July 16, 2026. See the initial assessment, “What happened” and the final bullet of “What we did”. The paging change is the team’s account of the revised process.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

@@ -39,3 +39,7 @@ Ohio investigators could follow a former contractor’s account past the last da
 - Atlanta · City audit · [Offboarding](https://www.atlaudit.org/uploads/3/9/5/8/39584481/25.06_offboarding_final_report_10-2-25.pdf#page=21)
 
   City Auditor’s Office, October 2, 2025, project 25.06. Printed pp. 18–20, exhibits 10 and 11. Page 19 separates the network sample from the application review. Page 20 covers transfers. See also Exhibit 10, the discussion of the 15-day median and management’s response to recommendation 1 on automatic ticket creation.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

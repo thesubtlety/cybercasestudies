@@ -39,3 +39,7 @@ After a caller used AnyDesk in a fraud, the investigator used a second remote se
 - InfoGuard · Incident response · [CSIRT warns · New wave of cyberattacks via Teams fake support](https://www.infoguard.ch/en/blog/csirt-analyzes-fake-support-anttack-via-teams)
 
   Asger Deleuran Strunk, September 1, 2025. Opening account and figures 3–5 on the caller, timing and filter. See figures 7–9 and the surrounding text for the failed installation, blocked transfers, call duration and sign-in attempts. The article dates the report only.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

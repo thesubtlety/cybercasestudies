@@ -45,3 +45,7 @@ Tandridge’s finance team used an existing supplier contact before money went t
 - Baltimore · Investigation · [Investigative Report Synopsis, OIG Case 25-0028-I](https://htv-prod-media.s3.amazonaws.com/files/25-0028-i-f-68af5e21ab0d8.pdf#page=2)
 
   Baltimore Office of the Inspector General, August 27, 2025. PDF pp. 2–5 cover the contact form, approval records, staff recollections, two transfers and call requirement. The date printed for the voided check conflicts with the sequence on p. 3. The July 31 response on pp. 7–8 describes testing and a planned release. Public copy on the HTV media archive. See the scanned response on PDF page 8 for the planned 48-hour delay. The former city PDF link returned 404. This copy includes the comptroller’s response. Search for case 25-0028-I, August 27, 2025.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

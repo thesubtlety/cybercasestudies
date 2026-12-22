@@ -45,3 +45,7 @@ HashiCorp had to account for software that automatically checked whether the pub
 - PyPI · Enforcement · [2FA Required for PyPI](https://blog.pypi.org/posts/2024-01-01-2fa-enforced/)
 
   Mike Fiedler, January 1, 2024. Opening requirements and “Why didn’t I hear about this?” cover the July 2022 giveaway, August 2023 email campaign and message count.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

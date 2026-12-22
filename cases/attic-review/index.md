@@ -45,3 +45,7 @@ At the companies Blackpoint investigated, a second copy of the usual support sof
 - Attic Security · Responder · [How we recovered 21k after helpdesk fraud](https://atticsecurity.com/en/blog/recovering-21k-after-helpdesk-fraud/)
 
   December 18, 2025. The responder’s retrospective covers the report, the wait for police, the browser history, the iDEAL purchase and the customer’s confirmation on January 4. The conclusion reconstructs what the customer thought he was approving.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

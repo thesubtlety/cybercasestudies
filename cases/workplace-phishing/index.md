@@ -41,3 +41,7 @@ At Cloudflare, employees reported a real phishing campaign within a minute of th
 - UC San Diego Health study · IEEE S&P 2025 · [Understanding the Efficacy of Phishing Training in Practice](https://www.sysnet.ucsd.edu/~voelker/pubs/phishtrain-oakland25.pdf#page=2)
 
   Across ten simulations, responses varied substantially by message. Section 3.2 explains the need for a comparison group. This study measured training outcomes in a different workforce.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

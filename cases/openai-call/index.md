@@ -51,3 +51,7 @@ TWCA also set a 30-minute limit, this time for confirming that someone had taken
 - OpenAI · August 26 · [The Hugging Face incident and the road ahead](https://openai.com/index/hugging-face-incident-and-the-road-ahead/)
 
   August 26, 2026. Compare the July 19 entry in the timeline with “Strengthening incident response process”. The 30-minute expectation applies to the most severe alerts.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

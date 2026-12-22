@@ -46,3 +46,7 @@ Microsoft had to take a further step for consumer accounts after revoking a stol
 - Cloudflare · 1 Feb 2024 · [Thanksgiving 2023 security incident](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
   The paragraph before November 14 explains the exceptions to credential rotation. November 15 covers Jira and Confluence. The November 22 entry describes the 76 repositories and what investigators could establish. November 23–24 gives the alert and response times. See Code Red for the wider recovery effort.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

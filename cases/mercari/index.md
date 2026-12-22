@@ -51,3 +51,7 @@ Google paid more for hardware and followed the work that reached its support des
 - Tatsuya Karino · 2026 · [Bridging the Gap Between Passwords and Passkeys with Risk-Based Authentication](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
 
   July 30, 2026. The opening recap separates financial losses where passkeys were required and optional. The conclusion describes the gradual transition.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

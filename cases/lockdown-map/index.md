@@ -47,3 +47,7 @@ Mozilla kept complex fonts working by changing how Firefox handled them, leaving
 - Mader et al. · Journal · [Experiencing Apple’s Lockdown Mode—The Challenges of Providing Technology for At-Risk Users](https://academic.oup.com/cybersecurity/article/12/1/tyag026/8793596)
 
   Benedikt Mader and colleagues, Journal of Cybersecurity, September 14, 2026. Figures 1 and 2, “Persona” and the August 20, 2023 journal entry in the account of the hike.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).

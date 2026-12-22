@@ -47,3 +47,7 @@ At the Children’s Hospital of Eastern Ontario, clicks inside patient records l
 - Ontario IPC · Audit findings · [PHIPA Order HO-013 · Rouge Valley Health System](https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/169162/1/document.do#page=31)
 
   Printed pp. 24–28, especially pp. 27–28 on the six months of logs, the missing selection and the test. See also order provisions 1 and 2(a) on audit coverage and the hosting agreement.
+
+---
+
+An experimental casebook inspired by [Gary Klein’s work on decision making](https://www.gary-klein.com/rpd) and [Cedric Chin’s Commoncog Case Library](https://commoncog.com/c/). LLMs wrote most of the text. [Issues welcome](https://github.com/thesubtlety/cybercasestudies/issues).
