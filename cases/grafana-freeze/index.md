@@ -26,6 +26,10 @@ Grafana asked Mandiant to check its logs independently. According to Grafana, Ma
 
 ## Read alongside
 
+[1Password’s November 2026 production breach](https://www.thesubtlety.com/cybercasestudies/cases/onepassword-release/)
+
+Six minutes after 1Password rolled back a service, the intruder tried to ship another release. The job finished successfully.
+
 [A canary token alert at Grafana Labs](https://www.thesubtlety.com/cybercasestudies/cases/grafana-canary/)
 
 In Grafana’s separate 2025 incident, a decoy credential sounded the alarm. The deployment freeze reached the company’s own notice to customers.
@@ -33,6 +37,7 @@ In Grafana’s separate 2025 incident, a decoy credential sounded the alarm. The
 ## Compare decisions
 
 - [Attack path interruption →](https://www.thesubtlety.com/cybercasestudies/decisions/attack-path-interruption/)
+- [Containment →](https://www.thesubtlety.com/cybercasestudies/decisions/containment/)
 
 ## Source notes
 

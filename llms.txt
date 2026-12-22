@@ -48,6 +48,7 @@
 ## Cases
 
 - [The unexpected Okta administrator report at 1Password](https://www.thesubtlety.com/cybercasestudies/cases/onepassword/index.md) · 1Password, 2023
+- [1Password’s November 2026 production breach](https://www.thesubtlety.com/cybercasestudies/cases/onepassword-release/index.md) · 1Password, 2026
 - [Testing honeytokens in recorded AI agent sessions](https://www.thesubtlety.com/cybercasestudies/cases/honeytokens/index.md) · Anthropic, 2026
 - [Using Apple’s Lockdown Mode on a hiking trip](https://www.thesubtlety.com/cybercasestudies/cases/lockdown-map/index.md) · Apple, 2022–23
 - [Checking access after staff left or transferred in Atlanta](https://www.thesubtlety.com/cybercasestudies/cases/atlanta-access/index.md) · Atlanta, 2025

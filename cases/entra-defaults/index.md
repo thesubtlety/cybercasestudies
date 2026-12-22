@@ -24,9 +24,9 @@ By November 2023, Weinert reported that more than 94% of the existing organizati
 
 At Cloudflare, responders could see where the second check stopped a sign-in after the password passed.
 
-[Administrator access after Marriott bought Starwood](https://www.thesubtlety.com/cybercasestudies/cases/starwood/)
+[1Password’s November 2026 production breach](https://www.thesubtlety.com/cybercasestudies/cases/onepassword-release/)
 
-Marriott had reports covering a whole environment. Its investigators could identify individual administrator groups that missed the check.
+After moving to GitHub, 1Password enforced code review across the company. Its release rules still varied from one repository to the next.
 
 ## Compare decisions
 

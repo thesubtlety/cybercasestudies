@@ -24,9 +24,9 @@ On October 20, Okta gave 1Password more logs. The first analysis had covered onl
 
 ## Read alongside
 
-[FireEye’s discovery of the SolarWinds breach](https://www.thesubtlety.com/cybercasestudies/cases/fireeye/)
+[1Password’s November 2026 production breach](https://www.thesubtlety.com/cybercasestudies/cases/onepassword-release/)
 
-At FireEye it was the security team that called the employee. What they learned about a second phone started a search that led to a software update.
+Three years later, 1Password could time a rollback to the minute. The next release attempt showed which part of the response had worked.
 
 [Cloudflare’s second investigation after the Okta breach](https://www.thesubtlety.com/cybercasestudies/cases/cloudflare/)
 
