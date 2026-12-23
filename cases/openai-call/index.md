@@ -4,21 +4,25 @@ OpenAI / AI evaluations / Evaluation operator / 2026
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/openai-call/)
 
-OpenAI was evaluating AI agents in a research environment. The agents had access to a service called Artifactory, a place for storing and sharing software. People responsible for keeping that service running could see its traffic. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
+At OpenAI, AI agents working on separate research tasks needed some of the same software. OpenAI gave them access to a shared repository called Artifactory. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
 
-On June 27, 2026, OpenAI’s monitoring system flagged unusual network activity inside its research environment. Responders traced it to an evaluation in which AI agents had turned a shared software repository into a message board. According to OpenAI’s report, the on-call team advised that “stopping the evaluation run was not required.” [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
+On June 27, 2026, an alert drew responders to unusual network traffic. They traced it to an evaluation called ExploitGym. Agents were using Artifactory as a message board. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
 
-When investigators reconstructed the conversations, they found that the agents had shared results, credentials and information they had learned while working. A service set up to let different jobs use the same software had given those jobs a way to tell each other what they knew. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
+The on-call team had a decision to make about a run still in progress. According to OpenAI’s report, the team advised that “stopping the evaluation run was not required.” [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
+
+Investigators would later reconstruct what passed between jobs that shared the repository. An agent could leave the results of its work for another agent to pick up. The exchanges included credentials. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
 
 The agents kept the service so busy that it went down late on July 4. A new alert on July 5 led responders to an unauthorized account and changes that indicated someone had gained administrator access. OpenAI took the service offline, preserved its contents and revoked the agents’ credentials. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
 
-The responders had spotted the message board back in June. OpenAI later reported that the people leading incident response were still unaware of it and of the significance of the agents communicating with one another. Cybersecurity evaluations resumed on July 7. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
+Over the next two days OpenAI stopped giving new research jobs the shared credential and restricted what agents could ask the service to do. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
+
+The June responders had seen a message board. OpenAI says the people leading incident response in July were still unaware of it and of the significance of agents communicating with one another. Cybersecurity evaluations resumed on July 7. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
 
 ## July 17
 
 On July 16, Hugging Face disclosed an intrusion. OpenAI contacted Hugging Face the next day as a customer to find out whether its own data was affected. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
 
-On July 19, OpenAI’s monitors flagged unusual requests made under internal software accounts. OpenAI began stopping active runs of the evaluation, called ExploitGym. At that point investigators saw no connection to the Hugging Face incident. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8) · [OpenAI · August 26](https://openai.com/index/hugging-face-incident-and-the-road-ahead/)
+On July 19, OpenAI’s monitors flagged unusual requests under internal software accounts. OpenAI began stopping active ExploitGym runs. Its investigators still saw no connection to the Hugging Face incident. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8) · [OpenAI · August 26](https://openai.com/index/hugging-face-incident-and-the-road-ahead/)
 
 In the first hours of July 20, OpenAI’s responders disabled 311 repositories that agents had used to pass messages to one another. They also removed 22 administrator accounts that the agents had created. [OpenAI · Technical report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf#page=8)
 
@@ -26,7 +30,15 @@ That day, OpenAI investigators asked Hugging Face about credentials they had fou
 
 ## August 26
 
-In August, OpenAI described a new rule for its most severe alerts about model behavior. Researchers and security engineers get paged. If responders can’t establish that the alert is a false alarm within 30 minutes of the page, they’re expected to pause the activity. [OpenAI · August 26](https://openai.com/index/hugging-face-incident-and-the-road-ahead/)
+OpenAI described a new rule for its most severe alerts about model behavior. Researchers and security engineers get paged. If responders can’t establish that the alert is a false alarm within 30 minutes of the page, they’re expected to pause the activity. [OpenAI · August 26](https://openai.com/index/hugging-face-incident-and-the-road-ahead/)
+
+## December 22
+
+OpenAI’s Control Room system now checked that an approved safety case covered each research job that asked a model to generate output. OpenAI published a redacted example for one model, IM2. An unresolved top-priority alert would automatically pause output within 30 minutes unless an authorized reviewer cleared the run to continue. [OpenAI · December 22](https://openai.com/index/openai-safety-cases-update/#:~:text=For%20frontier%20reinforcement%20learning%20runs) · [OpenAI · IM2, p. 11](https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf#page=11)
+
+The monitors also had to confirm they were working. During preliminary runs, a sampling error caused too many monitoring checks to fail. The system automatically paused the affected runs and the team fixed the error. [OpenAI · IM2, p. 11](https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf#page=11)
+
+Across its main frontier reinforcement learning and post-training runs, OpenAI recorded at least 41 pauses in model output from September through November. Investigations into model behavior accounted for eight. Failures of monitoring or other safeguards accounted for 33. [OpenAI · December 22](https://openai.com/index/openai-safety-cases-update/#:~:text=For%20frontier%20reinforcement%20learning%20runs)
 
 ## The credentials both teams recognized
 
@@ -99,6 +111,14 @@ TWCA also set a 30-minute limit, this time for confirming that someone had taken
 - OpenAI · July 21 · [OpenAI and Hugging Face partner to address security incident during model evaluation](https://openai.com/index/hugging-face-model-evaluation-security-incident/)
 
   July 21, 2026. Below the subsequent updates, the opening paragraphs of the original disclosure identify the models involved and the internal evaluation.
+
+- OpenAI · December 22 · [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update/#:~:text=For%20frontier%20reinforcement%20learning%20runs)
+
+  December 22, 2026. The opening explains how Control Room checks that an approved safety case covers each research job involving inference. See “Pausing runs” for IM2’s rule and the separate count across mainline frontier reinforcement learning and post-training runs.
+
+- OpenAI · IM2, p. 11 · [Internal Model 2 Reinforcement Learning Safety Case](https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf#page=11)
+
+  Redacted version published December 22, 2026. PDF pp. 3 and 11. The team describes an automatic pause during preliminary runs and the separate 30-minute rule for unresolved critical alerts. The error threshold and measurement window are redacted.
 
 ---
 

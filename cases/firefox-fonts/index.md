@@ -6,13 +6,13 @@ Mozilla / Browser security / Browser engineers / 2020–21
 
 When Firefox displays a page, some fonts need extra work to turn a string of characters into the right shapes. Mozilla relied on a small library called Graphite to do that work. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/)
 
-Mozilla engineer Nathan Froyd described a gap in Firefox’s protection. The browser could already keep websites apart. That still left a page exposed to a mistake in the software drawing its own letters. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/)
+Firefox could already keep one website apart from another. Nathan Froyd, a Mozilla engineer, described a problem that would survive that separation. Firefox still had to let Graphite work on the letters of the very page it was trying to protect. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/)
 
 Firefox already ran audio and video software in a separate process. Doing the same for Graphite would mean reserving more memory for one tiny library. As Froyd put it, “It’s too small to put in its own process.” Rewriting it would leave Mozilla responsible for maintaining specialized font software. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/) · [Mozilla · Firefox 95](https://hacks.mozilla.org/2021/12/webassembly-and-back-again-fine-grained-sandboxing-in-firefox-95/)
 
-The engineers kept Graphite and changed what it could reach. Working with university researchers, they gave it a small, isolated space inside Firefox called a sandbox. Firefox checked what came back before using it. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/)
+Working with university researchers, Mozilla gave Graphite a small, isolated space inside Firefox called a sandbox. The existing library could carry on shaping letters there. That left a decision for every place where Firefox used an answer from Graphite. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/)
 
-Froyd gave an example of what that check involved. A library might return a number that was supposed to fall within a particular range. The browser now had to check the number itself, even though its own developers had chosen the library and knew exactly what it was supposed to return. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/)
+Froyd took a simple example. A function promises to return a number within a certain range. Normally, a programmer who knows that promise can use the number straight away. If the function has gone wrong inside the sandbox, the promise is precisely what Firefox can no longer rely on. The browser now checked the range itself. [Mozilla · Design](https://hacks.mozilla.org/2020/02/securing-firefox-with-webassembly/)
 
 In 2020, Shravan Narayan and his colleagues reported that Firefox was already using their sandbox for Graphite. The team had also tested it with other libraries. [USENIX · Study](https://www.usenix.org/conference/usenixsecurity20/presentation/narayan)
 

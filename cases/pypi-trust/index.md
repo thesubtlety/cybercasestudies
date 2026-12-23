@@ -4,17 +4,17 @@ PyPI / Software supply chain / Package registry / 2023–24
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/pypi-trust/)
 
-Developers use the Python Package Index, or PyPI, to publish software that other people can install. Control of a project’s account gives its maintainers a continuing say in what reaches those people. [PyPI · Policy](https://blog.pypi.org/posts/2023-05-25-securing-pypi-with-2fa/)
+On a Python Package Index project page, a developer could look up the people who could publish the next release. For the maintainers of the index, known as PyPI, each of those names represented an account they needed to protect. [PyPI · Policy](https://blog.pypi.org/posts/2023-05-25-securing-pypi-with-2fa/)
 
 PyPI could rank projects by downloads. It had already required a second sign-in factor for its most popular projects. [PyPI · Policy](https://blog.pypi.org/posts/2023-05-25-securing-pypi-with-2fa/) · [PyPI · Enforcement](https://blog.pypi.org/posts/2024-01-01-2fa-enforced/)
 
-PyPI described the promise it made to anyone looking at a project page. The names on that page were supposed to tell you who could change the software, upload a new release or delete one. A download count said something about the size of that audience. It said very little about who else depended on the project. [PyPI · Policy](https://blog.pypi.org/posts/2023-05-25-securing-pypi-with-2fa/)
+Download counts were a convenient way to decide whom to ask first. In May 2023 the team explained why it was uncomfortable using the same numbers to decide where to stop. [PyPI · Policy](https://blog.pypi.org/posts/2023-05-25-securing-pypi-with-2fa/)
 
-In May 2023, PyPI explained what a count of downloads left out. A person might choose one popular program and, in the process, install many other people’s packages. Each had a maintainer who could publish the next version. [PyPI · Policy](https://blog.pypi.org/posts/2023-05-25-securing-pypi-with-2fa/)
+A developer could pick a popular program by name. The installer could then fetch several other packages the developer had never heard of. The people who maintained those packages would have a say in what ran on the developer’s machine too. [PyPI · Policy](https://blog.pypi.org/posts/2023-05-25-securing-pypi-with-2fa/)
 
 As PyPI put it, “it only takes one compromised project in someone's dependency set” to put that person’s computer at risk. [PyPI · Policy](https://blog.pypi.org/posts/2023-05-25-securing-pypi-with-2fa/)
 
-Requiring an extra sign-in step cost time for both users and PyPI. The registry decided to require it for every account that maintained a project or organization by the end of 2023, regardless of downloads. [PyPI · Policy](https://blog.pypi.org/posts/2023-05-25-securing-pypi-with-2fa/)
+PyPI moved the boundary. An extra step at sign-in cost time for users and work for the registry, so the question became what the account could do. By the end of 2023 anyone who could maintain a project or organization would need that second check, however small the project. [PyPI · Policy](https://blog.pypi.org/posts/2023-05-25-securing-pypi-with-2fa/)
 
 ## After the upload
 

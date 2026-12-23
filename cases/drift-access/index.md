@@ -4,19 +4,21 @@ Cloudflare / Customer support / Service provider / 2025
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/drift-access/)
 
-Cloudflare used Salesforce to keep customer support correspondence. Another service, Drift, was connected to that account. For customers describing a technical fault, the distinction between writing a message and attaching a file might seem small. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
+Cloudflare kept correspondence with customers in Salesforce. Someone asking for help with a technical fault might send a log along with the request. They had two ways of doing that, attaching the file or pasting the contents into the message. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
 
 On August 23, 2025, Salesforce and Salesloft notified Cloudflare about unusual activity involving Drift, a service with access to Cloudflare’s Salesforce account. Salesloft had disconnected Drift from Salesforce for its customers three days earlier. Cloudflare hadn’t known that the action concerned its own data. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
 
 By August 25, Cloudflare had widened its response. The team disabled the Drift account, removed the supplier’s software and disconnected other services that could reach Salesforce. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
 
-Salesforce held customer support requests. Cloudflare didn’t ask customers to send passwords or keys. But someone describing a problem could paste a log or an access token straight into the message. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
+The team now had to work out what a stranger could learn from a support conversation. Cloudflare never asked customers to send passwords or keys. A log pasted in to illustrate an error could contain one anyway. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
 
-The investigators established that the intruder had taken case text and contact details. Attachments were outside the material taken. The team searched what was in the messages for credentials that could still authorize actions on customer accounts. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
+Investigators established that the intruder had taken contact details and the text of cases, including subject lines. Attachments were outside the material taken. A log pasted into a reply went with the correspondence. A copy sent only as an attachment stayed behind. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
 
-For example, the same log could have been supplied two ways. A copy pasted into the body of a reply went with the stolen correspondence. A copy sent only as an attachment fell outside it. The subject lines went with the messages too. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
+That distinction gave the investigators a body of text to search for credentials that might still work on customer accounts. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
 
-Over the next four days, Cloudflare began reconnecting other services with fresh credentials. Investigators checked the potential exposures and replaced Cloudflare tokens as they found them. In all, they replaced 104 API tokens. By the time of its report, the team had seen no suspicious activity tied to those tokens. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
+During the next four days Cloudflare began reconnecting services to Salesforce with fresh credentials. It set up weekly rotation for those connections. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
+
+Separately, the search of the stolen correspondence turned up 104 Cloudflare API tokens. Cloudflare replaced them all. By the time of its report the team had seen no suspicious activity tied to those tokens. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
 
 On September 2, Cloudflare notified affected customers by email and through its dashboard. It advised customers to treat anything they had shared in the case text as compromised. [Cloudflare · Incident report](https://blog.cloudflare.com/response-to-salesloft-drift-incident)
 

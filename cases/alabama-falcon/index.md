@@ -4,17 +4,15 @@ University of Alabama / Server protection / Campus security team / 2024
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/alabama-falcon/)
 
-The University of Alabama used CrowdStrike’s Falcon software to protect campus servers. For the most important machines the university wanted time to see how an update behaved elsewhere first. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
+At the University of Alabama, the campus security team had a plan for testing new versions of CrowdStrike’s Falcon security software before they reached its most important servers. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
 
-The University of Alabama’s security team had set CrowdStrike to “defer sensor updates” on critical systems. That let the campus wait before installing a new version of the security software on those servers. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
+The campus security team had chosen to “defer sensor updates” on critical systems. That gave staff time to see how a release behaved on other computers first. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
 
-Around midnight on July 19, 2024, university staff got alerts about server outages. Windows machines were rebooting over and over. The systems and security teams worked with CrowdStrike support and investigated on their own. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
-
-On affected machines Windows kept trying to start over. A server could be powered on, reboot and fail again before its users could reach it. Staff from the systems and security teams worked on the same recovery effort through the early hours. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
+Around midnight on July 19, 2024, the university got alerts about server outages. Windows machines were rebooting over and over. The systems and security teams investigated with CrowdStrike support. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
 
 By 4 a.m. the teams had most systems back. They worked with individual campus units on the remaining problems until 10 a.m. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
 
-The campus technology office explained why the delay hadn’t helped. It covered major versions of the security software. The update that caused the crashes changed what the software looked for on a computer. That kind of change still went straight through. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
+The campus technology office later explained why a server could be running an older version of Falcon and crash along with the rest. The delay applied to major versions of the sensor. CrowdStrike also sent the installed software new instructions about what to detect. Those arrived overnight even on the machines set to wait. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
 
 CrowdStrike gave customers a way to delay those changes too. Alabama split the rollout into three groups. Test systems would go first, followed by less critical systems already in use. The servers the campus had originally meant to protect would go last. [Alabama · Campus review](https://oit.ua.edu/2024/07/24/how-oit-resolved-a-critical-incident-with-crowdstrike-and-enhanced-security-protocols/)
 

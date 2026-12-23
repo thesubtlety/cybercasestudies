@@ -4,13 +4,13 @@ InCommon / Web security / Certificate service / 2026
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/incommon/)
 
-Cornell’s website administrators could get certificates through a shared service called InCommon. When a visitor opened a university page, the browser had to recognize the organization behind the certificate before it would show the page without a warning. [Cornell · Service alert](https://itservicealerts.hosting.cornell.edu/view/7882)
+Cornell’s website administrators could request certificates through a shared service called InCommon. Two sites with certificates from the same supplier could get different treatment from a visitor’s browser. [Cornell · Service alert](https://itservicealerts.hosting.cornell.edu/view/7882)
 
-On October 21, 2026, Cornell IT alerted administrators to errors visitors were seeing on some sites. The university could already exclude sites hosted by Media3. [Cornell · Service alert](https://itservicealerts.hosting.cornell.edu/view/7882)
+On October 21, 2026, Cornell IT alerted administrators to errors visitors were seeing on some sites. Sites hosted by Media3 were in the clear. For the others, an administrator could narrow the question down to a choice on the certificate request form. [Cornell · Service alert](https://itservicealerts.hosting.cornell.edu/view/7882)
 
-Some browsers had stopped trusting an eMudhra certificate behind one group of InCommon sites. Administrators could request a replacement that relied on a different eMudhra certificate. [Cornell · Service alert](https://itservicealerts.hosting.cornell.edu/view/7882) · [InCommon · Service updates](https://incommon.org/about/news/incommon-certificate-service-update)
+Some browsers had stopped trusting one of the root certificates that eMudhra used for InCommon sites. A site with a certificate issued under that root could show visitors an error. The same browser still recognized a second eMudhra root. [Cornell · Service alert](https://itservicealerts.hosting.cornell.edu/view/7882) · [InCommon · Service updates](https://incommon.org/about/news/incommon-certificate-service-update)
 
-Cornell’s notice gave administrators a way to distinguish the two choices on the request form. The affected certificates used the option labeled ECC. Selecting RSA for the replacement put the site under the other root certificate. Both choices still came from the same supplier. [Cornell · Service alert](https://itservicealerts.hosting.cornell.edu/view/7882)
+Cornell told administrators where to look on the form. The affected certificates used the option labeled ECC. Selecting RSA for the replacement put the site under the other root. [Cornell · Service alert](https://itservicealerts.hosting.cornell.edu/view/7882)
 
 By October 22, Cornell reported that “most SSL certificates have been reissued” and the affected websites displayed normally in Google and Mozilla browsers. Cornell closed its alert and kept watching for news from the supplier. [Cornell · Service alert](https://itservicealerts.hosting.cornell.edu/view/7882)
 
@@ -18,7 +18,7 @@ By October 22, Cornell reported that “most SSL certificates have been reissued
 
 The replacement bought time. InCommon told subscribers that eMudhra had decided to stop issuing publicly trusted website certificates. On October 28, eMudhra confirmed it was keeping the alternative, called G1, open only for the transition. [InCommon · Service updates](https://incommon.org/about/news/incommon-certificate-service-update) · [eMudhra · Update 6](https://emudhra.com/en/post/certificate-security-incident)
 
-On November 12, InCommon asked subscribers to replace affected certificates by the end of November 16. Even that date could be too late for some users. InCommon said some software, including Oracle Java, had already stopped trusting G1. [InCommon · Service updates](https://incommon.org/about/news/incommon-certificate-service-update)
+On November 12, InCommon asked subscribers to replace affected certificates by the end of November 16. An administrator checking a site in Chrome or Firefox could still see a working page. InCommon warned that some software, including Oracle Java, had already stopped trusting G1. [InCommon · Service updates](https://incommon.org/about/news/incommon-certificate-service-update)
 
 ## December 8
 

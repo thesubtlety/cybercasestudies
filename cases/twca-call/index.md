@@ -8,15 +8,15 @@ TWCA is a certificate authority. Before it vouches for a website’s identity, s
 
 At 11:52 p.m. on October 26, the monitoring provider phoned TWCA’s security staff. It had spotted unusual activity on the application server. [TWCA · Incident report](https://bugzilla.mozilla.org/show_bug.cgi?id=2086949#c2)
 
-TWCA had no criteria for deciding which overnight warnings required immediate action. At 12:10 a.m. security sent the details to operations for assessment. As TWCA later put it, there was “no mechanism to detect the delay in handling” once the message went out. [TWCA · Incident report](https://bugzilla.mozilla.org/show_bug.cgi?id=2086949#c2)
+Eighteen minutes later, at 12:10 a.m., security sent the details to operations to assess. The provider had spoken to a person. Security needed no such confirmation from operations. TWCA had no rule for which overnight warnings required immediate action and, once the message went out, “no mechanism to detect the delay in handling.” [TWCA · Incident report](https://bugzilla.mozilla.org/show_bug.cgi?id=2086949#c2)
 
 ## The next morning
 
 Operations began handling the alert at 6:58 a.m., six hours and 48 minutes after the message. By 7:09 the team suspected unauthorized access. At 7:24 it isolated the server. [TWCA · Incident report](https://bugzilla.mozilla.org/show_bug.cgi?id=2086949#c2)
 
-Investigators traced the activity to an old service that TWCA had scheduled for retirement in May. It was still running. [TWCA · Incident report](https://bugzilla.mozilla.org/show_bug.cgi?id=2086949#c2)
+The investigation led back to a service TWCA had scheduled for retirement in May. It was still running. When TWCA rebuilt the server, it also removed the old service from the standby machine that was offline. [TWCA · Incident report](https://bugzilla.mozilla.org/show_bug.cgi?id=2086949#c2)
 
-The database logs put the first queries at 12:02 a.m., eight minutes before security sent its message. The intruder came back at 1:58 a.m. By then the message had been waiting nearly two hours. [TWCA · Incident report](https://bugzilla.mozilla.org/show_bug.cgi?id=2086949#c2)
+The database logs gave investigators a second account of the hours between the phone call and the start of work. The first queries came at 12:02 a.m., eight minutes before security sent its message. At 1:58 a.m., while that message was still waiting, the intruder returned. [TWCA · Incident report](https://bugzilla.mozilla.org/show_bug.cgi?id=2086949#c2)
 
 ## The certificate checks
 
@@ -24,7 +24,7 @@ On the afternoon of October 28, the company investigating the incident told TWCA
 
 At 4:15 p.m. TWCA stopped issuing new certificates. Staff checked all 553 certificates issued since the start of October 26, matching each one to an application and a transaction. They found no unauthorized or incorrectly issued certificates. At 9:07 p.m. TWCA started issuing them again. [TWCA · Incident report](https://bugzilla.mozilla.org/show_bug.cgi?id=2086949#c2)
 
-TWCA’s earlier exercises had never tested a call outside business hours. They hadn’t measured the time from the first warning to confirmation or from confirmation to isolation. [TWCA · Incident report](https://bugzilla.mozilla.org/show_bug.cgi?id=2086949#c2)
+TWCA had rehearsed incident response. None of its exercises had put a call through outside business hours. Nor had the team timed either of the waits that were now visible in its records, from a warning to confirmation and from confirmation to isolation. [TWCA · Incident report](https://bugzilla.mozilla.org/show_bug.cgi?id=2086949#c2)
 
 ## December 2026
 

@@ -4,17 +4,17 @@ Northwest Territories / Privacy / Former manager / 2014–18
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/nwt-access/)
 
-Employees of the Northwest Territories government used PeopleSoft to keep up with their own pay and benefits. Managers used the same system to handle other people’s requests for time off. [HR Law Canada · Case account](https://hrlawcanada.com/2022/07/former-n-w-t-employee-had-access-to-sensitive-information-via-peoplesoft-after-leaving-his-job/)
+Government employees in the Northwest Territories used PeopleSoft to keep up with their pay and benefits. A manager signing in to the same system could also handle requests for leave from the people on their team. [HR Law Canada · Case account](https://hrlawcanada.com/2022/07/former-n-w-t-employee-had-access-to-sensitive-information-via-peoplesoft-after-leaving-his-job/)
 
-A former manager at the Northwest Territories Department of Justice started getting requests to approve leave at his personal email address. He’d left the job. The people asking for time off were members of his old team. [HR Law Canada · Case account](https://hrlawcanada.com/2022/07/former-n-w-t-employee-had-access-to-sensitive-information-via-peoplesoft-after-leaving-his-job/)
+A former manager at the Department of Justice changed the email address for his own notices. At his personal address he began receiving requests to approve leave for members of his old team. [HR Law Canada · Case account](https://hrlawcanada.com/2022/07/former-n-w-t-employee-had-access-to-sensitive-information-via-peoplesoft-after-leaving-his-job/)
 
-He said the messages kept coming for up to eight months. His personal inbox received details of wages and news that an employee’s contract was ending. He could still see information in PeopleSoft about eleven people he used to supervise. [HR Law Canada · Case account](https://hrlawcanada.com/2022/07/former-n-w-t-employee-had-access-to-sensitive-information-via-peoplesoft-after-leaving-his-job/)
+The messages kept coming for up to eight months, he said. His inbox received details of wages and news that an employee’s contract was ending. [HR Law Canada · Case account](https://hrlawcanada.com/2022/07/former-n-w-t-employee-had-access-to-sensitive-information-via-peoplesoft-after-leaving-his-job/)
 
-The messages and the records carried different kinds of information. In his inbox the former manager could see a request awaiting approval. In PeopleSoft he could look further back at vacation, sick leave and overtime for employees who no longer reported to him. [HR Law Canada · Case account](https://hrlawcanada.com/2022/07/former-n-w-t-employee-had-access-to-sensitive-information-via-peoplesoft-after-leaving-his-job/)
+It would have been possible to stop the email and still leave a privacy problem. Inside PeopleSoft he could look back at vacation, sick leave and overtime for eleven people he no longer supervised. [HR Law Canada · Case account](https://hrlawcanada.com/2022/07/former-n-w-t-employee-had-access-to-sensitive-information-via-peoplesoft-after-leaving-his-job/)
 
 He had stopped working in 2014 but continued to receive pay and benefits for six months. He told the privacy commissioner that he had been kept in the system under his old position number. That position carried a manager’s permissions. [HR Law Canada · Case account](https://hrlawcanada.com/2022/07/former-n-w-t-employee-had-access-to-sensitive-information-via-peoplesoft-after-leaving-his-job/)
 
-The former manager said his permissions had been delegated to his supervisor. Even so, when he changed the address for his own notices, the staff messages followed. In 2017, he filed a complaint. [HR Law Canada · Case account](https://hrlawcanada.com/2022/07/former-n-w-t-employee-had-access-to-sensitive-information-via-peoplesoft-after-leaving-his-job/)
+He said his permissions had been delegated to his supervisor. Yet he could still open his old team’s records. In 2017 he filed a complaint. [HR Law Canada · Case account](https://hrlawcanada.com/2022/07/former-n-w-t-employee-had-access-to-sensitive-information-via-peoplesoft-after-leaving-his-job/)
 
 The department acknowledged the problem with the notices. It said it was working on a way to flag departures that required someone to intervene in the automatic notification process. [HR Law Canada · Case account](https://hrlawcanada.com/2022/07/former-n-w-t-employee-had-access-to-sensitive-information-via-peoplesoft-after-leaving-his-job/)
 

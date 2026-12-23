@@ -10,15 +10,15 @@ On November 23, Thanksgiving Day in the US, Cloudflare’s security team got an 
 
 Investigators started work at 16:12. At 16:35 they disabled the service account. At 17:23 they found and disabled a second account the intruder had created. Cloudflare formally declared an incident at 17:43. By then both accounts were off. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
-Cloudflare had intended to rotate every credential exposed in the Okta breach. The team had skipped a service token and three service accounts because “it was believed they were unused.” The Smartsheet account was one of the three. It still had administrator privileges in Jira. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+The name Smartsheet took on significance when investigators went back to the work Cloudflare had done after the Okta breach. The team had meant to replace every exposed credential. It had left out a service token and three service accounts because “it was believed they were unused.” Smartsheet was one of the three. The account could still administer Jira. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
 On November 15, the intruder had used the token and the Smartsheet account to get into Cloudflare’s Atlassian systems. Among the Jira tickets the intruder read were some about Cloudflare’s response to the Okta breach. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
-The intruder had also copied 76 code repositories onto Cloudflare’s Atlassian server. Investigators couldn’t tell whether the copies had left the company. Cloudflare decided to act as though they had. Engineers checked the repositories for embedded credentials and replaced the ones they found. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+Investigators could follow copies of 76 code repositories as far as Cloudflare’s own Atlassian server. Had the copies gone any further? Cloudflare decided to do the same work it would have done with a confirmed download. Engineers went through the repositories for embedded credentials and replaced the ones they found. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
 Cloudflare asked CrowdStrike to review the investigation. CrowdStrike put the last evidence of intruder activity at 10:44 UTC on November 24. At 11:59 Cloudflare removed the software the intruder had installed for remote access. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
-Cloudflare’s engineers knew how much the intruder had learned about their network. They also knew their logs might have missed something. The company set out to replace every production credential, more than 5,000 in all. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
+Cloudflare could reconstruct some of what the intruder had learned about its network. It couldn’t count on the logs to show every credential the intruder might have seen. This time the list of credentials to replace included every one used in production, more than 5,000 in all. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 
 Engineers conducted an initial forensic review of 4,893 systems. They separated test environments from production and rebuilt machines across the network. [Cloudflare · 1 Feb 2024](https://blog.cloudflare.com/thanksgiving-2023-security-incident/)
 

@@ -4,15 +4,17 @@ UnitedHealth Group / Health care payments / Chief executive / 2024
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/change-healthcare/)
 
-A pharmacy could hand a patient a prescription in minutes. Behind the counter it depended on an electronic claim to establish who would pay. Change Healthcare, which UnitedHealth Group bought in late 2022, handled those transactions for pharmacies across the country. [US Senate · Hearing](https://www.govinfo.gov/content/pkg/CHRG-118shrg63595/pdf/CHRG-118shrg63595.pdf#page=54) · [Andrew Witty · House answers](https://docs.house.gov/meetings/IF/IF02/20240501/117242/HHRG-118-IF02-Wstate-WittyS-20240501-SD005.pdf#page=2)
+A pharmacist filling a prescription could usually find out in minutes whether an insurer would pay. Pharmacies across the country relied on Change Healthcare to carry those electronic claims. UnitedHealth Group had acquired the company in late 2022. [US Senate · Hearing](https://www.govinfo.gov/content/pkg/CHRG-118shrg63595/pdf/CHRG-118shrg63595.pdf#page=54) · [Andrew Witty · House answers](https://docs.house.gov/meetings/IF/IF02/20240501/117242/HHRG-118-IF02-Wstate-WittyS-20240501-SD005.pdf#page=2)
 
 On the morning of February 21, 2024, UnitedHealth found that ransomware had locked its staff out of systems at Change Healthcare. [US Senate · Hearing](https://www.govinfo.gov/content/pkg/CHRG-118shrg63595/pdf/CHRG-118shrg63595.pdf#page=54)
 
 Chief executive Andrew Witty told the U.S. Senate what happened next. “Not knowing the entry point of the attack at the time, we immediately severed connectivity with Change’s data centers,” he said. [US Senate · Hearing](https://www.govinfo.gov/content/pkg/CHRG-118shrg63595/pdf/CHRG-118shrg63595.pdf#page=54)
 
-The next day, the National Community Pharmacists Association saw that Healthcare Ready might turn on RxOpen, a map of pharmacies open for business. The association got in touch. A pharmacy could go twelve hours without sending an electronic claim and still be open, helping patients. Healthcare Ready left the locator off. [Community pharmacists · February 22](https://ncpa.org/sites/default/files/2024-04/change-healthcare-cyberattack-timeline.pdf#page=1)
+The next day the National Community Pharmacists Association learned that Healthcare Ready might activate RxOpen, a map showing which pharmacies were open for business. The association called attention to one of the ways the map judged whether a pharmacy was open. [Community pharmacists · February 22](https://ncpa.org/sites/default/files/2024-04/change-healthcare-cyberattack-timeline.pdf#page=1)
 
-That same day, February 22, UnitedHealth began sending word through Optum Rx to pharmacies in its network and to pharmacy associations. In written answers to a House subcommittee, Witty said the company had promised to pay appropriate claims if the pharmacist had filled the prescription in good faith believing it would be covered. [Andrew Witty · House answers](https://docs.house.gov/meetings/IF/IF02/20240501/117242/HHRG-118-IF02-Wstate-WittyS-20240501-SD005.pdf#page=2)
+Twelve hours without an electronic claim might mean the doors were shut. With Change disconnected, a pharmacist could have spent those same twelve hours filling prescriptions. Healthcare Ready left the locator off. [Community pharmacists · February 22](https://ncpa.org/sites/default/files/2024-04/change-healthcare-cyberattack-timeline.pdf#page=1)
+
+That still left a pharmacist with a patient at the counter and no confirmation of payment. On February 22, UnitedHealth began sending word through Optum Rx to network pharmacies and pharmacy associations. Witty later told a House subcommittee the company had promised to pay appropriate claims filled in the good-faith belief that the prescription was covered. [Andrew Witty · House answers](https://docs.house.gov/meetings/IF/IF02/20240501/117242/HHRG-118-IF02-Wstate-WittyS-20240501-SD005.pdf#page=2)
 
 The team put pharmacy connections first. By March 7, Witty said, 99% of the pharmacies using the service before the attack could process claims again. [US Senate · Hearing](https://www.govinfo.gov/content/pkg/CHRG-118shrg63595/pdf/CHRG-118shrg63595.pdf#page=54)
 
@@ -24,7 +26,7 @@ Investigators traced the first access back nine days, to February 12. Someone ha
 
 At the May 1 hearing, the committee chairman asked Witty whether he’d known that particular server lacked the check. Witty replied, “No, absolutely not.” [US Senate · Hearing](https://www.govinfo.gov/content/pkg/CHRG-118shrg63595/pdf/CHRG-118shrg63595.pdf#page=54)
 
-In a written answer, UnitedHealth said both companies required multifactor authentication for applications people could reach from outside. The team was still bringing that server up to UnitedHealth’s standards when the attack happened. [US Senate · Hearing](https://www.govinfo.gov/content/pkg/CHRG-118shrg63595/pdf/CHRG-118shrg63595.pdf#page=54)
+In a written answer, UnitedHealth said both companies already required multifactor authentication on applications people could reach from outside. The work to bring that particular server up to UnitedHealth’s standards was still underway when the attack happened. [US Senate · Hearing](https://www.govinfo.gov/content/pkg/CHRG-118shrg63595/pdf/CHRG-118shrg63595.pdf#page=54)
 
 Witty described outside help and repeated tests to check that the protection was active. He said the company was still investigating why this server had missed it. [US Senate · Hearing](https://www.govinfo.gov/content/pkg/CHRG-118shrg63595/pdf/CHRG-118shrg63595.pdf#page=54)
 

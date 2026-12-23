@@ -4,15 +4,17 @@ GitHub and npm / Supply chain / Registry operator / 2022
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/npm/)
 
-Developers use npm to publish software and install other people’s work. A private project has a catalog entry as well as the software itself. The catalog can give away what a team has built even when nobody has copied its code. [GitHub · 26 May–2 Jun 2022](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
+An npm package has a catalog entry as well as the software developers download. For a private project the entry alone can reveal what a team is building, who maintains it and how to install it. [GitHub · 26 May–2 Jun 2022](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
 
 In April 2022, GitHub investigators learned that an intruder had taken a backup from npm. It described every private package on the service as of April 7, 2021, down to its release history and installation instructions. The packages themselves were missing from the backup. [GitHub · 26 May–2 Jun 2022](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
 
-Inside that year-old backup was an older archive still. It contained usernames, email addresses and password hashes dating to 2015 for roughly 100,000 npm users. Investigators had to account separately for the date of the backup and the age of the records inside it. [GitHub · 26 May–2 Jun 2022](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
+Inside that year-old backup was an older archive still. It contained usernames, email addresses and password hashes dating to 2015 for roughly 100,000 npm users. GitHub reset the affected users’ passwords. [GitHub · 26 May–2 Jun 2022](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
 
-The intruder had also taken a much newer inventory. It listed the names and versions of private packages as of April 10, 2022. Then there was the code itself. GitHub found that the intruder had copied some private packages belonging to two organizations. It notified both. [GitHub · 26 May–2 Jun 2022](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
+The intruder had also taken a much newer inventory, listing the names and versions of private packages as of April 10, 2022. GitHub planned to contact people whose package details had been exposed. [GitHub · 26 May–2 Jun 2022](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
 
-For people installing software, the important copy was the one still on npm. GitHub checked activity logs and compared the digital fingerprints of “all versions of all packages.” The team said it was confident the intruder had neither changed a published package nor added a new version to an existing one. [GitHub · 26 May–2 Jun 2022](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
+For two organizations the team found evidence that the intruder had taken copies of private packages themselves. GitHub said it contacted both organizations as soon as it confirmed the copying. [GitHub · 26 May–2 Jun 2022](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
+
+That left a question for anyone who had installed software from npm. Were the copies on the service still the ones their authors had published? GitHub checked activity logs and compared the digital fingerprints of “all versions of all packages.” The team said it was confident the intruder had neither changed a published package nor added a new version to an existing one. [GitHub · 26 May–2 Jun 2022](https://github.blog/news-insights/company-news/npm-security-update-oauth-tokens/)
 
 ATT&CK context · [Taking data out · Exfiltration (TA0010)](https://attack.mitre.org/tactics/TA0010/)
 

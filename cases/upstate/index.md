@@ -4,17 +4,17 @@ Upstate Medical University / Clinical systems / Hospital response team / 2024
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/upstate/)
 
-At Upstate Medical University, technicians looked after computers spread across 76 facilities and two hospitals. A machine on a ward could be a clinician’s way into the same system that another employee used from an office. [Upstate · Response](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
+Upstate Medical University’s technicians looked after computers across 76 facilities and two hospitals. On July 19, 2024, the on-call infrastructure staff began hearing about blue screens in the hospitals. [Upstate · Response](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
 
-Upstate Medical University’s on-call infrastructure staff got a report of blue screens on hospital computers. Staff couldn’t open clinical applications. About 300 were out of reach, including patient records and laboratory systems. [Upstate · Response](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
+Staff couldn’t open patient records or get to laboratory systems. About 300 clinical applications were out of reach. [Upstate · Response](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
 
-It was July 19, 2024. A CrowdStrike security update had left computers unable to start normally. A technician had to visit each affected machine. [Upstate · Response](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
+A CrowdStrike security update had left computers unable to start normally. Getting a machine working again meant sending a technician to it. Where should they go first? [Upstate · Response](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
 
 On the wards, staff went back to “paper and pen” and faxed orders between departments. On computers set aside for outages, they could open a separate version of the patient record and update medication records. [Upstate · Response](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
 
-Upstate described two sets of preparations that came into use together. The technology division had written plans for responding to a cyber incident and restoring systems. Emergency management had brought hospital staff together to work through how the wards would operate during the interruption. [Upstate · Response](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
+Two kinds of preparation came into use together. The technology division had written plans for responding to a cyber incident and restoring systems. Emergency management had brought hospital staff together to work through how the wards would operate while repairs were underway. [Upstate · Response](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
 
-At 8:02 a.m. the technology team got word to put clinical devices first. About thirteen minutes later the team reported 10,104 computers offline. Just 28.4% of Upstate’s devices were online. [Upstate · Response](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
+At 8:02 a.m. the technology team got word to put clinical devices first. The instruction came about thirteen minutes before the team reported the scale of the job. Some 10,104 computers were offline. Just 28.4% of Upstate’s devices were online. [Upstate · Response](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
 
 Technicians spread out through the hospitals and satellite sites. By 3:30 p.m. the share online had reached 48.5%. The hospital continued urgent care. Patients with nonurgent appointments were asked to call to see whether they should come in. [Upstate · Response](https://www.upstate.edu/imt/news/2024-08-15-crowdstrike.php)
 

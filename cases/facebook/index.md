@@ -4,13 +4,15 @@ Facebook / Identity / Platform security / 2018
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/facebook/)
 
-People used Facebook’s View As feature to see how much of their profile another person could see. The preview was supposed to be read-only. A visitor checking privacy settings had no reason to expect the page to do anything on someone else’s behalf. [Facebook · security update](https://about.fb.com/news/2018/09/security-update/)
+Facebook’s View As feature let someone check a profile from another person’s point of view. If you wanted to know which photos a particular friend could see, you could look at the page as that friend. The preview was supposed to be read-only. [Facebook · security update](https://about.fb.com/news/2018/09/security-update/)
 
 In September 2018, Facebook’s security team saw an unusual spike in video uploads. By September 25 it had traced the activity to an attack. [Irish Data Protection Commission · 2024](https://www.dataprotection.ie/en/dpc-guidance/decisions/inquiries-meta-platforms-ireland-limited-token-breach) · [Facebook · 12 Oct 2018](https://about.fb.com/news/2018/10/update-on-security-issue/)
 
-Pedro Canahuati, a Facebook engineering executive, explained how three bugs interacted. Even in the preview, a birthday greeting could still offer a way to upload a video. The result was a sign-in token for the wrong person. [Facebook · security update](https://about.fb.com/news/2018/09/security-update/)
+The connection between uploads and a privacy setting took three bugs to explain. Pedro Canahuati, a Facebook engineering executive, described how a birthday greeting still offered a video upload inside a read-only preview. The software issued a sign-in token for the person whose view of the page was being shown. [Facebook · security update](https://about.fb.com/news/2018/09/security-update/)
 
-Facebook fixed the flaw and turned off “View As” for review. Engineers thought nearly 50 million accounts were affected. Facebook reset the tokens that kept those people signed in. It did the same for another 40 million accounts that someone had looked up with the “View As” feature over the previous year. Around 90 million people would have to sign in again. [Facebook · security update](https://about.fb.com/news/2018/09/security-update/)
+Facebook fixed the flaw and turned off View As for review. Engineers believed nearly 50 million accounts were affected and reset the tokens that kept those people signed in. [Facebook · security update](https://about.fb.com/news/2018/09/security-update/)
+
+They had another list to consider. Someone had looked up a further 40 million accounts through View As in the preceding year. Facebook reset those tokens as a precaution too. Around 90 million people would have to sign in again. [Facebook · security update](https://about.fb.com/news/2018/09/security-update/)
 
 ## October 12
 
@@ -22,7 +24,7 @@ On May 14, 2019, Facebook said it was bringing back the option to see a profile 
 
 In May 2021, a federal judge approved a settlement in a lawsuit over the breach. One of the promises Facebook made concerned apps that held on to permissions they no longer used. If an app went 90 days without using a permission tied to an access token, Facebook agreed to remove that permission automatically. [US District Court · Settlement order](https://law.justia.com/cases/federal/district-courts/california/candce/3%3A2018cv05982/332800/349/)
 
-In December 2024, Ireland’s Data Protection Commission put the number of accounts accessed worldwide at about 29 million. [Irish Data Protection Commission · 2024](https://www.dataprotection.ie/en/dpc-guidance/decisions/inquiries-meta-platforms-ireland-limited-token-breach)
+In December 2024, Ireland’s Data Protection Commission put the number of accounts accessed worldwide at about 29 million. The much larger group who had to sign in again reflected how broadly Facebook had drawn the precaution in the first days. [Irish Data Protection Commission · 2024](https://www.dataprotection.ie/en/dpc-guidance/decisions/inquiries-meta-platforms-ireland-limited-token-breach)
 
 ATT&CK context · [Stealing credentials · Credential Access (TA0006)](https://attack.mitre.org/tactics/TA0006/)
 

@@ -4,19 +4,19 @@ University of Illinois Urbana-Champaign / Higher education / Campus IT / 2026
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/illinois/)
 
-At the University of Illinois Urbana-Champaign, students were preparing for Friday finals. Some needed Canvas for the exam itself. Others were counting on it to review their course materials the night before. [Illinois · Technology Services](https://www.techservices.illinois.edu/2026/05/07/2026-canvas-incident/) · [Illinois · May 7](https://massmail.illinois.edu/massmail/277104776.html)
+A Friday final at the University of Illinois Urbana-Champaign might take place in a classroom, on paper. The materials students needed to study for it on Thursday night could still be on Canvas. [Illinois · Technology Services](https://www.techservices.illinois.edu/2026/05/07/2026-canvas-incident/) · [Illinois · May 7](https://massmail.illinois.edu/massmail/277104776.html)
 
 ## Thursday, May 7
 
 At 4:37 p.m. on Thursday, May 7, the university told students and staff that a security incident had taken Canvas offline. [Illinois · Technology Services](https://www.techservices.illinois.edu/2026/05/07/2026-canvas-incident/) · [Illinois · May 7](https://massmail.illinois.edu/massmail/277104776.html)
 
-At 8:45 p.m. Provost John Coleman postponed every exam and assignment due Friday through Sunday. He wanted one rule students could rely on, even in classes that didn’t use Canvas. [Illinois · May 7](https://massmail.illinois.edu/massmail/277104776.html)
+At 8:45 p.m. Provost John Coleman postponed every exam and assignment due Friday through Sunday. Students could rely on the same rule across their schedules, even in classes that didn’t use Canvas. [Illinois · May 7](https://massmail.illinois.edu/massmail/277104776.html)
 
-Then, at 10:26 p.m., campus IT sent a warning. “Users may hear that Canvas is coming back online.” University leaders had decided to keep people off the system while they assessed the risk. [Illinois · Technology Services](https://www.techservices.illinois.edu/2026/05/07/2026-canvas-incident/)
+At 10:26 p.m., campus IT anticipated the next source of confusion. “Users may hear that Canvas is coming back online.” Even if the service returned, university leaders had decided to keep people off it while they assessed the risk. [Illinois · Technology Services](https://www.techservices.illinois.edu/2026/05/07/2026-canvas-incident/)
 
 ## Friday evening
 
-By Friday evening the technology team had managed to connect. That gave the team a way to start testing. Coleman told students it would take until midday Saturday to judge whether they could use Canvas again. [Illinois · May 8](https://massmail.illinois.edu/massmail/195390352.html)
+By Friday evening the technology team had managed to connect. For the team, that meant testing could begin. For students, Coleman said, an answer about access would have to wait until midday Saturday. [Illinois · May 8](https://massmail.illinois.edu/massmail/195390352.html)
 
 He gave them a cutoff. If Canvas was back by 4 p.m. Saturday, Friday’s finals would run on Sunday, at the same times and in the same rooms. If the university couldn’t reopen safely, deans and instructors would have to find another way to end the semester. [Illinois · May 8](https://massmail.illinois.edu/massmail/195390352.html)
 
@@ -26,9 +26,9 @@ Coleman announced that Canvas was open. The chief information officer and the pr
 
 Students with scheduled exams would get new confirmations from the registrar. Students who used the university’s computer testing facility had a different arrangement. The facility opened extra time slots, and students could make new reservations. [Illinois · May 9](https://massmail.illinois.edu/massmail/1705225704.html)
 
-Friday’s exams moved to Sunday. It was Mother’s Day, and some students and staff had religious observances. Coleman said students who couldn’t make Sunday would get alternatives from their departments and instructors. [Illinois · May 9](https://massmail.illinois.edu/massmail/1705225704.html)
+Friday’s exams moved to Sunday. It was Mother’s Day, and some students and staff had religious observances. Coleman said departments and instructors would offer alternatives to students who couldn’t make Sunday. [Illinois · May 9](https://massmail.illinois.edu/massmail/1705225704.html)
 
-Students had also told him what a longer delay would cost. Some had travel booked or jobs about to start. Housing would become a problem. Some instructors’ contracts ended May 16. [Illinois · May 9](https://massmail.illinois.edu/massmail/1705225704.html)
+Why hold exams that weekend at all? Students had told Coleman about travel already booked, jobs about to start and problems finding housing if they had to stay longer. Some instructors’ contracts ended May 16. [Illinois · May 9](https://massmail.illinois.edu/massmail/1705225704.html)
 
 ## Read alongside
 

@@ -6,17 +6,19 @@ Marriott / Hotel reservations / Privacy commissioner / 2016–2018
 
 A hotel reservation could put a guest’s name, passport details and payment information into Starwood’s systems. When Marriott bought the chain in 2016, it inherited a working reservation service that hotels still depended on. [Canada · Privacy finding](https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2022/pipeda-2022-005/?wbdisable=true) · [Arne Sorenson · Senate testimony](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Soresnson%20Testimony.pdf#page=2)
 
-Starwood staff told Marriott that administrators had to pass a second sign-in check. Marriott also had reports from independent assessors saying that anyone entering the part of the network that held payment card data needed multifactor authentication. [Canada · Privacy finding](https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2022/pipeda-2022-005/?wbdisable=true)
+When Marriott asked about administrator access, Starwood staff said administrators had to pass a second sign-in check. Independent assessments appeared to support that answer. Their wording concerned anyone entering the part of the network that held payment card data. [Canada · Privacy finding](https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2022/pipeda-2022-005/?wbdisable=true)
 
 Marriott had picked its own reservation system for the combined business. That left 1,270 Starwood hotels to move over, all while guests were booking rooms. Marriott’s chief executive, Arne Sorenson, later told senators the move took two years. [Arne Sorenson · Senate testimony](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Soresnson%20Testimony.pdf#page=2)
 
-Marriott removed obsolete administrator accounts and extended the extra check to employees using certain payroll and human resources systems. It believed the reservation database was already covered. [Canada · Privacy finding](https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2022/pipeda-2022-005/?wbdisable=true)
+During the move, Marriott removed obsolete administrator accounts and extended the extra check to certain payroll and human resources systems. Marriott understood that the reservation database already had that protection. [Canada · Privacy finding](https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2022/pipeda-2022-005/?wbdisable=true)
 
 ## September 2018
 
 On September 8, 2018, Accenture, which managed the Starwood database, called Marriott’s attention to a query from the day before. An administrator’s account had asked how many rows were in a table of guest profiles. The table had an alert because it held payment card numbers. [Canada · Privacy finding](https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2022/pipeda-2022-005/?wbdisable=true) · [Arne Sorenson · Senate testimony](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Soresnson%20Testimony.pdf#page=2)
 
-The query returned a number. It didn’t show anyone’s name or card details. When Marriott checked the account, Sorenson said, the administrator “had not actually made the query.” [Arne Sorenson · Senate testimony](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Soresnson%20Testimony.pdf#page=2)
+The query returned a single number. Nobody’s name or card details appeared in the answer. [Arne Sorenson · Senate testimony](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Soresnson%20Testimony.pdf#page=2)
+
+There was still a question the database couldn’t answer. Who had asked for the count? Sorenson told senators that the administrator “had not actually made the query.” Marriott brought in outside investigators on September 10. A week later they found malware. Sorenson learned about the investigation that day. [Arne Sorenson · Senate testimony](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Soresnson%20Testimony.pdf#page=2)
 
 Marriott’s investigators found that the intruder had reached the database through accounts in “certain administrator groups” that lacked the second check, according to Canada’s privacy commissioner. The gap dated back to before the purchase. [Canada · Privacy finding](https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2022/pipeda-2022-005/?wbdisable=true)
 

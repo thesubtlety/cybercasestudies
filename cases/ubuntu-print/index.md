@@ -4,11 +4,11 @@ Ubuntu / Operating systems / Distribution maintainer / 2024–2025
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/ubuntu-print/)
 
-Ubuntu desktops can find printers automatically. In September 2024 that convenience became part of a security decision for people managing everything from a single laptop to a shared print server. [Canonical · September 2024](https://ubuntu.com/blog/cups-remote-code-execution-vulnerability-fix-available)
+An office print server and a laptop running Ubuntu could use the same printing software. Turn off automatic printer discovery and the server would still have its list of printers. Someone arriving at a different office with the laptop might have no list at all. [Canonical · September 2024](https://ubuntu.com/blog/cups-remote-code-execution-vulnerability-fix-available)
 
-On September 26, Canonical’s Luci Stanescu described four flaws that could work together in CUPS, Ubuntu’s printing software. Turning off discovery could leave desktop users unable to find new printers automatically. A print server could keep using printers it already knew about. [Canonical · September 2024](https://ubuntu.com/blog/cups-remote-code-execution-vulnerability-fix-available)
+On September 26, 2024, Canonical’s Luci Stanescu described four flaws that could work together in CUPS, Ubuntu’s printing software. Disabling discovery looked particularly attractive on a print server. People could carry on printing. [Canonical · September 2024](https://ubuntu.com/blog/cups-remote-code-execution-vulnerability-fix-available)
 
-There was another cost to changing the settings by hand. Stanescu warned that on Ubuntu the change could prevent future automatic upgrades from finishing. Canonical recommended installing the updates as soon as possible. [Canonical · September 2024](https://ubuntu.com/blog/cups-remote-code-execution-vulnerability-fix-available)
+But on Ubuntu, changing the configuration by hand could keep a later automatic upgrade from finishing. A temporary measure could get in the way of the repair. Stanescu recommended applying the updates and reserved the manual change for systems that couldn’t yet be updated. [Canonical · September 2024](https://ubuntu.com/blog/cups-remote-code-execution-vulnerability-fix-available)
 
 The security team explained how it had covered all four reports. For Ubuntu releases in standard long-term support, the fixes for three flaws also addressed the fourth. The September update to printer discovery disabled an older way of finding printers. In October, the team removed support for it entirely. [Canonical · September 2024](https://ubuntu.com/blog/cups-remote-code-execution-vulnerability-fix-available) · [Ubuntu · September 26](https://ubuntu.com/security/notices/USN-7042-1) · [Ubuntu · October 9](https://ubuntu.com/security/notices/USN-7042-2)
 

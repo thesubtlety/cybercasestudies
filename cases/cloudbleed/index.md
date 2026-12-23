@@ -4,17 +4,21 @@ Cloudflare / Web infrastructure / Security investigators / 2017
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/cloudbleed/)
 
-Cloudflare handles web requests on behalf of many different sites. Investigating a particular visit requires more detail than counting a site’s traffic for the day. The company had made a choice about which of those records to keep years before Cloudbleed. [Cloudflare · 2013](https://blog.cloudflare.com/what-cloudflare-logs/)
+In 2013, a Cloudflare customer could ask how many visits a site got that day. Asking which computers had made those visits was a different proposition. [Cloudflare · 2013](https://blog.cloudflare.com/what-cloudflare-logs/)
 
-In 2013, Cloudflare’s Matthew Prince explained why the company kept summaries of web traffic. A year of logs would have taken more than ten petabytes at the time. For most customers Cloudflare discarded access logs within four hours but kept totals such as visits and bandwidth. [Cloudflare · 2013](https://blog.cloudflare.com/what-cloudflare-logs/)
+A year of web logs would have taken more than ten petabytes, Cloudflare’s Matthew Prince explained at the time. For most customers Cloudflare threw away individual access records within four hours and kept totals such as visits and bandwidth. [Cloudflare · 2013](https://blog.cloudflare.com/what-cloudflare-logs/)
 
 In February 2017, Google’s Project Zero alerted Cloudflare to a flaw that leaked private data into web pages. By February 18, Cloudflare had fixed it. The team wanted to know whether anyone had deliberately collected the leaked data before the repair. [Cloudflare · 2017](https://blog.cloudflare.com/quantifying-the-impact-of-cloudbleed/)
 
-For February 8 to 18, Cloudflare had a 1% sample of requests. The team had already deleted the earlier requests. Before searching it, the investigators went looking for a site where they could say exactly how much traffic to expect. [Cloudflare · 2017](https://blog.cloudflare.com/quantifying-the-impact-of-cloudbleed/)
+For February 8 to 18, the team had a 1% sample of requests. Earlier records at that level of detail were gone. Before drawing conclusions from the sample, investigators looked for a page where they knew exactly how many requests they should find. [Cloudflare · 2017](https://blog.cloudflare.com/quantifying-the-impact-of-cloudbleed/)
 
 They’d built one themselves. A test server had counted 31,874 requests to the page Cloudflare used to reproduce the leak and verify the fix. In a one percent sample, that would come to about 319 requests. [Cloudflare · 2017](https://blog.cloudflare.com/quantifying-the-impact-of-cloudbleed/)
 
-They found 316. They could even see the fix take effect. The replies got smaller. The team then tried pages that had received more than 1,000 requests on affected sites during those ten days. Only its own test pages reproduced the leak. [Cloudflare · 2017](https://blog.cloudflare.com/quantifying-the-impact-of-cloudbleed/)
+They found 316. They could even see the fix take effect as the replies got smaller. [Cloudflare · 2017](https://blog.cloudflare.com/quantifying-the-impact-of-cloudbleed/)
+
+Now they looked for computers that had requested the same page more than 1,000 times and received unusually large amounts of data. Seven IP addresses stood out. Six led to three unusually large pages. The seventh belonged to a mobile network carrying traffic for a ticket booking app. That page was large too. On inspection, none of the pages had the defect needed to trigger the leak. [Cloudflare · 2017](https://blog.cloudflare.com/quantifying-the-impact-of-cloudbleed/)
+
+What if the requests came from many different addresses? The team took the pages requested more than 1,000 times across affected sites and ran them through the old software in a test environment. Only Cloudflare’s own test pages reproduced the leak. [Cloudflare · 2017](https://blog.cloudflare.com/quantifying-the-impact-of-cloudbleed/)
 
 ## Back to September
 

@@ -4,13 +4,13 @@ Bitrise / Software delivery / Incident responders / 2026
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/bitrise-reads/)
 
-Bitrise builds mobile apps for other companies. Customers entrust it with files used to sign their apps, and Bitrise keeps credentials for its own services. The records available for the two kinds of access differed. [Bitrise · Storage audit](https://bitrise.io/artex-incident-report#s94) · [Bitrise · Cloud secret store](https://bitrise.io/artex-incident-report#impact-read)
+Bitrise builds mobile apps for other companies. Customers leave files there to sign their apps. Bitrise also stores the credentials its own systems need to do that work. [Bitrise · Storage audit](https://bitrise.io/artex-incident-report#s94) · [Bitrise · Cloud secret store](https://bitrise.io/artex-incident-report#impact-read)
 
-On November 13, 2026, a Bitrise engineer reviewing cloud logs noticed an unfamiliar address using one of the company’s access keys. It was 16:50 UTC. Nine minutes later the report reached the security team. [Bitrise · First alert](https://bitrise.io/artex-incident-report#s44)
+A Bitrise engineer began reviewing cloud logs at 16:32 UTC on November 13, 2026. Eighteen minutes in, the engineer noticed an unfamiliar address using one of the company’s access keys. At 16:59 the report reached security. [Bitrise · First alert](https://bitrise.io/artex-incident-report#s44)
 
-That evening, responders saw the intruder reach some of Bitrise’s private code repositories. At 20:26 UTC they began shutting down the platform customers used to build their apps. [Bitrise · Shutdown](https://bitrise.io/artex-incident-report#s49)
+That evening, responders saw the intruder reach some of Bitrise’s private code repositories. Bitrise says the speed at which access was spreading led Arpad Kun, the executive responsible for engineering and infrastructure, to order a shutdown. Responders began at 20:26 UTC. By 20:34 the platform was offline. [Bitrise · Shutdown](https://bitrise.io/artex-incident-report#s49)
 
-Twenty minutes later the team identified another key the intruder was using. Earlier checks had covered keys used in software builds. This one belonged to the web application and handled every upload and download. With the platform offline, the team disabled it at 20:54. A later request for files without a key failed. [Bitrise · Storage audit](https://bitrise.io/artex-incident-report#s94)
+At 20:46 the team identified another key the intruder was using. Earlier checks had covered keys used in software builds. This one belonged to the web application and handled every upload and download. The team disabled it at 20:54. A later request for files without a key failed. [Bitrise · Storage audit](https://bitrise.io/artex-incident-report#s94)
 
 ## The files
 
@@ -22,9 +22,9 @@ Bitrise said it contacted all 15 customers whose workspace files the intruder ha
 
 Investigators also needed to know which credentials the intruder had read from the company’s store of secrets. In a test environment, the audit log showed 123 reads. The team traced them to 44 distinct credentials, all for that test environment. [Bitrise · Cloud secret store](https://bitrise.io/artex-incident-report#impact-read)
 
-In one production project, a counter showed 46 successful reads. Logging for individual reads was off. The counter couldn’t tell the team which secrets the intruder had seen or how many were distinct. [Bitrise · Cloud secret store](https://bitrise.io/artex-incident-report#impact-read)
+In one production project, the count looked smaller. A counter showed 46 successful reads. Could they have been repeated visits to a handful of secrets? Logging for individual reads was off. [Bitrise · Cloud secret store](https://bitrise.io/artex-incident-report#impact-read)
 
-The monitoring data narrowed those 46 reads to twelve minutes, from 20:16 to 20:28 UTC. That put the last reads two minutes after the shutdown began. Even with such precise times the team couldn’t tie a particular read to the later use of a credential. [Bitrise · Cloud secret store](https://bitrise.io/artex-incident-report#impact-read)
+The team could narrow the 46 reads to twelve minutes, from 20:16 to 20:28 UTC. Twenty came at 20:27 and nine more in the next minute, after the shutdown had begun. The counter couldn’t name a single secret the intruder had read. [Bitrise · Cloud secret store](https://bitrise.io/artex-incident-report#impact-read)
 
 Bitrise described its decision in the incident report. “We treated every secret we manage as exposed and rotated it.” [Bitrise · Cloud secret store](https://bitrise.io/artex-incident-report#impact-read)
 

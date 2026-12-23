@@ -357,6 +357,7 @@ html:not(.js) .related {display:none}
 }
 
 .favicon {display:inline-block;width:18px;height:18px;vertical-align:-4px;object-fit:contain;margin-right:.55em;background:center/contain no-repeat;letter-spacing:0}
+.favicon[data-brand="specterops.io"] {background-color:#172431;border-radius:4px;padding:2px;box-sizing:border-box;background-size:14px auto}
 .favicon[data-letter]::before {content:attr(data-letter);display:block;text-align:center;background:var(--blue);color:white;border-radius:2px;font:600 13px/18px var(--sans)}
 .path .favicon,.comparison .favicon {vertical-align:0;margin-right:9px}
 .eyebrow:has(.favicon)::before {display:none}

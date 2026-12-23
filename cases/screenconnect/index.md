@@ -4,9 +4,9 @@ ConnectWise / Managed services / Provider and responders / 2026
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/screenconnect/)
 
-Technicians use ScreenConnect to support customers’ computers remotely. Each installation connects a computer to a particular support service. On a managed machine, the presence of the software was entirely ordinary. [Blackpoint · Response team](https://blackpointcyber.com/blog/screenconnect-attack-sckit/) · [Huntress · Incident findings](https://www.huntress.com/blog/sckit-worm-rogue-screenconnect)
+A technician supporting a customer’s computer remotely might use ScreenConnect every day. One detail distinguished the technician’s installation from another copy of the same software. Each copy reported back to a particular support service. [Blackpoint · Response team](https://blackpointcyber.com/blog/screenconnect-attack-sckit/) · [Huntress · Incident findings](https://www.huntress.com/blog/sckit-worm-rogue-screenconnect)
 
-On November 11, 2026, Blackpoint’s security team saw a second copy of ScreenConnect appear on computers that technicians already managed with that software. The copies came from the usual support systems. They connected to systems outside the support network. [Blackpoint · Response team](https://blackpointcyber.com/blog/screenconnect-attack-sckit/)
+On November 11, 2026, Blackpoint’s analysts saw a second copy arrive on computers that already had one. They could trace its delivery to the usual support systems. When they followed the connections in the other direction, the new copies were reporting to systems outside the support network. [Blackpoint · Response team](https://blackpointcyber.com/blog/screenconnect-attack-sckit/)
 
 Within 90 minutes, analysts at Huntress saw unauthorized installations on 288 computers across 48 organizations. [Huntress · Incident findings](https://www.huntress.com/blog/sckit-worm-rogue-screenconnect)
 
@@ -20,7 +20,7 @@ On November 13, Blackpoint reported another wave of activity. This time its inve
 
 Huntress counted a further 205 computers across 41 organizations in the November 13 surge. Its analysts could count computers where they saw activity. ConnectWise’s earlier figure of 400 described customer environments, each of which could manage many machines. [Huntress · Incident findings](https://www.huntress.com/blog/sckit-worm-rogue-screenconnect)
 
-Huntress also reported that some computers became infected again shortly after coming out of isolation. Its account gives no count for those machines. [Huntress · Incident findings](https://www.huntress.com/blog/sckit-worm-rogue-screenconnect)
+For some computers the change that mattered was coming out of isolation. Huntress saw them become infected again shortly afterwards. Its report gives no count for that group. [Huntress · Incident findings](https://www.huntress.com/blog/sckit-worm-rogue-screenconnect)
 
 On November 16, ConnectWise closed its investigation and told partners to keep the five extensions disabled. The company warned that its findings couldn’t tell an individual customer whether its computers were safe. [ConnectWise · Nov 16](https://www.connectwise.com/company/trust/advisories#screenconnect-update-2026-11-16-investigation-complete)
 

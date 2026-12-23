@@ -4,15 +4,15 @@ U.S. Bureau of Reclamation / Government / Independent auditor / 2019–2020
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/reclamation/)
 
-The U.S. Department of the Interior’s bureaus run their own facilities around the country. Every year the department arranged an independent security assessment. Planning a visit meant knowing what an inspector could expect to find on site. [Interior OIG · evaluation](https://www.doioig.gov/sites/default/files/2021-migration/FinalAudit_WirelessNetworkSecurity_Public.pdf#page=19)
+The U.S. Department of the Interior arranged an independent security assessment every year. Its inspector general wanted to know which of the department’s facilities had wireless networks to inspect. [Interior OIG · evaluation](https://www.doioig.gov/sites/default/files/2021-migration/FinalAudit_WirelessNetworkSecurity_Public.pdf#page=19)
 
-The inspector general found that the annual assessments had skipped wireless networks. When inspectors asked for a list of them, the department had to put one together from reports supplied by its bureaus. [Interior OIG · November 2019](https://www.oversight.gov/sites/default/files/documents/reports/2020-01/FinalReport_TopManagementChallengesFY19_111519.pdf#page=21) · [Interior OIG · evaluation](https://www.doioig.gov/sites/default/files/2021-migration/FinalAudit_WirelessNetworkSecurity_Public.pdf#page=19)
+The annual assessments had skipped wireless networks. The department asked its bureaus to supply a list. Planning visits from that list would give inspectors a chance to check the networks the bureaus remembered to report. [Interior OIG · November 2019](https://www.oversight.gov/sites/default/files/documents/reports/2020-01/FinalReport_TopManagementChallengesFY19_111519.pdf#page=21) · [Interior OIG · evaluation](https://www.doioig.gov/sites/default/files/2021-migration/FinalAudit_WirelessNetworkSecurity_Public.pdf#page=19)
 
-The inspectors couldn’t rely on that list to plan their visits. Instead, they picked 91 sites from a directory of about 2,200 locations with wired connections. They wrote that they had “no way of knowing” whether a site even had a wireless network until they got there. [Interior OIG · evaluation](https://www.doioig.gov/sites/default/files/2021-migration/FinalAudit_WirelessNetworkSecurity_Public.pdf#page=19)
+The inspectors picked 91 sites from a different directory. It listed about 2,200 locations with wired connections. The team had “no way of knowing” whether a site even had a wireless network until they got there. [Interior OIG · evaluation](https://www.doioig.gov/sites/default/files/2021-migration/FinalAudit_WirelessNetworkSecurity_Public.pdf#page=19)
 
 On their visits they found 34 wireless networks missing from the inventory. They confirmed that 26 belonged to bureaus or offices. Eight remained unaccounted for. [Interior OIG · evaluation](https://www.doioig.gov/sites/default/files/2021-migration/FinalAudit_WirelessNetworkSecurity_Public.pdf#page=19)
 
-Some of the clues were almost as local as a street sign. Inspectors saw network names that included a facility name or address. One name belonged to a network that had supposedly been retired. The names and the signal strength gave them reasons to look locally, but they couldn’t establish who ran the remaining eight. [Interior OIG · evaluation](https://www.doioig.gov/sites/default/files/2021-migration/FinalAudit_WirelessNetworkSecurity_Public.pdf#page=19)
+A network name could include the facility’s name or address. One belonged to a network that was supposed to have been retired. The names and the strength of the signals suggested the inspectors were close. Neither told them who was responsible for the remaining eight. [Interior OIG · evaluation](https://www.doioig.gov/sites/default/files/2021-migration/FinalAudit_WirelessNetworkSecurity_Public.pdf#page=19)
 
 ## At the Bureau of Reclamation
 

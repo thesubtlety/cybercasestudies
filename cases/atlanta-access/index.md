@@ -6,11 +6,11 @@ Atlanta / Access control / City auditors / 2025
 
 When a city employee resigned or retired in Atlanta, their department was supposed to forward the notice to human resources. Cutting off access to the city network involved another team and another record, a service ticket. [Atlanta · City audit](https://www.atlaudit.org/uploads/3/9/5/8/39584481/25.06_offboarding_final_report_10-2-25.pdf#page=21)
 
-Atlanta’s city auditors picked 38 people whose employment ended in 2024. They wanted to know how long each network account had stayed open. For ten people, they couldn’t find the service ticket that would tell them when the city had cut off access. [Atlanta · City audit](https://www.atlaudit.org/uploads/3/9/5/8/39584481/25.06_offboarding_final_report_10-2-25.pdf#page=21)
+Atlanta’s city auditors started with 38 people whose employment ended in 2024. The personnel records gave them one date. To get the other, the day someone disabled each network account, the auditors went looking for the tickets. [Atlanta · City audit](https://www.atlaudit.org/uploads/3/9/5/8/39584481/25.06_offboarding_final_report_10-2-25.pdf#page=21)
 
-The auditors left those ten out of the timing calculation. Of the 28 they could check, seven lost network access within a day. For the other 21, the gap ran from three days to 161. [Atlanta · City audit](https://www.atlaudit.org/uploads/3/9/5/8/39584481/25.06_offboarding_final_report_10-2-25.pdf#page=21)
+Ten tickets were missing. The auditors couldn’t tell how long those accounts had stayed open, so they calculated the wait for the other 28. Seven people lost network access within a day. For the other 21, the gap ran from three days to 161. [Atlanta · City audit](https://www.atlaudit.org/uploads/3/9/5/8/39584481/25.06_offboarding_final_report_10-2-25.pdf#page=21)
 
-For the 21 who retained access, the median wait was 15 days. In its response the city described a change it was exploring. Entering a departure date in the personnel system could generate the service ticket automatically, leaving a record for the next person who needed to check the timing. [Atlanta · City audit](https://www.atlaudit.org/uploads/3/9/5/8/39584481/25.06_offboarding_final_report_10-2-25.pdf#page=21)
+Among those 21 the median wait was 15 days. The city said it was exploring a way to make the personnel entry itself generate the service ticket. Entering a departure date would start the work and give the next auditor a record to look for. [Atlanta · City audit](https://www.atlaudit.org/uploads/3/9/5/8/39584481/25.06_offboarding_final_report_10-2-25.pdf#page=21)
 
 ## Inside the applications
 
@@ -18,7 +18,7 @@ The team also checked four applications the city used for permits, billing and o
 
 “Although an active user account exists, it doesn’t mean that an employee has accessed the system,” the auditors wrote. They looked for logins on the active accounts in those two applications and found none. They hadn’t tested which privileges each account still carried. [Atlanta · City audit](https://www.atlaudit.org/uploads/3/9/5/8/39584481/25.06_offboarding_final_report_10-2-25.pdf#page=21)
 
-A separate check on people who changed jobs turned up a different problem. An employee had transferred in March 2025 to a unit that didn’t use EnerGov, a licensing system. When the auditors asked about the account in July, the administrator disabled it. [Atlanta · City audit](https://www.atlaudit.org/uploads/3/9/5/8/39584481/25.06_offboarding_final_report_10-2-25.pdf#page=21)
+One account changed status in the course of the audit. An employee had transferred in March 2025 to a unit that didn’t use EnerGov, a licensing system. When the auditors asked about the account in July, the administrator disabled it. [Atlanta · City audit](https://www.atlaudit.org/uploads/3/9/5/8/39584481/25.06_offboarding_final_report_10-2-25.pdf#page=21)
 
 ## Read alongside
 

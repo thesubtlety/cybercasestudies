@@ -6,15 +6,15 @@ Maimon and colleagues / Deterrence / Field researchers / 2014 and 2020 studies
 
 By the time the warning appeared, the visitor was already in. David Maimon and his colleagues had set up computers expressly to be broken into. On some, a message warned visitors that someone was watching. On the others there was no message. [Maimon et al. · 2014](https://ebcs.gsu.edu/download/restrictive-deterrent-effects-of-a-warning-banner-in-an-attacked-computer-system/)
 
-The researchers had three questions. How often did visitors disconnect straight away? How often did the computers get another visit? How long did a visit last? [Maimon et al. · 2014](https://ebcs.gsu.edu/download/restrictive-deterrent-effects-of-a-warning-banner-in-an-attacked-computer-system/)
+To decide whether a warning discouraged anyone, the researchers had to choose what to count. Would a visitor leave immediately? Would a computer receive fewer visits? Or would the person stay for a shorter time? [Maimon et al. · 2014](https://ebcs.gsu.edu/download/restrictive-deterrent-effects-of-a-warning-banner-in-an-attacked-computer-system/)
 
 First they watched 86 computers through 1,058 intrusions. Then they repeated the experiment on 502 computers and recorded another 3,768. The warning made no clear difference to immediate departures or how often intrusions happened. [Maimon et al. · 2014](https://ebcs.gsu.edu/download/restrictive-deterrent-effects-of-a-warning-banner-in-an-attacked-computer-system/)
 
 The answer to the third question was more promising. Sessions on the machines with warnings were shorter. On repeat visits the effect weakened where the machines had more bandwidth. [Maimon et al. · 2014](https://ebcs.gsu.edu/download/restrictive-deterrent-effects-of-a-warning-banner-in-an-attacked-computer-system/)
 
-Alexander Vetterl went back to the same university network. For a year he ran a version of the experiment with one extra group of computers. These displayed just as much text as the warning, only the words were the dummy text printers use to fill a page. Would the words themselves make any difference? [Vetterl · Design](https://www.cst.cam.ac.uk/techreports/UCAM-CL-TR-944.pdf#page=32)
+Alexander Vetterl returned to the same university network. He could compare a warning with silence, as the first researchers had. For the next year he added a third group of machines. A visitor saw just as much text as someone who got the warning. It was the dummy text printers use to fill a page. [Vetterl · Design](https://www.cst.cam.ac.uk/techreports/UCAM-CL-TR-944.pdf#page=32)
 
-This time neither message made a measurable difference to how long the sessions lasted. Vetterl had also arranged to record keystrokes. Of 3,795 sessions, just 176 had any. [Vetterl · Results](https://www.cst.cam.ac.uk/techreports/UCAM-CL-TR-944.pdf#page=39)
+Neither message made a measurable difference to the length of a visit this time. Vetterl could check something else about the 3,795 sessions he’d recorded. In how many had anyone typed anything? He found keystrokes in 176. [Vetterl · Results](https://www.cst.cam.ac.uk/techreports/UCAM-CL-TR-944.pdf#page=39)
 
 On one machine, the same command arrived 524 times at roughly ten-minute intervals. The median session lasted a little over two seconds. It looked to Vetterl like a program was making the visits. [Vetterl · Keystrokes](https://www.cst.cam.ac.uk/techreports/UCAM-CL-TR-944.pdf#page=43)
 

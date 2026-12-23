@@ -4,21 +4,25 @@ Google / Workforce access / Corporate IT / 2023 retrospective
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/beyondcorp/)
 
-Google’s BeyondCorp project moved staff away from a network where being connected gave them special access. To retire the old network, engineers had to account for the ordinary things people did over it every day. [Google authors · USENIX · June 2023](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust)
+Google’s BeyondCorp project was meant to let employees work without the special access that came with a connection to the office network. When a job still required that connection, a full-time employee could get an exception by choosing the task from a list. [Google · Who qualified](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=Manual%20approval%20of%20individuals)
 
-Staff needed to print. The engineers responsible for keeping services running needed a place to talk during an emergency. Both depended on direct connections across the old network. [Google authors · USENIX · June 2023](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust)
+Some applications people depended on had no official support inside Google. As the engineers put it, they only “accidentally worked” because the office network gave people such broad access. [Google · Older applications](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=applications%20were%20officially%20unsupported)
 
-Google left those connections open. They served so many teams that it was hard to name a single executive responsible for either one. The migration team expected the exceptions to be temporary. [Google authors · USENIX · June 2023](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust)
+There were also exceptions nobody had to ask for. An employee could move to the new network and still connect directly to a printer. Engineers could still reach the chat servers they used in emergencies. In those cases the exception went with the traffic. A list of people with special permission would leave it out. [Google · Network access](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=Separately%20from%20that%20system)
 
-A third exception concerned speed. Some teams relied on direct connections between corporate networks to move large amounts of data. All three exceptions applied to traffic of a particular kind, whoever initiated it. Asking for a list of named users would have missed them. [Google authors · USENIX · June 2023](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust)
+After most of the company had moved, funding for the work that remained dwindled. In their account of the BeyondCorp rollout, Google’s engineers recalled one particular loss. “The data analysis pipeline we used to discover workflows was turned down.” [Google · Funding](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=The%20data%20analysis%20pipeline)
 
-After the main rollout, funding for the remaining work fell. The team lost one of its ways of finding out what people still did on the old network. “The data analysis pipeline we used to discover workflows was turned down.” Some groups with exceptions now numbered in the thousands. [Google authors · USENIX · June 2023](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust)
+The list of exceptions kept growing. Some groups now numbered in the thousands. The engineers had an increasingly poor idea of what the people on those lists actually needed to do. [Google · User groups](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=segregated%20into%20coarse%20groups)
 
-Google moved printing to a cloud service. It put emergency chat behind a service that checked the device, taking care that chat would still work during disaster recovery. [Google authors · USENIX · June 2023](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust)
+Google could tackle printing for everyone at once by moving it to a cloud service. The engineers put emergency chat behind a service that checked the device. They had to make sure people could still get into chat during disaster recovery. [Google · Printing and chat](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=Migrating%20printing%20workflows)
 
-For groups of people with individual exceptions, the team took a different approach. It announced a cutoff date well in advance. Anyone who still needed access could ask for more time by describing what would break and, if possible, naming someone who supported it. [Google authors · USENIX · June 2023](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust)
+For groups of people with exceptions, the migration team tried to find the people who supported their work. Together they could test a replacement. They’d announce a date for the switch and move users over several days. [Google · Testing](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=Propose%20and%20validate%20a%20solution)
 
-As the requests came in, the migration team discovered still more work that depended on the old network. This time the descriptions came with leads on who could help move it. [Google authors · USENIX · June 2023](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust)
+Anyone who still needed the old network could ask to stay on it until a new deadline. This time the person asking had to describe what they were doing and, if possible, name someone who knew how it worked. [Google · Extensions](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=with%20a%20clearly%20communicated%20expiration%20date)
+
+The replies gave the migration team names to call. They also revealed dependencies the team hadn’t known about when it announced the switch. [Google · Replies](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=By%20using%20opt%2Douts)
+
+Google had also set up a way for support teams to ask management for more time. Some large groups of users had no support team to make that request. They used the same process to find one willing to take responsibility for the move. [Google · Ownership](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=Support%20teams%20successfully%20used)
 
 ## Read alongside
 
@@ -32,9 +36,45 @@ The British Library documented a change in who depended on privileged access whi
 
 ## Source notes
 
-- Google authors · USENIX · June 2023 · [BeyondCorp and the long tail of Zero Trust](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust)
+- Google · Who qualified · [BeyondCorp and the long tail of Zero Trust](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=Manual%20approval%20of%20individuals)
 
-  “Exception Management” covers shared exceptions and the loss of usage data. See the list of replacements for printers and emergency IRC, then the four migration steps and the account of expiring opt-outs.
+  The original approval process for access to the privileged network.
+
+- Google · Older applications · [BeyondCorp and the long tail of Zero Trust](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=applications%20were%20officially%20unsupported)
+
+  The engineers explain why some unsupported applications worked on the old network.
+
+- Google · Network access · [BeyondCorp and the long tail of Zero Trust](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=Separately%20from%20that%20system)
+
+  The separate handling of traffic to printers and emergency IRC servers.
+
+- Google · Funding · [BeyondCorp and the long tail of Zero Trust](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=The%20data%20analysis%20pipeline)
+
+  The authors describe losing the pipeline that helped identify remaining workflows.
+
+- Google · User groups · [BeyondCorp and the long tail of Zero Trust](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=segregated%20into%20coarse%20groups)
+
+  How the size and composition of exception groups changed.
+
+- Google · Printing and chat · [BeyondCorp and the long tail of Zero Trust](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=Migrating%20printing%20workflows)
+
+  Printing and disaster recovery chat needed different replacements.
+
+- Google · Testing · [BeyondCorp and the long tail of Zero Trust](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=Propose%20and%20validate%20a%20solution)
+
+  The four steps in the migration plan, including testing with the support team.
+
+- Google · Extensions · [BeyondCorp and the long tail of Zero Trust](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=with%20a%20clearly%20communicated%20expiration%20date)
+
+  What an employee had to supply when requesting an extension.
+
+- Google · Replies · [BeyondCorp and the long tail of Zero Trust](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=By%20using%20opt%2Douts)
+
+  The team describes what it learned from opt-outs.
+
+- Google · Ownership · [BeyondCorp and the long tail of Zero Trust](https://www.usenix.org/publications/loginonline/beyondcorp-and-long-tail-zero-trust#:~:text=Support%20teams%20successfully%20used)
+
+  Escalation could also help a group of users find a team to support them.
 
 ---
 

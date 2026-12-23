@@ -8,21 +8,21 @@ Support companies used Kaseya’s VSA software to manage many customers’ compu
 
 On July 2, 2021, Kaseya’s response team heard of a possible attack. The first indications pointed to customers who ran their own VSA servers. Kaseya asked them to shut those servers down. [Kaseya · Incident updates](https://helpdesk.kaseya.com/hc/en-gb/articles/4403440684689-Important-Notice-August-4th-2021)
 
-The company also shut down the service it hosted itself. It had received no reports of compromise from customers using that service. That night, Kaseya estimated it could bring them back online within 24 to 48 hours. [Kaseya · Incident updates](https://helpdesk.kaseya.com/hc/en-gb/articles/4403440684689-Important-Notice-August-4th-2021)
+What about the customers whose servers Kaseya ran? None had reported a compromise. Kaseya shut down its hosted service as well. That night it estimated it could bring those customers back online within 24 to 48 hours. [Kaseya · Incident updates](https://helpdesk.kaseya.com/hc/en-gb/articles/4403440684689-Important-Notice-August-4th-2021)
 
 ## July 6
 
-By July 6, Ricoh New Zealand was briefing customers on the ransomware attack. It said it was keeping its own VSA servers off despite finding no evidence of compromise. Event log and performance alerts were unavailable. Alerts for backups, networks and antivirus still worked. Staff continued to provide remote and on-site support. [Ricoh NZ · July 6](https://www.ricoh.co.nz/news/information-on-the-global-kaseya-ransomware-attack)
+By July 6, Ricoh New Zealand could tell customers which services were still running with its own VSA servers off. Technicians could help remotely or visit in person. Alerts for backups, networks and antivirus still worked. Event log and performance alerts were unavailable. Ricoh had found no evidence of compromise and was keeping its servers off. [Ricoh NZ · July 6](https://www.ricoh.co.nz/news/information-on-the-global-kaseya-ransomware-attack)
 
 At 9 p.m. Eastern time on July 6, Kaseya told customers that the hosted rollout had started. Servers would come back through the night. The company expected everyone to have access by six the next morning and promised progress reports every hour. [Kaseya · Incident updates](https://helpdesk.kaseya.com/hc/en-gb/articles/4403440684689-Important-Notice-August-4th-2021)
 
-At 10 p.m., the next update brought word that a problem during the rollout had stopped the release. The service would miss its deadline. [Kaseya · Incident updates](https://helpdesk.kaseya.com/hc/en-gb/articles/4403440684689-Important-Notice-August-4th-2021)
+The first hourly report, at 10 p.m., changed the timetable. A problem during the rollout had stopped the release. The service would miss its deadline. [Kaseya · Incident updates](https://helpdesk.kaseya.com/hc/en-gb/articles/4403440684689-Important-Notice-August-4th-2021)
 
 ## Before the restart
 
 On July 7, Kaseya told hosted customers it had cleared the jobs that had accumulated during the shutdown. Each managed computer ran a program called an agent. Kaseya had suspended all of them. When the service came back, an agent would need the customer’s permission before it could reconnect or accept work. [Kaseya · Startup guide](https://helpdesk.kaseya.com/hc/en-gb/articles/4403709476369-VSA-SaaS-Startup-Guide-July-7-2021)
 
-Kaseya suggested trying a small group of machines first. Before reconnecting more, customers could check whether a technician could open a remote session and control a computer again. [Kaseya · Startup guide](https://helpdesk.kaseya.com/hc/en-gb/articles/4403709476369-VSA-SaaS-Startup-Guide-July-7-2021)
+That gave customers control over how fast to bring machines back. Kaseya suggested trying a small group first. Could a technician open a remote session and control a computer again? Customers could check before reconnecting the rest. [Kaseya · Startup guide](https://helpdesk.kaseya.com/hc/en-gb/articles/4403709476369-VSA-SaaS-Startup-Guide-July-7-2021)
 
 On July 12, Kaseya reported “100% of our SaaS customers live” as of 3:30 a.m. Eastern time. So many users returned at once that Kaseya had to restart the servers that afternoon. Neither update gave a count of the computers customers had reconnected. [Kaseya · Incident updates](https://helpdesk.kaseya.com/hc/en-gb/articles/4403440684689-Important-Notice-August-4th-2021)
 

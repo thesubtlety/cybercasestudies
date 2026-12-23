@@ -102,6 +102,8 @@
 - [Cornell’s replacement of InCommon certificates](https://www.thesubtlety.com/cybercasestudies/cases/incommon/index.md) · InCommon, 2026
 - [A false support call using Microsoft Quick Assist](https://www.thesubtlety.com/cybercasestudies/cases/quick-assist/index.md) · InfoGuard, 2025 report
 - [Inoteq’s payment to a substituted bank account](https://www.thesubtlety.com/cybercasestudies/cases/inoteq/index.md) · Inoteq, 2022–2024
+- [Jayson Street’s return to a bank he’d tested a year earlier](https://www.thesubtlety.com/cybercasestudies/cases/street/index.md) · Jayson E. Street, 2019–2020
+- [Testing containment at a cloud consultancy](https://www.thesubtlety.com/cybercasestudies/cases/armitage/index.md) · Josh Armitage, 2019 exercise
 - [Restarting Kaseya’s hosted VSA service](https://www.thesubtlety.com/cybercasestudies/cases/kaseya-cloud/index.md) · Kaseya, 2021
 - [Kinsta’s response to the PHP2Shell vulnerabilities](https://www.thesubtlety.com/cybercasestudies/cases/kinsta/index.md) · Kinsta, 2026
 - [How employees reported simulated phishing](https://www.thesubtlety.com/cybercasestudies/cases/workplace-phishing/index.md) · Lain, Kostiainen & Čapkun, 2019–2020 study
@@ -120,6 +122,7 @@
 - [A former manager’s access to staff records](https://www.thesubtlety.com/cybercasestudies/cases/nwt-access/index.md) · Northwest Territories, 2014–18
 - [Ohio unemployment claims after a contractor’s departure](https://www.thesubtlety.com/cybercasestudies/cases/ohio-claims/index.md) · Ohio, 2020–26
 - [Okta’s revised count of support system exposure](https://www.thesubtlety.com/cybercasestudies/cases/okta/index.md) · Okta, 2023
+- [Why OmniCyber left a financial firm’s office twice](https://www.thesubtlety.com/cybercasestudies/cases/omnicyber/index.md) · OmniCyber Security, 2024 account
 - [Two supply chain incidents at OpenAI](https://www.thesubtlety.com/cybercasestudies/cases/openai-rollout/index.md) · OpenAI, 2026
 - [OpenAI’s investigation of the Hugging Face intrusion](https://www.thesubtlety.com/cybercasestudies/cases/openai-call/index.md) · OpenAI, 2026
 - [OpenSSL’s 2022 severity downgrade](https://www.thesubtlety.com/cybercasestudies/cases/openssl/index.md) · OpenSSL and Microsoft, 2022
@@ -128,6 +131,7 @@
 - [A missing field in a security alert](https://www.thesubtlety.com/cybercasestudies/cases/missing-field/index.md) · Reza Hosseinzadeh, 2026
 - [Patient access logs at Rouge Valley Health System](https://www.thesubtlety.com/cybercasestudies/cases/rouge-audit/index.md) · Rouge Valley Health System, 2013–14
 - [SEPA’s overnight response to ransomware](https://www.thesubtlety.com/cybercasestudies/cases/sepa-call/index.md) · Scottish Environment Protection Agency, 2020
+- [Palantir’s keylogging alert during a SpecterOps assessment](https://www.thesubtlety.com/cybercasestudies/cases/specterops/index.md) · SpecterOps, 2018 accounts
 - [TalkTalk’s breach disclosure and the Tiscali acquisition](https://www.thesubtlety.com/cybercasestudies/cases/talktalk/index.md) · TalkTalk, 2015–2016
 - [A supplier bank change at Tandridge District Council](https://www.thesubtlety.com/cybercasestudies/cases/tandridge/index.md) · Tandridge District Council, 2023
 - [Checking former employees’ access in Texas](https://www.thesubtlety.com/cybercasestudies/cases/texas-access/index.md) · Texas Historical Commission, 2025

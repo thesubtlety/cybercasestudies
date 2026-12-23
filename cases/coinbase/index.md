@@ -4,13 +4,13 @@ Coinbase / Financial services / Incident responders / 2019
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/coinbase/)
 
-In May 2019 a group of Coinbase employees began receiving correspondence about university research. By the time the security team examined one employee’s computer in June, there was a conversation stretching back several weeks to reconstruct. [Coinbase · August 8](https://www.coinbase.com/blog/responding-to-firefox-0-days-in-the-wild)
+The email came from the University of Cambridge’s own domain. The sender wrote about research that fit the recipient’s background. On May 30, 2019, more than a dozen employees at Coinbase received a message like it. [Coinbase · August 8](https://www.coinbase.com/blog/responding-to-firefox-0-days-in-the-wild)
 
-Coinbase’s security chief, Philip Martin, said the team began investigating on June 17, 2019, after “both a report from an employee and automated alerts.” On the employee’s computer, one detail stood out. Firefox had started another program. [Coinbase · August 8](https://www.coinbase.com/blog/responding-to-firefox-0-days-in-the-wild)
+On June 17, Coinbase’s security team began investigating after “both a report from an employee and automated alerts,” according to security chief Philip Martin. Looking at the employee’s computer, the team saw Firefox start a command shell. There was no reason for the browser to do that in the course of reading a web page. [Coinbase · August 8](https://www.coinbase.com/blog/responding-to-firefox-0-days-in-the-wild)
 
-More than a dozen employees had received an email in May that appeared to come from a university research administrator. A follow-up on June 17 led to an attack. Investigators found two Firefox flaws at work. In combination, they could put the computer itself under someone else’s control. [Coinbase · August 8](https://www.coinbase.com/blog/responding-to-firefox-0-days-in-the-wild)
+The investigators traced the activity to a link in a follow-up email that morning. Two Firefox flaws used together had put the computer itself within reach. [Coinbase · August 8](https://www.coinbase.com/blog/responding-to-firefox-0-days-in-the-wild)
 
-The security team went back to the first messages, sent on May 30. Even the link in the example Martin published was harmless at that point. There had been several exchanges before the employee received a link to the page that caused the problem. [Coinbase · August 8](https://www.coinbase.com/blog/responding-to-firefox-0-days-in-the-wild)
+They went back to the May correspondence. The link in the first message Martin published had been harmless. Weeks of conversation could separate an introduction from the message that put a computer at risk. [Coinbase · August 8](https://www.coinbase.com/blog/responding-to-firefox-0-days-in-the-wild)
 
 The team looked for the same signs on other machines and found none. Responders revoked the credentials on the employee’s computer and locked the employee’s accounts. Once they believed they had contained the incident, they sent Mozilla the evidence. [Coinbase · August 8](https://www.coinbase.com/blog/responding-to-firefox-0-days-in-the-wild)
 
@@ -18,7 +18,7 @@ The team looked for the same signs on other machines and found none. Responders 
 
 On June 18, Mozilla released Firefox 67.0.3 to fix the flaw it rated critical. Anyone who installed it that day had another update waiting two days later. Firefox 67.0.4 fixed the second flaw, which Mozilla rated high. Coinbase had seen both in the same attack. [Mozilla · June 18](https://www.mozilla.org/en-US/security/advisories/mfsa2019-18/) · [Mozilla · June 20](https://www.mozilla.org/en-US/security/advisories/mfsa2019-19/) · [Coinbase · August 8](https://www.coinbase.com/blog/responding-to-firefox-0-days-in-the-wild)
 
-Martin said his team eventually identified more than 200 people the attackers had targeted. Responders tracked down their employers to warn them. Martin didn’t say how many computers across those organizations had been compromised. [Coinbase · August 8](https://www.coinbase.com/blog/responding-to-firefox-0-days-in-the-wild)
+Martin’s team eventually identified more than 200 people targeted across organizations and tracked down their employers to warn them. Only about five people had received the dangerous link, by Martin’s estimate. He didn’t give a count of computers compromised. [Coinbase · August 8](https://www.coinbase.com/blog/responding-to-firefox-0-days-in-the-wild)
 
 ## Read alongside
 

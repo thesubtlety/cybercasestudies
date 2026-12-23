@@ -4,15 +4,15 @@ Cloudflare / Workforce identity / Incident responders / 2022 incident
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/cloudflare-sms/)
 
-Cloudflare watched for new website names that imitated its own brand. Its employees also had a direct way to tell security when something looked wrong. In July 2022 the two sources of information were running on very different schedules. [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
+Cloudflare had two ways of finding out about a website that passed itself off as the company. It watched for new domains resembling its own. It also invited employees to report anything that looked suspicious. [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
 
-Cloudflare encouraged employees to report anything that looked suspicious. More than nine out of ten reports turned out to involve no threat. [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
+More than nine out of ten employee reports turned out to involve no threat. On July 20, 2022, the difference between the two ways of finding a site came down to a matter of minutes. [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
 
-On July 20, 2022, at least 76 employees received texts that looked like company sign-in requests. Some reached family members too. Cloudflare’s timeline puts the first texts at 22:49 UTC and the first employee reports at 22:50. [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
+Cloudflare’s timeline puts the first texts at 22:49 UTC. They looked like company sign-in requests and went to at least 76 employees and even some family members. By 22:50 employees were reporting them to security. [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
 
-The domain in the messages had been registered at 22:13 UTC, less than 40 minutes before the first texts. Cloudflare’s monitoring depended on publication of new .com registrations. The name hadn’t appeared in that feed by the time employees started reporting it. [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
+Someone had registered the domain at 22:13. Cloudflare’s automated watch depended on the publication of new .com registrations. In the 37 minutes between registration and the first employee reports, the name had yet to appear in that feed. [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
 
-By 22:52 the security team had confirmed that company devices blocked the site. At 22:58 it warned everyone by chat and email. Three employees had entered their credentials on the fake page. [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
+By 22:52 the security team had confirmed that company devices blocked the site. At 22:58 it warned everyone by chat and email. Three employees had entered their credentials on the fake page. Had anyone managed to use them? [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
 
 Responders matched the recipients against the sign-in logs. They saw that “the correct password was used, but the second factor could not be verified.” The employees’ hardware keys were tied to the real site. The team reset the exposed credentials and cleared active sessions. [Cloudflare · August 2022](https://blog.cloudflare.com/2022-07-sms-phishing-attacks/)
 

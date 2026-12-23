@@ -6,11 +6,13 @@ CISA · Critical infrastructure / Enterprise / Red team / 2024 report
 
 During the second phase of an exercise, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) staged 13 events intended to draw a response. Its testers could see their own connections. They had no independent observers sitting with the people defending the network. [CISA · Phase II](https://www.cisa.gov/sites/default/files/2024-11/aa24-326a-enhancing-cyber-resilience-insights-from-cisa-red-team-assessment_0.pdf#page=14)
 
-During one test the team lost contact with six servers that managed other computers on the network. [CISA · Phase II](https://www.cisa.gov/sites/default/files/2024-11/aa24-326a-enhancing-cyber-resilience-insights-from-cisa-red-team-assessment_0.pdf#page=14)
+On one occasion a scan had just given the testers reason to question the network’s design. Machines they expected to be kept apart could communicate. Now the team wanted to know whether anyone had seen the scan. [CISA · Phase II](https://www.cisa.gov/sites/default/files/2024-11/aa24-326a-enhancing-cyber-resilience-insights-from-cisa-red-team-assessment_0.pdf#page=14)
 
-The testers had been looking for a response to a scan of the network. The defenders reported spotting a tool querying the network directory. They blocked a domain, and CISA’s team reported “temporarily losing access to six SCCM servers.” The defenders never reported seeing the scan itself. [CISA · Phase II](https://www.cisa.gov/sites/default/files/2024-11/aa24-326a-enhancing-cyber-resilience-insights-from-cisa-red-team-assessment_0.pdf#page=14)
+Then the testers lost contact with six servers used to manage other computers. The timing made it easy to put the two events together. [CISA · Phase II](https://www.cisa.gov/sites/default/files/2024-11/aa24-326a-enhancing-cyber-resilience-insights-from-cisa-red-team-assessment_0.pdf#page=14)
 
-The scan had revealed another surprise, even before anyone blocked the domain. CISA expected the network to keep those machines apart. The fact that they could communicate gave the organization a second problem to investigate, independent of whether the defenders had noticed the scan. [CISA · Phase II](https://www.cisa.gov/sites/default/files/2024-11/aa24-326a-enhancing-cyber-resilience-insights-from-cisa-red-team-assessment_0.pdf#page=14)
+The defenders’ account supplied a different sequence. They’d noticed a tool querying the network directory and blocked a domain. CISA described the consequence as “temporarily losing access to six SCCM servers.” The defenders never reported seeing the scan itself. [CISA · Phase II](https://www.cisa.gov/sites/default/files/2024-11/aa24-326a-enhancing-cyber-resilience-insights-from-cisa-red-team-assessment_0.pdf#page=14)
+
+The unexpected connection between machines still needed investigating, whatever had prompted the block. [CISA · Phase II](https://www.cisa.gov/sites/default/files/2024-11/aa24-326a-enhancing-cyber-resilience-insights-from-cisa-red-team-assessment_0.pdf#page=14)
 
 In a separate test, the team saw traffic from a workstation stop. CISA reported that the organization had blocked the traffic but “did not appear to identify the source workstation.” [CISA · Phase II](https://www.cisa.gov/sites/default/files/2024-11/aa24-326a-enhancing-cyber-resilience-insights-from-cisa-red-team-assessment_0.pdf#page=14)
 

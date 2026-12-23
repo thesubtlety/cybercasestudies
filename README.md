@@ -4,7 +4,7 @@
 
 At 1Password, an employee received an email about a report they hadn’t requested. At Cloudflare, an alert arrived on Thanksgiving Day about a service account the team thought was unused. Both investigations led back to the same breach at Okta.
 
-These 99 stories follow people making security decisions with the information they had at the time. Each links to the original accounts alongside the events they describe.
+These 103 stories follow people making security decisions with the information they had at the time. Each links to the original accounts alongside the events they describe.
 
 Explore [30 decisions](https://www.thesubtlety.com/cybercasestudies/decisions/) or follow a [reading path](https://www.thesubtlety.com/cybercasestudies/paths/).
 

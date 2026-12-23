@@ -4,17 +4,19 @@ UpGuard / Employee data / Security researchers / 2021
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/power-apps/)
 
-Microsoft Power Apps let government offices publish lists on the web. A single portal could have a public face and also hold information intended for employees. UpGuard’s researchers examined what a visitor could read before signing in. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps)
+On a Microsoft Power Apps portal, a government office could publish a list for visitors and keep a table of records for its employees. UpGuard’s researchers wanted to see where a visitor without an account would run into a sign-in screen. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps)
 
-UpGuard’s researchers found that a visitor to a New York Metropolitan Transportation Authority website could read employee records without signing in. One list included names, dates of birth and work locations. Another included vaccination dates. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps)
+On a New York Metropolitan Transportation Authority website they could read 78,865 employee records, including names, dates of birth and work locations. Another list gave vaccination dates. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps)
 
 The site ran on Microsoft Power Apps. An owner could set rules about who could read a table and still publish a list that ignored those rules. At the time, each list needed a separate setting to enforce them. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps)
 
-On July 2, 2021, UpGuard reported the exposure through the authority’s complaint form. A week later, on Friday, the researchers heard that the report had gone to the threat intelligence team. “On Monday, July 12 the data was still available,” they wrote. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps)
+On July 2, 2021, UpGuard followed the link in the authority’s privacy policy and filled out a complaint form. The automatic reply said a response could take up to 15 days. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps)
 
-The form’s automatic reply allowed up to 15 days for a response. On July 9 an UpGuard analyst had also called the authority’s corporate office and spoken to the help desk. By Monday the report had reached the right team and the original response window still had several days to run. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps)
+A week later an analyst tried the corporate office, spoke to the help desk and emailed Business Services. That Friday an answer came through the original channel. The complaint had gone to threat intelligence. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps)
 
-UpGuard contacted New York State that Monday. On Thursday a personal introduction helped an analyst reach the city’s security operations center. By the next day the researchers found the records secured. They reported the same turnaround for a separate city schools portal. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps)
+“On Monday, July 12 the data was still available,” the researchers wrote. The authority was still well inside its 15 days. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps)
+
+UpGuard contacted New York State that Monday. On Thursday a mutual friend helped an analyst reach a city employee who supplied an address for the city’s security operations center. By Friday the researchers found the records secured. They reported the same turnaround for a separate city schools portal. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps)
 
 Microsoft changed the rule starting with version 9.3.7.x. New sites would enforce table permissions on every list, as would sites moving from trial to production. For portals already in use, UpGuard pointed owners to a checker that could flag lists open to the public. [UpGuard · Investigation](https://www.upguard.com/labs/data-leaks/power-apps) · [Microsoft · Scope](https://learn.microsoft.com/en-us/power-pages/configure/securing-lists)
 

@@ -4,11 +4,13 @@ Okta / Identity / Identity provider / 2023
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/okta/)
 
-Okta’s support staff could open a customer’s case, read its attachments and run reports covering many cases. Reconstructing an intruder’s use of the same system meant accounting for individual documents and for lists the software could generate on demand. [Okta · 3 Nov 2023](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/) · [Okta · 29 Nov 2023](https://sec.okta.com/articles/october-security-incident-recommended-actions/)
+For two weeks, Okta’s security team investigated reports of suspicious activity without finding a suspicious download in the logs it was checking. The team had been looking at records tied to individual support cases. [Okta · 3 Nov 2023](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
+
+A customer, BeyondTrust, supplied an IP address on October 13. Searching by address turned up a service account and a set of events the team had missed. Opening an attachment from a case produced one kind of record. Opening the same document from the Files tab produced another. [Okta · 3 Nov 2023](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
 
 ## October 17, 2023
 
-Okta’s security team had a list of files an intruder had opened in its customer support system. Some customers had sent recordings of browser activity to help troubleshoot problems. Those files could contain tokens that kept people signed in. Investigators examined the files and revoked the tokens they found. [Okta · 3 Nov 2023](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
+Okta disabled the service account and ended its sessions. Investigators copied the files the intruder had opened. Some were recordings of browser activity that customers had sent for troubleshooting. The recordings could contain tokens that kept people signed in. Okta revoked the tokens it found. [Okta · 3 Nov 2023](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
 
 The next day the team noticed that the records stopped short. The last few hours of the intruder’s activity were missing. Investigators ran the search again. Okta’s timeline says it now returned “a complete picture of adversary activity.” [Okta · 3 Nov 2023](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
 
@@ -18,11 +20,11 @@ On October 19 the team found more downloads in the delayed records. There were m
 
 Okta published the count. The intruder had accessed files belonging to 134 customers, fewer than one percent of Okta’s customers. [Okta · 3 Nov 2023](https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/)
 
-After publication, the team went back through the reports the intruder had run inside the support system. Investigators generated the reports themselves. For one of them, the download recorded in the logs was larger than their copy. [Okta · 29 Nov 2023](https://sec.okta.com/articles/october-security-incident-recommended-actions/)
+The intruder had also run reports. Okta’s investigators went back and ran those same reports themselves. They compared the sizes of their copies with the downloads recorded in the logs. One file came out too small. [Okta · 29 Nov 2023](https://sec.okta.com/articles/october-security-incident-recommended-actions/)
 
 ## November 29
 
-The report came with filters already set. When investigators took them off, the file grew. This time its size came much closer to the size in the logs. [Okta · 29 Nov 2023](https://sec.okta.com/articles/october-security-incident-recommended-actions/)
+When the investigators opened the report template, some filters were already set. They cleared the filters and ran it again. The file grew considerably. This time its size came much closer to the one in the logs. [Okta · 29 Nov 2023](https://sec.okta.com/articles/october-security-incident-recommended-actions/)
 
 Okta concluded that the intruder had downloaded a list of everyone who used that support system. For 99.6% of the people on the list, the only contact details were a full name and email address. Many of the people using the support system were administrators. [Okta · 29 Nov 2023](https://sec.okta.com/articles/october-security-incident-recommended-actions/)
 

@@ -4,23 +4,33 @@ Cloudflare / Web application firewall / Incident responders / 2019
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/firewall-return/)
 
-Cloudflare’s web firewall checks requests on their way to customers’ sites. Engineers could try a new rule on real traffic and record what it would block while still allowing the requests through. [Cloudflare · Review](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/)
+At 13:45 UTC on July 2, 2019, a test outside Cloudflare reported a problem with the firewall that screened requests to its customers’ websites. Cloudflare ran hundreds of checks like this one. Most alerts concerned a particular service in a particular place. [Cloudflare · First alert](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=Three%20minutes%20later%20the%20first)
 
-A test outside Cloudflare raised an alarm three minutes after Cloudflare put a new firewall rule into service on July 2, 2019. More tests failed. Alerts reached John Graham-Cumming’s watch in the middle of a meeting. On the way back to his desk, he heard from an engineering lead that Cloudflare had lost 80% of its traffic. The team initially suspected an attack. [Cloudflare · Review](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/)
+Then other tests failed. Sites around the world reported that their processors were running out of capacity. John Graham-Cumming left a meeting when the alerts reached his watch. On the way back to his desk he heard that Cloudflare had lost 80% of its traffic. [Cloudflare · Traffic](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=Some%20of%20these%20alerts%20hit%20my%20watch)
 
-The change had gone out at 13:42 UTC. The first alert came from one of hundreds of automated checks that approached Cloudflare from outside. Then the sites handling traffic in cities around the world began reporting that their processors were running out of capacity. [Cloudflare · Review](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/)
+At first the engineers wondered whether they were seeing a new kind of attack. In London someone interrupted an engineering talk. The teams gathered in a conference room, with colleagues elsewhere dialing in. [Cloudflare · London](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=The%20London%20engineering%20team)
 
-By 14:00 UTC, engineers had traced the load on their processors to the web application firewall. The change had passed the usual checks. The new rule was only supposed to simulate blocking, but it still ran against real traffic. [Cloudflare · Review](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/)
+The performance team pulled live data from one machine. It showed where the processor time was going. A second engineer confirmed it by tracing the running software. Another team had found errors in the logs for the same service. [Cloudflare · Live data](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=The%20Performance%20Team%20pulled)
 
-At 14:02 someone proposed switching the firewall off worldwide. Cloudflare had a way to do that. To reach the control panel, the engineers had to sign in through one of Cloudflare’s own services. That service was down. [Cloudflare · Review](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/)
+By 14:00 the engineers had ruled out an attack. At 14:02 someone proposed turning off the web application firewall everywhere. [Cloudflare · 14:02](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=At%2014%3A02%20the%20entire%20team)
 
-At 14:07 the team switched off the web application firewall worldwide. Cloudflare’s other protections kept working. By 14:09 traffic and processor use looked normal again. [Cloudflare · Review](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/)
+Cloudflare had a switch for exactly this situation. The engineers had to sign in to a control panel to use it. The Cloudflare service that handled the sign-in was down too. [Cloudflare · Access](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=But%20getting%20to%20the%20global)
+
+At 14:07 a team member reached the switch. Two minutes later traffic and processor use looked normal again. Cloudflare’s other protections had kept working. [Cloudflare · Recovery](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=Eventually%2C%20a%20team%20member)
+
+Switching off the firewall had taken thousands of rules out of service at once. The engineers suspected one in particular. Before they restored protection they wanted to know, in Graham-Cumming’s words, “was it really that particular change that caused the problem?” [Cloudflare · Testing](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=Then%20we%20moved%20on%20to%20restoring)
+
+An engineer had deployed a new rule at 13:42, three minutes before the first alert. The rule was running in simulation. It couldn’t block a single request. To find out what it would have blocked, though, the firewall still had to run it against real traffic. [Cloudflare · Simulation](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=This%20particular%20change%20was%20to%20be%20deployed)
+
+The rule had passed its tests. The tests checked which requests the firewall would block and which it would let through. They didn’t check how much processor time the rule could consume. Even the time it took to run the test suite had looked normal. [Cloudflare · Test suite](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=What%20it%20didn%E2%80%99t%20do%20was%20test)
 
 ## One city
 
-Before bringing the firewall back, the team took paying customers’ traffic out of one city. On a fraction of the traffic left there, they asked, in Graham-Cumming’s words, “was it really that particular change that caused the problem?” They also checked that rolling it back worked. [Cloudflare · Review](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/)
+The team took paying customers’ traffic out of one city. On a fraction of the remaining traffic they tested both directions. Could the change bring the problem back? Would rolling it back make the problem go away? [Cloudflare · One city](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=in%20a%20single%20city%20using%20a%20subset)
 
-At 14:52 Cloudflare turned the firewall back on worldwide. The team had kept the ability to send new rules everywhere quickly because customers sometimes needed protection while they were still patching their own software. In its review Cloudflare proposed sending future rules out in stages, with an exception for active attacks. [Cloudflare · Review](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/)
+At 14:52, 43 minutes after the traffic graphs had returned to normal, Cloudflare switched the firewall back on worldwide. [Cloudflare · 14:52](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=At%2014%3A52%20we%20were)
+
+By the time Graham-Cumming wrote up the outage, engineers had inspected all 3,868 managed rules. Adding a check on the performance of every rule to the test suite was still on the list of work to do. The review also called for sending future rules out in stages, with an exception for emergencies. [Cloudflare · Follow-up](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=Manually%20inspecting%20all%203%2C868%20rules)
 
 ## Why the firewall stayed off for 43 more minutes
 
@@ -73,6 +83,58 @@ CrowdStrike could stop sending new instructions, but customers still had to reco
 - Cloudflare · Review · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/)
 
   John Graham-Cumming, July 12, 2019. See What happened from 13:42 to 14:52 UTC, the discussion of simulation and WAF Threats, and the proposed changes to deployment at the end of the account. See contributing factors 2 and 4 and the first three follow-up items for completed work and target dates.
+
+- Cloudflare · First alert · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=Three%20minutes%20later%20the%20first)
+
+  John Graham-Cumming, July 12, 2019. The 13:45 UTC alert and the usual scope of a failed check.
+
+- Cloudflare · Traffic · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=Some%20of%20these%20alerts%20hit%20my%20watch)
+
+  Graham-Cumming describes what he learned on the way to his desk.
+
+- Cloudflare · London · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=The%20London%20engineering%20team)
+
+  The early suspicion of an attack and the meeting in London.
+
+- Cloudflare · Live data · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=The%20Performance%20Team%20pulled)
+
+  The performance team’s measurements, the trace and the error logs.
+
+- Cloudflare · 14:02 · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=At%2014%3A02%20the%20entire%20team)
+
+  The proposal to turn off the firewall across the network.
+
+- Cloudflare · Access · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=But%20getting%20to%20the%20global)
+
+  The difficulty of signing in to use the emergency switch.
+
+- Cloudflare · Recovery · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=Eventually%2C%20a%20team%20member)
+
+  The switch at 14:07 and the recovery of traffic by 14:09.
+
+- Cloudflare · Testing · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=Then%20we%20moved%20on%20to%20restoring)
+
+  The question that remained after all the rules had been disabled.
+
+- Cloudflare · Simulation · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=This%20particular%20change%20was%20to%20be%20deployed)
+
+  Why even a rule running in simulation needed to process traffic.
+
+- Cloudflare · Test suite · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=What%20it%20didn%E2%80%99t%20do%20was%20test)
+
+  What the rule tests measured and what they missed.
+
+- Cloudflare · One city · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=in%20a%20single%20city%20using%20a%20subset)
+
+  The rollout and rollback in one city with a subset of traffic.
+
+- Cloudflare · 14:52 · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=At%2014%3A52%20we%20were)
+
+  The time the firewall returned worldwide.
+
+- Cloudflare · Follow-up · [Details of the Cloudflare outage on July 2, 2019](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#:~:text=Manually%20inspecting%20all%203%2C868%20rules)
+
+  The review separates the completed inspection of 3,868 rules from the planned changes to testing and rollout.
 
 ---
 

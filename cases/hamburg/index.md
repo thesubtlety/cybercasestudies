@@ -4,13 +4,13 @@ University of Hamburg / Higher education / Campus IT / 2026
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/hamburg/)
 
-At the University of Hamburg, someone could publish a calendar through webmail and send a link to other people. Recipients could open a page in a browser or subscribe from their own calendar software. [Hamburg · May 20 and June 15](https://www.rrz.uni-hamburg.de/ueber-uns/aktuell/2026/2026-05-20-stoerung-outlook.html)
+Publishing a calendar through the University of Hamburg’s webmail gave other people a link. Some would open it in a browser. Others would give it to their calendar software, which could keep checking for changes. [Hamburg · May 20 and June 15](https://www.rrz.uni-hamburg.de/ueber-uns/aktuell/2026/2026-05-20-stoerung-outlook.html)
 
 On May 20 the University of Hamburg’s IT service reported a problem with Outlook on the web. It had stopped generating links for people who wanted to share a calendar. Anyone following an existing link got a server error. [Hamburg · May 20 and June 15](https://www.rrz.uni-hamburg.de/ueber-uns/aktuell/2026/2026-05-20-stoerung-outlook.html)
 
 The university traced the problem to a security change on May 18. Four days earlier, Microsoft had disclosed a flaw in the webmail service that organizations ran on their own Exchange servers. The Exchange team had offered a temporary safeguard. [Hamburg · May 20 and June 15](https://www.rrz.uni-hamburg.de/ueber-uns/aktuell/2026/2026-05-20-stoerung-outlook.html) · [Exchange Team · May 14](https://techcommunity.microsoft.com/blog/Exchange/addressing-exchange-server-may-2026-vulnerability-cve-2026-42897/4518498)
 
-Microsoft’s list of possible side effects reached beyond calendar links. People might lose the ability to print a calendar or see a picture inside a message. For printing, Microsoft suggested using the desktop application or taking a screenshot. Neither would restore a subscription that someone else was already using. [Exchange Team · May 14](https://techcommunity.microsoft.com/blog/Exchange/addressing-exchange-server-may-2026-vulnerability-cve-2026-42897/4518498)
+Microsoft warned that people might also lose the option to print a calendar or see a picture in a message. For printing, a screenshot or a desktop application could help. A colleague’s calendar software would still be asking the server for the same broken link. [Exchange Team · May 14](https://techcommunity.microsoft.com/blog/Exchange/addressing-exchange-server-may-2026-vulnerability-cve-2026-42897/4518498)
 
 ## June 2026
 
@@ -18,7 +18,7 @@ On June 9 Microsoft released a fix. Installing it left the safeguard in place. T
 
 On June 15 Hamburg added one sentence to its notice. “An update was installed today, which resolved the issue.” The notice doesn’t say whether the university had removed the safeguard. [Hamburg · May 20 and June 15](https://www.rrz.uni-hamburg.de/ueber-uns/aktuell/2026/2026-05-20-stoerung-outlook.html)
 
-On July 14 Microsoft changed its advice. Once administrators installed the July update, the team recommended removing the safeguard. That was a separate job. Installing the update alone left it in place. [Exchange Team · May 14](https://techcommunity.microsoft.com/blog/Exchange/addressing-exchange-server-may-2026-vulnerability-cve-2026-42897/4518498) · [Exchange Team · July 14](https://techcommunity.microsoft.com/blog/Exchange/released-july-2026-exchange-server-security-updates/4534146)
+In July an administrator checking whether a server was up to date had to look in two places. On July 14 Microsoft recommended removing the safeguard after installing the July update. The update left the setting alone. Someone still had to change it. [Exchange Team · May 14](https://techcommunity.microsoft.com/blog/Exchange/addressing-exchange-server-may-2026-vulnerability-cve-2026-42897/4518498) · [Exchange Team · July 14](https://techcommunity.microsoft.com/blog/Exchange/released-july-2026-exchange-server-security-updates/4534146)
 
 ## December 2026
 

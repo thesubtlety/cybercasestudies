@@ -4,7 +4,7 @@ Mozilla / Web security / Browser maker / 2026
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/mozilla-trust/)
 
-Firefox gets security changes in more than one way. Mozilla can send the browser a list of certificates to stop accepting, or it can ship a new version of the browser with a change built in. [Mozilla · Firefox](https://blog.mozilla.org/security/2026/10/20/protecting-firefox-users-following-the-compromise-of-emudhra-intermediate-certificates/)
+Firefox can receive a new list of certificates to reject while someone is using the browser. The people Mozilla had to reach in October 2026 included some who had turned off that delivery route and others who didn’t use Firefox at all. [Mozilla · Firefox](https://blog.mozilla.org/security/2026/10/20/protecting-firefox-users-following-the-compromise-of-emudhra-intermediate-certificates/)
 
 At 20:06 UTC on Saturday, October 17, 2026, Mozilla learned that the private keys for eight eMudhra certificates had been compromised. Those certificates let eMudhra vouch for the identity of websites. Someone else could now issue a certificate for a site they didn’t own, and a browser could accept it as genuine. [Mozilla · Firefox](https://blog.mozilla.org/security/2026/10/20/protecting-firefox-users-following-the-compromise-of-emudhra-intermediate-certificates/)
 
@@ -12,9 +12,9 @@ Mozilla’s engineers put all eight certificates on OneCRL, a list of certificat
 
 At 22:59 UTC, two hours and 53 minutes after the report, Mozilla had finished distributing the block to Firefox users with standard settings. [Mozilla · Firefox](https://blog.mozilla.org/security/2026/10/20/protecting-firefox-users-following-the-compromise-of-emudhra-intermediate-certificates/)
 
-Some people had changed settings that could keep the list from reaching them. On October 20, Mozilla released Firefox updates that included the protection. [Mozilla · Firefox](https://blog.mozilla.org/security/2026/10/20/protecting-firefox-users-following-the-compromise-of-emudhra-intermediate-certificates/)
+The completion time came with a qualification. It applied to the standard settings. Someone who had changed how Firefox received updates to that list could still be waiting. [Mozilla · Firefox](https://blog.mozilla.org/security/2026/10/20/protecting-firefox-users-following-the-compromise-of-emudhra-intermediate-certificates/)
 
-The release announcement covered both the regular desktop and Android browsers and the versions that receive security fixes on a longer support schedule. For a person who had disabled the separate updates to the list, installing a browser release offered another way to get the block. [Mozilla · Firefox](https://blog.mozilla.org/security/2026/10/20/protecting-firefox-users-following-the-compromise-of-emudhra-intermediate-certificates/)
+On October 20 Mozilla put the protection into the browser releases themselves, including desktop, Android and extended support versions. Installing one gave people who had disabled the separate updates another way to get the block. [Mozilla · Firefox](https://blog.mozilla.org/security/2026/10/20/protecting-firefox-users-following-the-compromise-of-emudhra-intermediate-certificates/)
 
 ## Outside Firefox
 

@@ -4,17 +4,23 @@ GitLab / Detection engineering / Security engineers / 2026
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/gitlab-watch/)
 
-Some of GitLab’s most important security warnings rarely appear. A quiet week might mean that nobody did anything to set one off. It could also leave a broken rule undisturbed for another week. [Evan Baltman · GitLab](https://about.gitlab.com/blog/automated-detection-testing-framework/)
+Some of the alerts GitLab cared about most hardly ever appeared. If one of those rules stopped working on a Monday, the security team could finish the week without seeing anything unusual. [GitLab · Rare alerts](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=critical%20detections%20which%20rarely%20fire)
 
-GitLab’s Evan Baltman said the team used to find out during an incident, when “the expected alert was missing.” Checking a rule meant digging through records by hand. [Evan Baltman · GitLab](https://about.gitlab.com/blog/automated-detection-testing-framework/)
+GitLab’s Evan Baltman recalled when a broken rule used to come to light. An incident was already under way and “the expected alert was missing.” [GitLab · Before WATCH](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=Before%20WATCH)
 
-The team built a system called WATCH. Each week it scheduled simulations in staging, a test environment separate from production. Before each run it recorded which alerts to expect. Then it checked whether the monitoring system recognized the activity and routed those alerts. [Evan Baltman · GitLab](https://about.gitlab.com/blog/automated-detection-testing-framework/)
+The team already had an automated check that could tell them whether a rule would install. Baltman described a way to go further. Give the monitoring system a copy of a log entry that ought to set off the rule. See whether the alert arrives. [GitLab · Two ways to test](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=One%20way%20to%20trigger%20detections)
 
-WATCH divided the active tests into groups and assigned them different times during the week. The schedule changed at random. Engineers could look back at a particular run and know which warnings should have turned up, even on a day when the live service had been quiet. [Evan Baltman · GitLab](https://about.gitlab.com/blog/automated-detection-testing-framework/)
+But suppose the service that produced the original log had stopped sending records. The copied entry could still set off the alert. The test itself would have supplied the very thing that was missing. [GitLab · Log collection](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=log%20ingestion)
 
-If an expected alert never arrived, the engineers got a message in Slack. For alerts that did arrive, a dashboard showed the elapsed time. The team could repeat the check against the recorded run without starting the simulation again. [Evan Baltman · GitLab](https://about.gitlab.com/blog/automated-detection-testing-framework/)
+GitLab built WATCH to start the test a step earlier. In a separate environment the team used for testing, WATCH could do something like reset an administrator’s password. The service itself had to make the record. The record had to reach the monitoring system. [GitLab · Staging](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=it%20resets%20an%20admin%20account%20password)
 
-Engineers could also repeat a simulation after a red-team review to check a new detection. WATCH kept recognized test alerts out of the live incident queue. The timer ended at delivery, before any responder had to investigate or stop the activity. [Evan Baltman · GitLab](https://about.gitlab.com/blog/automated-detection-testing-framework/)
+Before each run, WATCH told the software that routed alerts which warnings to expect. That gave it a record of the test even if nothing else ever arrived. [GitLab · Registration](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=Before%20a%20test%20runs)
+
+When a warning came in, the software checked the time, the identity involved and the rule that had fired. A match kept the test out of the incident queue. If an expected warning failed to arrive, WATCH sent the engineers a message in Slack. [GitLab · Matching](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=As%20alerts%20arrive)
+
+Each week WATCH scattered the tests across the calendar at random. A rule tested every Monday at the same hour could keep passing while a problem at another time went undetected. [GitLab · Timing](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=Randomization%20is%20important)
+
+Engineers could now see how long it took an alert to arrive. That’s where the clock stopped. Nobody on duty had to investigate a test alert or decide what to do about it. [GitLab · Delivery](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=showing%20alert%20propagation%20times)
 
 ## Decisions in this case
 
@@ -41,6 +47,42 @@ In an earlier GitLab exercise, Michael Fahey could time the wait for a reply on 
 - Evan Baltman · GitLab · [Build an automated detection testing framework with GitLab CI/CD and Duo](https://about.gitlab.com/blog/automated-detection-testing-framework/)
 
   April 30, 2026. See “A gap in detection validation,” steps 4–6 in “How WATCH works,” the two dashboards and the discussion of replay after a review. The examples describe staging. Matched test alerts were kept out of the live incident queue.
+
+- GitLab · Rare alerts · [Build an automated detection testing framework with GitLab CI/CD and Duo](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=critical%20detections%20which%20rarely%20fire)
+
+  Evan Baltman, April 30, 2026. See the discussion of infrequent detections in “A gap in detection validation.”
+
+- GitLab · Before WATCH · [Build an automated detection testing framework with GitLab CI/CD and Duo](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=Before%20WATCH)
+
+  How the team used to learn that a rule had stopped working.
+
+- GitLab · Two ways to test · [Build an automated detection testing framework with GitLab CI/CD and Duo](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=One%20way%20to%20trigger%20detections)
+
+  Baltman compares replaying a record with generating an event in the application.
+
+- GitLab · Log collection · [Build an automated detection testing framework with GitLab CI/CD and Duo](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=log%20ingestion)
+
+  The part of the logging process a replay can bypass.
+
+- GitLab · Staging · [Build an automated detection testing framework with GitLab CI/CD and Duo](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=it%20resets%20an%20admin%20account%20password)
+
+  The password reset example takes place in staging.
+
+- GitLab · Registration · [Build an automated detection testing framework with GitLab CI/CD and Duo](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=Before%20a%20test%20runs)
+
+  How the test is registered before the expected event.
+
+- GitLab · Matching · [Build an automated detection testing framework with GitLab CI/CD and Duo](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=As%20alerts%20arrive)
+
+  How incoming alerts are matched and kept out of the incident queue.
+
+- GitLab · Timing · [Build an automated detection testing framework with GitLab CI/CD and Duo](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=Randomization%20is%20important)
+
+  Why the team varies the time of each test.
+
+- GitLab · Delivery · [Build an automated detection testing framework with GitLab CI/CD and Duo](https://about.gitlab.com/blog/automated-detection-testing-framework/#:~:text=showing%20alert%20propagation%20times)
+
+  What the two dashboards measure about delivery.
 
 ---
 

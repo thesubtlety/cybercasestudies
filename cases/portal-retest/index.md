@@ -6,15 +6,15 @@ File sharing portal / Application security / Security testers / 2020
 
 A company used a portal to exchange files with its vendors. Both staff and vendors had to pass a second sign-in check. Once inside, employees could manage every file and each vendor was restricted to its own. [William Jardine](https://reversec.com/labs/posts/2020/09/application-level-purple-teaming-a-case-study)
 
-When William Jardine and his colleagues asked for files outside a vendor’s limits, the logs showed a mixture of refusals and messages saying the file couldn’t be found. [William Jardine](https://reversec.com/labs/posts/2020/09/application-level-purple-teaming-a-case-study)
+If a vendor asked for another company’s file and came away empty-handed, the portal might appear to have passed a test of its permissions. William Jardine and his colleagues wanted to see what the person on duty would learn from the same attempt. [William Jardine](https://reversec.com/labs/posts/2020/09/application-level-purple-teaming-a-case-study)
 
-The testers couldn’t reliably tell from those messages which requests the portal had turned down because of an access rule. None of those file requests raised an alert. [William Jardine](https://reversec.com/labs/posts/2020/09/application-level-purple-teaming-a-case-study)
+They asked for files outside a vendor’s limits. Some entries in the logs said the portal had refused access. Others said it couldn’t find the file. The testers couldn’t reliably pick out which requests had run up against an access rule. None raised an alert. [William Jardine](https://reversec.com/labs/posts/2020/09/application-level-purple-teaming-a-case-study)
 
-The portal had already been through security testing during development. That work had turned up issues rated low or medium. This time the developers were watching a request the software was supposed to refuse, and looking for what the person on duty could learn from the refusal. [William Jardine](https://reversec.com/labs/posts/2020/09/application-level-purple-teaming-a-case-study)
+Earlier security testing during development had found issues rated low or medium. This time Jardine worked directly with the developers. They knew where in the application a download could be refused and what information was available there. [William Jardine](https://reversec.com/labs/posts/2020/09/application-level-purple-teaming-a-case-study)
 
 The developers recorded more detail, including which file someone asked for, who uploaded it and who tried to read it. They added a rule that looked specifically for refusals from the part of the application that handled downloads. [William Jardine](https://reversec.com/labs/posts/2020/09/application-level-purple-teaming-a-case-study)
 
-The portal gave internal staff permission to read files from every vendor. Even an unusual burst of downloads could go through without a single refusal. So the team also counted downloads by person. [William Jardine](https://reversec.com/labs/posts/2020/09/application-level-purple-teaming-a-case-study)
+They tried the same reasoning with an employee account. A staff member could download files from every vendor without ever getting a refusal. For staff the developers counted how many files one person downloaded in an hour. [William Jardine](https://reversec.com/labs/posts/2020/09/application-level-purple-teaming-a-case-study)
 
 ## The second round
 

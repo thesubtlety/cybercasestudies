@@ -4,15 +4,15 @@ React / Web applications / Software publisher / 2025–2026
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/react-patches/)
 
-A React application can run entirely in a visitor’s browser. With React Server Components, a server does some of the work of building the page. A fault there could leave everyone waiting on the same machine. [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
+Two teams could have the same version of React in their software inventories and face quite different decisions about an emergency upgrade. One team’s application might do all its work in the visitor’s browser. The other might rely on React Server Components to build part of the page on a shared server. [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
 
 On December 4, 2025, a researcher known as RyotaK reported a problem with React Server Components to Meta. An affected server could get stuck in a loop and stop answering requests. The React team confirmed the denial of service and began checking a fix. [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
 
 On Wednesday, December 10, the React team recorded where things stood. “Hosting provider mitigations in place and patches verified.” [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
 
-For the people deciding whether to upgrade, React drew a fairly precise boundary. A browser-only application was outside it. So was an application whose framework and build tools had no support for Server Components. Finding React in a list of installed software was only the first check. [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
+The advisory gave engineers a way to narrow the list of applications they’d have to touch. They could set aside the browser-only ones. For the others they had to check what the framework and build tools supported. [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
 
-On Thursday React published the fix for CVE-2025-55184. That same day, the team’s own reviewers found a case the fix missed. React issued another patch under CVE-2025-67779. [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
+On December 11 React published the fix for CVE-2025-55184. That same day its reviewers found a case the fix missed. React issued another patch under CVE-2025-67779. [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
 
 The Next.js team added a note for readers who had already acted on its advice. “The initial fix for CVE-2025-55184 was incomplete.” Anyone who had installed one of the versions it first recommended had to upgrade again. [Next.js team](https://nextjs.org/blog/security-update-2025-12-11)
 
@@ -20,7 +20,7 @@ The Next.js team added a note for readers who had already acted on its advice. �
 
 On January 26, 2026, React disclosed more ways the server could stop responding and published fixes under CVE-2026-23864. Once again, the warning reached back to people who had followed the last one. React specifically named releases 19.0.3, 19.1.4 and 19.2.3. [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
 
-The researchers had been examining an earlier emergency patch for React2Shell. React said that patch still protected against the original remote code execution flaw. The repeated corrections concerned availability. [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
+The search had begun with researchers checking the emergency fix for React2Shell. React said that fix still prevented the original remote code execution problem. The less settled question was whether the same servers could be made to stop answering their users. [React team](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)
 
 ## Decisions in this case
 

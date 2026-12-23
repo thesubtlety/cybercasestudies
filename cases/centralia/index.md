@@ -6,15 +6,15 @@ Centralia School District / Education / School district / 2025–2026
 
 In Washington’s Centralia School District, every middle and high school student had a Chromebook assigned to them. Children in elementary school could use machines from a cart assigned to their classroom. The district had to account for both arrangements. [State auditor · May 2026](https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1039555&isFinding=false&sp=false#page=6)
 
-In July 2025, staff at Centralia School District in Washington went looking for 6,714 Chromebooks. They couldn’t locate 986 of them. [State auditor · May 2026](https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1039555&isFinding=false&sp=false#page=6)
+In July 2025, staff went looking for the 6,714 Chromebooks on the district’s books. They couldn’t locate 986. [State auditor · May 2026](https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1039555&isFinding=false&sp=false#page=6)
 
-With time and money tight, staff gave priority to getting a working device into a student’s hands. Washington’s state auditor found that staff sometimes skipped the scan that would have updated the record. [State auditor · May 2026](https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1039555&isFinding=false&sp=false#page=6)
+Washington’s state auditor described what could happen when a student needed a replacement. With time and money tight, staff gave priority to getting a working computer into the student’s hands. Sometimes they skipped the scan that would have put the new assignment on record. [State auditor · May 2026](https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1039555&isFinding=false&sp=false#page=6)
 
-The state auditors made a separate check. Of 20 Chromebooks they picked, the district couldn’t locate 11. The May 2026 report left both counts unresolved. It did not say how many of the 11 were already in the summer count. [State auditor · May 2026](https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1039555&isFinding=false&sp=false#page=6)
+That left two explanations for a machine missing from its expected spot. The district might have lost it. It might also be in daily use by a different student. The summer count couldn’t separate the two. [State auditor · May 2026](https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1039555&isFinding=false&sp=false#page=6)
 
-The auditors asked the district to keep matching devices to records and to report any known or suspected losses. A missing scan could leave a working computer in a classroom or at a student’s home with the wrong name against it. The summer count alone couldn’t distinguish those machines from ones the district had actually lost. [State auditor · May 2026](https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1039555&isFinding=false&sp=false#page=6)
+The auditors picked 20 Chromebooks for a separate check. Staff couldn’t locate 11. The May 2026 report leaves open how many of those 11 were already in the summer count. The auditors asked Centralia to keep matching devices to records and to report known or suspected losses. [State auditor · May 2026](https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1039555&isFinding=false&sp=false#page=6)
 
-Centralia kept its summer count. The change would come the next time a student needed a replacement. The district said its technology department would take over every check-in and checkout. “Staff outside of that process should not be swapping Chromebooks between students or changing who has a device.” [State auditor · May 2026](https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1039555&isFinding=false&sp=false#page=6)
+Centralia kept its summer count and changed who could hand out a replacement during the year. The district said its technology department would handle every check-in and checkout. “Staff outside of that process should not be swapping Chromebooks between students or changing who has a device.” [State auditor · May 2026](https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1039555&isFinding=false&sp=false#page=6)
 
 ## October 2026
 

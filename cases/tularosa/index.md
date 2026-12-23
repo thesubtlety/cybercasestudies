@@ -6,17 +6,17 @@ Tularosa Study / Deception / Red teamers and researchers / 2021 findings
 
 The Windows XP machines looked like the easiest ones to get into. On their first visit to a research network, three security testers concentrated on those computers. The researchers had asked the testers to think aloud as they worked. [Ferguson-Walter · First visit](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=The%20initial%20case%20study)
 
-When an attempt failed, the testers wondered aloud if they’d mistyped something or if a tool was unreliable. Some of the computers were decoys, made to look like ordinary machines. No one had told the testers. [Ferguson-Walter · First visit](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=The%20initial%20case%20study)
+When an attempt failed, the testers went over what they’d done. Had they mistyped something? Could they trust the tool? None of them had been told that the researchers had mixed decoys in with the real machines. [Ferguson-Walter · First visit](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=The%20initial%20case%20study)
 
 Before the next visit, the researchers told the team about the decoys. This time the testers steered clear of Windows XP and spent their time on Windows 7. Both sets of machines included real computers and fakes. [Ferguson-Walter · Return visits](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=In%20Phase%202%2C%20the%20experts)
 
-That gave the researchers an idea. On the third visit they told the team there were decoys again. The testers spent time looking for anything out of the ordinary and confidently identified some machines as fakes. [Ferguson-Walter · Return visits](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=In%20Phase%202%2C%20the%20experts)
+The researchers could now separate the warning from the thing it warned about. On the third visit they told the team to expect decoys again. The testers spent time looking for anything out of the ordinary and confidently identified some machines as fakes. [Ferguson-Walter · Return visits](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=In%20Phase%202%2C%20the%20experts)
 
 The researchers had taken all the decoys out. [Ferguson-Walter · Return visits](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=In%20Phase%202%2C%20the%20experts)
 
 For a fourth visit the researchers handed the testers the user guide for the decoy system. Even with the manual, the team found the fakes harder to spot than expected. This time they managed to avoid raising an alert. It cost them time. [Ferguson-Walter · Fourth visit](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=additional%20information%20was%20provided%20to%20the%20red%20team)
 
-Those three people knew they’d been fooled before. Kimberly Ferguson-Walter and her colleagues wanted to know what a warning would do for someone coming to the network for the first time. [Ferguson-Walter · Return visits](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=In%20Phase%202%2C%20the%20experts) · [Ferguson-Walter · Instructions](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=However%2C%20in%20the%20Tularosa%20Study%2C%20informed%20participants)
+By then a new warning carried a whole history for those three testers. Kimberly Ferguson-Walter and her colleagues wanted to know what it would mean to someone seeing the network for the first time. [Ferguson-Walter · Return visits](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=In%20Phase%202%2C%20the%20experts) · [Ferguson-Walter · Instructions](https://www.usenix.org/publications/loginonline/imposing-cyber-penalty-against-attackers-cyber-deception#:~:text=However%2C%20in%20the%20Tularosa%20Study%2C%20informed%20participants)
 
 ## The Tularosa study
 
@@ -28,7 +28,7 @@ The testers could send notes to an imaginary team that would pick up the work la
 
 “This network was filled with deception,” one tester reported, blaming it for most of a day spent chasing false leads. Another credited the deception with stopping them. Both had received the warning. Neither network contained a decoy. [Tularosa · Two reports](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=11)
 
-Among testers with no decoys on their networks, the researchers found no statistically significant difference in performance between those who got the warning and those who didn’t. [Tularosa · Performance](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=12)
+Those two reports made a strong case for the warning if you went by the testers’ own explanations. The researchers could also compare how well people did on networks with no decoys. In that group they found no statistically significant difference in performance between testers who’d been warned and those who hadn’t. [Tularosa · Performance](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=12)
 
 Putting decoys on the network did make a difference. Testers reported fewer successful break-ins. Every tester on those networks set off a decoy alert before reporting any success against a real machine. [Tularosa · Performance](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=12) · [Tularosa · Alerts](https://www.usenix.org/system/files/sec21-ferguson-walter.pdf#page=9)
 

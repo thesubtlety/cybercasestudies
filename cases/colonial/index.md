@@ -8,15 +8,15 @@ Colonial Pipeline carried fuel along 5,500 miles of pipeline serving the U.S. Ea
 
 Just before five on the morning of May 7, 2021, a controller at Colonial Pipeline saw a ransom note on a computer on the company’s business network. The controller took it to the operations supervisor. Together they consulted the IT team. [Blount · House](https://www.govinfo.gov/content/pkg/CHRG-117hhrg45085/html/CHRG-117hhrg45085.htm)
 
-The computers that controlled the flow of fuel were on a separate network. The people in the control room didn’t yet know whether the attack had reached them. The supervisor ordered a shutdown. [Blount · House](https://www.govinfo.gov/content/pkg/CHRG-117hhrg45085/html/CHRG-117hhrg45085.htm)
+The computers controlling the flow of fuel ran on a separate network. A ransom note on a business computer told the supervisor little about the condition of those controls. With that question still open, the supervisor ordered a shutdown. [Blount · House](https://www.govinfo.gov/content/pkg/CHRG-117hhrg45085/html/CHRG-117hhrg45085.htm)
 
 At about 5:55 a.m. the crews began stopping the pipeline. By 6:10 they had confirmed the shutdown of all 5,500 miles. [Blount · House](https://www.govinfo.gov/content/pkg/CHRG-117hhrg45085/html/CHRG-117hhrg45085.htm)
 
-The crews kept the lines under pressure so they could restart more quickly. People went out into the field to read the gauges by hand. On small sections of the pipeline, operators were able to move fuel manually to ease shortages. [Blount · Senate](https://www.govinfo.gov/content/pkg/CHRG-117shrg46569/html/CHRG-117shrg46569.htm)
+Crews had a choice about how to leave the line. They kept it under pressure so they could restart more quickly. That decision put people out in the field reading gauges by hand. [Blount · Senate](https://www.govinfo.gov/content/pkg/CHRG-117shrg46569/html/CHRG-117shrg46569.htm)
 
-Joseph Blount later explained to senators why people were still out checking the line during the shutdown. Keeping it under pressure meant Colonial still had to monitor that pressure and meet the same regulatory requirements. The order to stop moving fuel had given the field crews a new round of work. [Blount · Senate](https://www.govinfo.gov/content/pkg/CHRG-117shrg46569/html/CHRG-117shrg46569.htm)
+Joseph Blount, Colonial’s chief executive, later explained to senators that the obligation to monitor pressure continued as long as the line was pressurized. On small sections, crews were also able to move fuel manually to ease shortages. [Blount · Senate](https://www.govinfo.gov/content/pkg/CHRG-117shrg46569/html/CHRG-117shrg46569.htm)
 
-The operations team considered moving fuel manually across the whole system. Blount, Colonial’s chief executive, said they judged that restoring the computers they needed would be quicker. Colonial began restarting the lines on the evening of May 12. [Blount · Senate](https://www.govinfo.gov/content/pkg/CHRG-117shrg46569/html/CHRG-117shrg46569.htm) · [Blount · House](https://www.govinfo.gov/content/pkg/CHRG-117hhrg45085/html/CHRG-117hhrg45085.htm)
+Could the operators do that along the whole route? The operations team considered it. Blount said they judged they could restore the computers they needed sooner. Colonial began restarting the lines on the evening of May 12. [Blount · Senate](https://www.govinfo.gov/content/pkg/CHRG-117shrg46569/html/CHRG-117shrg46569.htm) · [Blount · House](https://www.govinfo.gov/content/pkg/CHRG-117hhrg45085/html/CHRG-117hhrg45085.htm)
 
 At a House hearing in June, Representative Ritchie Torres asked Blount whether he had made the decision to shut down. Blount explained the company’s “stop work authority.” Any employee who saw a threat could stop operations. The supervisor had made the call that morning. [Blount · House](https://www.govinfo.gov/content/pkg/CHRG-117hhrg45085/html/CHRG-117hhrg45085.htm)
 

@@ -10,9 +10,9 @@ On October 7, 2026, Jake Low found that MapRoulette could expose email addresses
 
 Low took MapRoulette offline. He revoked the OpenStreetMap tokens issued to the application, signed everyone out and fixed the flaws. The service was down for about 15 hours. [Jake Low · MapRoulette](https://community.openstreetmap.org/t/maproulette-security-incident-october-2026/148566)
 
-Only after the fixes did Low review the web server and application logs. They covered September 8 to October 7. He found no sign of malicious use in them. [Jake Low · MapRoulette](https://community.openstreetmap.org/t/maproulette-security-incident-october-2026/148566)
+Revoking the tokens closed off their future use. To check for misuse before the shutdown, Low had web server and application records covering September 8 to October 7. [Jake Low · MapRoulette](https://community.openstreetmap.org/t/maproulette-security-incident-october-2026/148566)
 
-One entry did show an application running into a flaw. A third-party app had submitted an update to a task with an empty credential. Low examined the circumstances and judged it an ordinary programming mistake. A record of a bug being triggered had survived, even though he found no evidence of anyone deliberately taking advantage of it. [Jake Low · MapRoulette](https://community.openstreetmap.org/t/maproulette-security-incident-october-2026/148566)
+One entry gave him reason to look more closely. A third-party application had submitted an update to a task with an empty credential. It had actually triggered one of the flaws. After examining the circumstances, Low judged it an ordinary programming mistake. He found no sign of deliberate abuse in the records he had. [Jake Low · MapRoulette](https://community.openstreetmap.org/t/maproulette-security-incident-october-2026/148566)
 
 Low put the dates in perspective for the community. “The logs only go back 29 days, but the vulnerabilities existed for years.” He couldn’t rule out earlier abuse. [Jake Low · MapRoulette](https://community.openstreetmap.org/t/maproulette-security-incident-october-2026/148566)
 

@@ -12,11 +12,13 @@ Tanaka told management that sending those codes cost several hundred million yen
 
 The team chose passkeys, which let customers sign in by unlocking a device. Kotaro Oi recalled how the team set a target of ten million registrations. Mercari had about twenty million monthly users. The team hoped that protecting half of them would make Mercari a less attractive target. [Mercari interview](https://careers.mercari.com/en/mercan/articles/52225/)
 
-When the team set that goal, about two million people had registered. At the pace of 200,000 to 300,000 new registrations a month, Oi expected it to take three years. His team wanted to get there in one. [Mercari interview](https://careers.mercari.com/en/mercan/articles/52225/)
+When the team set the goal, two million people had registered. At 200,000 to 300,000 registrations a month, Oi expected it to take three years to reach ten million. The team anticipated another phishing campaign in 2025. It wanted to get there in one. [Mercari interview](https://careers.mercari.com/en/mercan/articles/52225/)
+
+Mercari began requiring people to sign in to use the app. It offered passkeys as a way to make that faster, including a reminder after customers signed in by text. The team gave priority to Merpay customers who kept balances or used credit. [Mercari interview](https://careers.mercari.com/en/mercan/articles/52225/)
 
 ## A change of phone
 
-By March 3, 2025, more than ten million people had registered. In June, Tanaka explained why Mercari still wanted people to be able to use the app without a passkey. A customer who switched phones could get locked out. Without another way to sign in, Mercari engineer Tatsuya Karino wrote, a customer could wait “days or even weeks” for help. [Mercari interview](https://careers.mercari.com/en/mercan/articles/52225/) · [Tatsuya Karino · 2025](https://engineering.mercari.com/en/blog/entry/20251106-mercari-phishing-resistant-accounts-with-passkey/)
+By March 3, 2025, more than ten million people had registered. In June, Tanaka explained why Mercari still wanted a way to use the app without a passkey. A customer who switched phones could get locked out. Mercari engineer Tatsuya Karino put the wait for help at “days or even weeks” in some cases. [Mercari interview](https://careers.mercari.com/en/mercan/articles/52225/) · [Tatsuya Karino · 2025](https://engineering.mercari.com/en/blog/entry/20251106-mercari-phishing-resistant-accounts-with-passkey/)
 
 Registering a passkey had changed the kind of account the customer held. The old password and text code stopped working. Mercari also ruled out a sign-in link by email because someone could be tricked into handing it over. For a customer who lost the passkey, that left a person at the support desk to verify their identity. [Tatsuya Karino · 2025](https://engineering.mercari.com/en/blog/entry/20251106-mercari-phishing-resistant-accounts-with-passkey/)
 
@@ -28,7 +30,7 @@ In July 2026 Karino reported that financial losses from large-scale phishing wer
 
 Karino also saw customers abandon services when they couldn’t register. Others got locked out and contacted support. [Tatsuya Karino · 2026](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
 
-Mercari had changed its mind about email links. A customer could now register a passkey, lose the password option and still have a way back in by email. For accounts that met Mercari’s risk threshold, the email option disappeared too. Two customers who had both registered passkeys could now have different ways to sign in. [Tatsuya Karino · 2026](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
+By then Mercari had reconsidered the email link it once ruled out. Some customers who registered a passkey could lose the password option and still get back in by email. For accounts that met Mercari’s risk threshold, the email option disappeared too. [Tatsuya Karino · 2026](https://engineering.mercari.com/en/blog/entry/20260730-bridging-the-gap-between-passwords-and-passkeys-with-risk-based-authentication/)
 
 ## Decisions in this case
 

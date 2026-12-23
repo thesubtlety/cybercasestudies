@@ -4,15 +4,15 @@ Ubuntu / Software supply chain / Release team / 2024
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/ubuntu-xz/)
 
-In early April 2024 Ubuntu was about to invite a much larger group to try its next release. Developers could already download a new copy each day. Behind those downloads sat a staging area where packages waited for approval. [Ubuntu · April 2](https://discourse.ubuntu.com/t/xz-liblzma-security-update-post-2/43801/1)
+Two days before the scheduled beta of Ubuntu 24.04, developers could already download a fresh copy of the operating system every day. Other packages were still waiting for approval in a staging area. [Ubuntu · April 2](https://discourse.ubuntu.com/t/xz-liblzma-security-update-post-2/43801/1)
 
-Two days before the scheduled beta of Ubuntu 24.04, the team opened a bulletin with a question. Had a compromised library called liblzma made it into those daily downloads? [Ubuntu · April 2](https://discourse.ubuntu.com/t/xz-liblzma-security-update-post-2/43801/1) · [Release team · April 3](https://lists.ubuntu.com/archives/ubuntu-devel-announce/2024-April/001346.html)
+On April 2, 2024, the Ubuntu team opened a bulletin with a question about a compromised library in the XZ compression tools. Had liblzma made it into those daily downloads? [Ubuntu · April 2](https://discourse.ubuntu.com/t/xz-liblzma-security-update-post-2/43801/1) · [Release team · April 3](https://lists.ubuntu.com/archives/ubuntu-devel-announce/2024-April/001346.html)
 
-“No,” the team wrote on April 2. The library, part of the XZ compression tools, had reached a staging area called noble-proposed. People who took software from there or installed the library by hand could have picked it up. It hadn’t reached any supported Ubuntu release. [Ubuntu · April 2](https://discourse.ubuntu.com/t/xz-liblzma-security-update-post-2/43801/1)
+“No,” the team wrote. The affected version had reached the staging area, noble-proposed. People who took software from there or installed the library by hand could have picked it up. It hadn’t reached any supported Ubuntu release. [Ubuntu · April 2](https://discourse.ubuntu.com/t/xz-liblzma-security-update-post-2/43801/1)
 
-The team had already removed the library from the staging area. That left a harder question. A program can depend on other software while it’s being built. Which of the packages already built for Ubuntu 24.04 could the team still trust? [Ubuntu · April 2](https://discourse.ubuntu.com/t/xz-liblzma-security-update-post-2/43801/1)
+The team had already removed the library from staging. That took care of what the next build could pick up. What about the packages the machines had already produced? [Ubuntu · April 2](https://discourse.ubuntu.com/t/xz-liblzma-security-update-post-2/43801/1)
 
-A package could depend on another piece of software just while it was being built. Searching the finished downloads for one library would leave that history out. The release engineers needed a date from which they could vouch for the machines doing the building as well as for the results. [Ubuntu · April 2](https://discourse.ubuntu.com/t/xz-liblzma-security-update-post-2/43801/1)
+Software can use a library while it’s being built and leave it out of the finished package. Even a perfect inventory of what shipped would miss that part of its history. The release engineers went back to the dates on the builds. [Ubuntu · April 2](https://discourse.ubuntu.com/t/xz-liblzma-security-update-post-2/43801/1)
 
 Canonical drew the line at February 26, the day it said the malicious code had gone into XZ. It would rebuild every binary package made for Ubuntu 24.04 after that date, using fresh systems. On April 3 the release team moved the beta from April 4 to April 11. [Ubuntu · April 2](https://discourse.ubuntu.com/t/xz-liblzma-security-update-post-2/43801/1) · [Release team · April 3](https://lists.ubuntu.com/archives/ubuntu-devel-announce/2024-April/001346.html)
 

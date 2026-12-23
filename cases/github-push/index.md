@@ -4,15 +4,15 @@ GitHub / Developer platforms / Platform security / 2026
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/github-push/)
 
-A developer sending a change to GitHub starts a job on GitHub’s own servers. Organizations that run GitHub Enterprise Server themselves have their own machines doing that work and their own records of it. [GitHub · April 2026](https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/)
+On GitHub.com, GitHub runs the servers that accept a developer’s changes. A company using GitHub Enterprise Server can run its own. Both would need to investigate the same flaw, with different evidence to work from. [GitHub · April 2026](https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/)
 
 On March 4, 2026, researchers at Wiz reported a flaw in the way GitHub handled code sent to its servers. GitHub’s security team reproduced the problem within 40 minutes. Engineers identified the cause at 17:45 UTC and put a fix in place on GitHub.com at 19:00. [GitHub · April 2026](https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/)
 
-Now the engineers wanted to know whether anyone else had found the flaw first. It turned out that every use of it made the server run a piece of code that an ordinary update on GitHub.com would never reach. GitHub kept a log of that event. [GitHub · April 2026](https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/)
+Had anyone else used the flaw before the report? The engineers found a peculiarity that made the question answerable on GitHub.com. Every use ran a piece of code that an ordinary update there would never reach. GitHub logged each time it ran. [GitHub · April 2026](https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/)
 
-The engineers checked every entry. “Every occurrence mapped to the Wiz researchers’ own testing activity.” [GitHub · April 2026](https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/)
+The engineers already knew of one group whose activity should turn up in a search of those logs. They found the Wiz researchers. Then they checked the rest of the results. [GitHub · April 2026](https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/)
 
-The Wiz tests served a second purpose in that search. They supplied a known example of the event in the logs. GitHub could show that the search found the reported use of the flaw and that each result belonged to an account the researchers had used. It reported no customer data affected on GitHub.com. [GitHub · April 2026](https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/)
+“Every occurrence mapped to the Wiz researchers’ own testing activity.” GitHub reported no customer data affected on GitHub.com. [GitHub · April 2026](https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/)
 
 The team also found out why that piece of code was on the server at all. It belonged to a different version of the product. GitHub’s old way of installing software had left it out. When the installation process changed, the exclusion got lost. The engineers removed the extra code. [GitHub · April 2026](https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/)
 

@@ -4,15 +4,15 @@ Google / Workforce identity / Security engineers / 2014–2018
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/google-keys/)
 
-Google wanted an extra check when employees signed in with their passwords. A small device employees already carried could give them a code. Google was considering replacing it with another device that looked remarkably similar. [Juan Lang and colleagues · Google](https://css.csail.mit.edu/6.5660/2026/readings/u2f-fc.pdf#page=14)
+To get a one-time code at Google, an employee usually touched a small USB device. With the replacement Google had in mind, employees would still touch a USB device when they signed in. [Juan Lang and colleagues · Google](https://css.csail.mit.edu/6.5660/2026/readings/u2f-fc.pdf#page=14)
 
-The most common way for an employee to get a one-time code was to touch a USB device. A person could then give that code to a fake sign-in page by mistake. [Juan Lang and colleagues · Google](https://css.csail.mit.edu/6.5660/2026/readings/u2f-fc.pdf#page=14)
+The difference was who checked the address of the sign-in page. If an employee mistook a convincing imitation for Google’s page and entered the code, the imitation got it. [Juan Lang and colleagues · Google](https://css.csail.mit.edu/6.5660/2026/readings/u2f-fc.pdf#page=14)
 
-Google chose security keys because they tied the second factor to the real site. Juan Lang and his colleagues reported that a key cost about as much as the old USB device. But Google allotted a key to each computer. That worked out to roughly two keys per employee, and the hardware bill went up. [Juan Lang and colleagues · Google](https://css.csail.mit.edu/6.5660/2026/readings/u2f-fc.pdf#page=14)
+With a security key the browser and the key check which site is asking. Juan Lang and his colleagues reported that the two devices cost about the same. In the rollout, though, Google issued a key for each computer. That meant buying roughly two keys per employee. [Juan Lang and colleagues · Google](https://css.csail.mit.edu/6.5660/2026/readings/u2f-fc.pdf#page=14)
 
-During the changeover, the researchers compared the time employees spent signing in. Over the two days they sampled, staff using keys got through the whole sign-in faster. People who signed in frequently had more chances to appear in the sample. [Juan Lang and colleagues · Google](https://css.csail.mit.edu/6.5660/2026/readings/u2f-fc.pdf#page=14)
+The extra purchases were easy to count. To measure time saved, the researchers sampled two days of sign-ins during the changeover. Employees using keys got through the whole process faster. Frequent users had more chances to appear in that sample. [Juan Lang and colleagues · Google](https://css.csail.mit.edu/6.5660/2026/readings/u2f-fc.pdf#page=14)
 
-The researchers also counted attempts that failed. In the period they studied, 3% of sign-ins using one-time codes failed. They recorded no failures with security keys in that period. Each failed attempt meant another wait for someone trying to start work. [Juan Lang and colleagues · Google](https://css.csail.mit.edu/6.5660/2026/readings/u2f-fc.pdf#page=14)
+The researchers also counted how often someone had to try again. In the period they studied, 3% of attempts with one-time codes failed. They recorded no failed attempts with keys in that period. [Juan Lang and colleagues · Google](https://css.csail.mit.edu/6.5660/2026/readings/u2f-fc.pdf#page=14)
 
 The support desk had a longer view. During the rollout, requests for help per employee rose a little and then fell. The old codes generated more support work throughout the periods the team could compare. A change of ticketing systems left a gap in the records for keys. [Juan Lang and colleagues · Google](https://css.csail.mit.edu/6.5660/2026/readings/u2f-fc.pdf#page=14)
 

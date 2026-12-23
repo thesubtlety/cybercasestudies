@@ -6,21 +6,21 @@ HealthCare.gov / Health insurance / Agency administrator / 2013–2014
 
 People in states without their own health insurance marketplaces would use HealthCare.gov to choose coverage. The federal site was due to open on October 1, 2013. Several parts of it were still being built and tested separately. [GAO · 2014](https://www.gao.gov/assets/gao-14-730.pdf#page=45) · [HHS inspector general · 2016](https://www.oversight.gov/sites/default/files/documents/reports/2017-09/oei-06-14-00350.pdf#page=37)
 
-Four weeks before open enrollment, the team building HealthCare.gov had two high-risk findings still open. They affected the parts of the federal marketplace that handled qualified health plans and dental coverage. [GAO · 2014](https://www.gao.gov/assets/gao-14-730.pdf#page=45)
+Four weeks before open enrollment, the team still had two high-risk findings to resolve in the parts of the marketplace that handled qualified health plans and dental coverage. [GAO · 2014](https://www.gao.gov/assets/gao-14-730.pdf#page=45)
 
-On September 3, 2013, the chief information officer at the Centers for Medicare & Medicaid Services approved those parts on condition that the team complete its action plan. Officials later told federal auditors that they couldn’t reduce the risks in time for October 1. They took those parts offline. [GAO · 2014](https://www.gao.gov/assets/gao-14-730.pdf#page=45)
+On September 3, 2013, the chief information officer at the Centers for Medicare & Medicaid Services approved those components on condition that the team complete its action plan. As the deadline approached, the agency took them offline. Officials later told federal auditors they couldn’t reduce the risks in time. [GAO · 2014](https://www.gao.gov/assets/gao-14-730.pdf#page=45)
 
 ## September 24
 
-Other parts of the marketplace still had a launch date. On September 24 the agency’s security chief raised a different concern. The contractor had been testing pieces of the system without seeing how all the safeguards worked together. [HHS inspector general · 2016](https://www.oversight.gov/sites/default/files/documents/reports/2017-09/oei-06-14-00350.pdf#page=37) · [GAO · 2014](https://www.gao.gov/assets/gao-14-730.pdf#page=45)
+The other parts of the marketplace still had an October 1 launch date. A week before it, the agency’s security chief called attention to a question none of the separate tests could settle. How would the safeguards work when the pieces ran together? [HHS inspector general · 2016](https://www.oversight.gov/sites/default/files/documents/reports/2017-09/oei-06-14-00350.pdf#page=37) · [GAO · 2014](https://www.gao.gov/assets/gao-14-730.pdf#page=45)
 
 This time the decision went to the head of the agency, Marilyn Tavenner. On September 27 she signed a six-month approval requiring more testing and continuous monitoring. Tavenner later told senators why the approval was temporary. As the software changed, “we knew we would have to do continuous security testing.” [HHS inspector general · 2016](https://www.oversight.gov/sites/default/files/documents/reports/2017-09/oei-06-14-00350.pdf#page=37) · [Tavenner · November 2013](https://www.govinfo.gov/content/pkg/CHRG-113shrg21630/html/CHRG-113shrg21630.htm)
 
 ## After the launch
 
-The approval called for a full assessment within 60 to 90 days of October 1. In December, assessors tested eligibility and enrollment. Two other parts, plan management and financial management, were still under development and outside that test. [GAO · 2014](https://www.gao.gov/assets/gao-14-730.pdf#page=45)
+The temporary approval called for a full assessment within 60 to 90 days of October 1. In December, assessors tested eligibility and enrollment. Plan management and financial management were both still under development. The assessors left them out. [GAO · 2014](https://www.gao.gov/assets/gao-14-730.pdf#page=45)
 
-On March 12, 2014, the chief information officer signed a one-year approval. That month’s application tests covered eligibility, enrollment and plan management. They left out the operating systems and network equipment. [HHS inspector general · 2016](https://www.oversight.gov/sites/default/files/documents/reports/2017-09/oei-06-14-00350.pdf#page=37) · [GAO · 2014](https://www.gao.gov/assets/gao-14-730.pdf#page=45)
+By March 2014 the application tests included plan management as well. They still left out the operating systems and network equipment underneath the applications. On March 12 the chief information officer signed a one-year approval. [HHS inspector general · 2016](https://www.oversight.gov/sites/default/files/documents/reports/2017-09/oei-06-14-00350.pdf#page=37) · [GAO · 2014](https://www.gao.gov/assets/gao-14-730.pdf#page=45)
 
 By the end of the first enrollment period, 5.4 million people had selected a plan through the federal marketplace. The site had moved from a launch deadline to a live service for millions while the scope of its security assessment was still changing. [HHS inspector general · 2016](https://www.oversight.gov/sites/default/files/documents/reports/2017-09/oei-06-14-00350.pdf#page=37)
 

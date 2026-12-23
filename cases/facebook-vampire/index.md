@@ -4,25 +4,27 @@ Facebook / Incident response / Exercise organizers / 2012
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/facebook-vampire/)
 
-Around 9:30 one morning in April 2012, a security employee at Facebook found a laptop behind a cabinet. It was plugged in and connected to the corporate network. Facebook hadn’t issued it. [Threatpost · Discovery](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=a%20Facebook%20security%20employee%20found%20a%20laptop)
+At about 9:30 on April 11, 2012, a Facebook security employee found a laptop behind a filing cabinet. It was plugged into the wall and connected to the corporate network. Facebook hadn’t issued it. [Threatpost · Discovery](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=a%20Facebook%20security%20employee%20found%20a%20laptop)
 
-Investigators saw the laptop calling out to a server on the internet. When they checked the firewall logs, they found other computers on the corporate network talking to the same server. [Threatpost · Discovery](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=a%20Facebook%20security%20employee%20found%20a%20laptop)
+Chad Greene, who managed Facebook’s emergency response team, recalled the first concern. Was someone using the laptop to connect an outside network to Facebook’s? The investigators found it talking to a server on the internet. The firewall logs showed other computers inside Facebook talking to the same server. [Threatpost · Discovery](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=a%20Facebook%20security%20employee%20found%20a%20laptop)
 
-By 11:30, investigators knew that some of the responders’ own computers had been compromised. “One of those laptops was mine,” recalled Chad Greene, who managed Facebook’s computer emergency response team. The team’s log searches kept failing. Greene said someone on the server was stopping them. [Greene · Response](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=One%20of%20those%20laptops%20was%20mine)
+By 11:30 the investigators knew the intruders had administrator access. Some of the computers they’d compromised belonged to the responders themselves. “One of those laptops was mine,” Greene recalled. Even the team’s log searches kept failing. Someone on the server was stopping them. [Greene · Response](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=One%20of%20those%20laptops%20was%20mine)
 
-Hours after the laptop was disconnected, an email arrived claiming to be from a group Facebook had publicly identified earlier that year. The sender wanted a retraction. One of the attached screenshots showed the system Facebook used to put new code into production. [Ars Technica · Email](https://arstechnica.com/information-technology/2013/02/at-facebook-zero-day-exploits-backdoor-code-bring-war-games-drill-to-life/#:~:text=a%20few%20hours%20after%20the%20laptop%20was%20disconnected) · [Threatpost · Demands](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=The%20email%20contained%20several%20screenshots)
+Hours after the laptop was disconnected, the team received a demand for a retraction from someone claiming to represent a group Facebook had publicly identified. An attached screenshot showed the system Facebook used to put code into production. Responders checked their personal email and bank accounts. By the next day they’d decided to rebuild the domain that managed employee accounts. [Ars Technica · Email](https://arstechnica.com/information-technology/2013/02/at-facebook-zero-day-exploits-backdoor-code-bring-war-games-drill-to-life/#:~:text=a%20few%20hours%20after%20the%20laptop%20was%20disconnected) · [Threatpost · Demands](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=The%20email%20contained%20several%20screenshots)
 
-Some responders checked their personal email and bank accounts. At work they had to decide which systems to shut down. Ryan McGeehan, Facebook’s incident response director, recalled that by the next day the team had decided to rebuild the domain that managed corporate accounts. [Threatpost · Demands](https://threatpost.com/how-facebook-prepared-be-hacked-030813/77602/#:~:text=The%20email%20contained%20several%20screenshots) · [McGeehan · Vampire](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=We%20had%20a%20third%20party%20contracted%20Red%20Team)
+That morning Ryan McGeehan, Facebook’s incident response director, told the room he’d helped stage the intrusion. The organizers called it Project Vampire. Several defenders came up to him afterwards. How could it be a drill? They’d found real malware they’d never seen before. [McGeehan · Debrief](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Next%20morning%2C%20we%20broke%20the%20news)
 
-That morning McGeehan and the other organizers told the room that the incident was an exercise. They called it Project Vampire. McGeehan himself had helped plant the laptop. The organizers had guided an outside red team to administrator access so they could see how their colleagues would cope with losing control of the network. [McGeehan · Vampire](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=We%20had%20a%20third%20party%20contracted%20Red%20Team) · [Ars Technica · Vacation](https://arstechnica.com/information-technology/2013/02/at-facebook-zero-day-exploits-backdoor-code-bring-war-games-drill-to-life/#:~:text=The%20organizers%20made%20an%20exception) · [McGeehan · Debrief](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Next%20morning%2C%20we%20broke%20the%20news)
-
-Several defenders still had a question for McGeehan. How could this be a drill when they’d found malware they’d never seen before? He told them the organizers had commissioned it for the occasion. [McGeehan · Debrief](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Next%20morning%2C%20we%20broke%20the%20news)
+The organizers had commissioned it. They’d also helped an outside red team gain administrator access. They wanted the defenders to face the question of how much of Facebook they’d have to rebuild if the intruders already had that much control. [McGeehan · Vampire](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=We%20had%20a%20third%20party%20contracted%20Red%20Team) · [McGeehan · Debrief](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Next%20morning%2C%20we%20broke%20the%20news)
 
 One employee had found out much earlier. He’d said he would have to cancel the vacation he was due to start the following week. McGeehan took him aside, told him it was a drill and asked him to keep it to himself. [Ars Technica · Vacation](https://arstechnica.com/information-technology/2013/02/at-facebook-zero-day-exploits-backdoor-code-bring-war-games-drill-to-life/#:~:text=The%20organizers%20made%20an%20exception)
 
-The organizers had also set a limit for the rest of the room. McGeehan said the strain of believing the incident was real was so great that they would let a drill like this run for at most 24 hours before telling everyone. [McGeehan · Time limit](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Vampire%20was%20high%20panic)
+McGeehan recalled having to calm panicked employees while the team debated which production systems to shut down. A day, he wrote later, was as long as he was willing to let people believe the emergency was real. [McGeehan · Vampire](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=We%20had%20a%20third%20party%20contracted%20Red%20Team) · [McGeehan · Time limit](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Vampire%20was%20high%20panic)
 
-In later exercises, McGeehan gave the whole team a two-month window in which to expect an incident. A month before that window opened, he saw people digging out old tools and training together. Everyone wanted to be the one who spotted the red team. [McGeehan · Advance notice](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=In%20later%20exercises%2C%20we%20announced)
+For later exercises, McGeehan and his colleagues gave the defenders advance notice. They named a two-month window in which the red team would turn up. [McGeehan · Advance notice](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=In%20later%20exercises%2C%20we%20announced)
+
+In his account McGeehan compares incident responders to athletes. An athlete knows when the next match is. An incident responder has to be ready every day of the year. Now the team had a particular opponent to train for. [McGeehan · Training](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Observe%20that%20professional%20athletes%20compete)
+
+In the month before the window opened, people dug out old tools and trained together. McGeehan remembered how badly each of them wanted to be the one who caught the red team. [McGeehan · Preparation](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=For%20the%20month%20leading%20up)
 
 ## Decisions in this case
 
@@ -99,6 +101,14 @@ At GitLab, the organizers asked one colleague to wait before answering a message
 - McGeehan · The Box · [Red Teams](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=To%20symbolize%20this%2C%20we%20gave%20responders%20a%20wooden%20box)
 
   Under “The Box”, McGeehan describes the sealed clues, their intended purpose and the responders’ reaction in a later exercise.
+
+- McGeehan · Training · [Red Teams](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=Observe%20that%20professional%20athletes%20compete)
+
+  McGeehan draws a comparison with the time athletes spend in training.
+
+- McGeehan · Preparation · [Red Teams](https://medium.com/starting-up-security/red-teams-6faa8d95f602#:~:text=For%20the%20month%20leading%20up)
+
+  What responders did during the month preceding a later exercise.
 
 ---
 

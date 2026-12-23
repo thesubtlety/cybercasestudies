@@ -8,17 +8,17 @@ In 2020 Ohio used temporary staff to answer calls about pandemic unemployment be
 
 Ohio’s unemployment agency reviewed one worker’s activity from his first day, June 22, 2020, until the staffing company let him go on September 5. The agency found changes to 13 claims that released $36,803 in benefits. [Ohio · Investigation](https://dam.assets.ohio.gov/image/upload/watchdog.ohio.gov/Investigations/2024/2023-CA00011/2023-CA00011.pdf#page=11)
 
-The investigators could see more than a change in the balance. The history showed previously denied payments becoming payable after issues on the claims were cleared. With a record of each decision, they could compare the dates of those changes with the dates on the staffing company’s books. [Ohio · Investigation](https://dam.assets.ohio.gov/image/upload/watchdog.ohio.gov/Investigations/2024/2023-CA00011/2023-CA00011.pdf#page=11)
+For each claim the system kept a history. Investigators could see when someone cleared an issue, turning a previously denied payment into one the agency would pay. They could also follow that history past the date the staffing company stopped paying the worker. [Ohio · Investigation](https://dam.assets.ohio.gov/image/upload/watchdog.ohio.gov/Investigations/2024/2023-CA00011/2023-CA00011.pdf#page=11)
 
-The agency shared its review with state and federal investigators. The benefits system kept an audit trail for each claim. Investigators found that the worker’s login still functioned after September 5. The last unauthorized login they identified was on December 10. [Ohio · Investigation](https://dam.assets.ohio.gov/image/upload/watchdog.ohio.gov/Investigations/2024/2023-CA00011/2023-CA00011.pdf#page=11)
+The agency shared its findings with state and federal investigators. His login still worked after September 5. The last unauthorized login investigators identified came on December 10. [Ohio · Investigation](https://dam.assets.ohio.gov/image/upload/watchdog.ohio.gov/Investigations/2024/2023-CA00011/2023-CA00011.pdf#page=11)
 
 ## The interview
 
 In an April 2023 interview with the Ohio State Highway Patrol, the former worker admitted using the system after his job ended. He described four claims he had fabricated. The records covered many more. [Ohio · Investigation](https://dam.assets.ohio.gov/image/upload/watchdog.ohio.gov/Investigations/2024/2023-CA00011/2023-CA00011.pdf#page=11)
 
-Investigators compared the changes with communications and payments. They attributed another 435 claims to the period after his departure. Those claims released $6,827,460. [Ohio · Investigation](https://dam.assets.ohio.gov/image/upload/watchdog.ohio.gov/Investigations/2024/2023-CA00011/2023-CA00011.pdf#page=11)
+The investigators matched changes in the benefits system to communications and payments. They attributed 435 claims to the period after the worker left, including the four he described. Together those claims released $6,827,460. [Ohio · Investigation](https://dam.assets.ohio.gov/image/upload/watchdog.ohio.gov/Investigations/2024/2023-CA00011/2023-CA00011.pdf#page=11)
 
-The investigators drew a further distinction. For 285 of the claims after he left, they could document the changes and the money released but found no evidence that he personally benefited. [Ohio · Investigation](https://dam.assets.ohio.gov/image/upload/watchdog.ohio.gov/Investigations/2024/2023-CA00011/2023-CA00011.pdf#page=11)
+Being able to identify who changed a claim was one thing. Following the money was harder. For 285 of the claims, worth more than $3.8 million, investigators could document the changes he made but found no evidence that he personally benefited. [Ohio · Investigation](https://dam.assets.ohio.gov/image/upload/watchdog.ohio.gov/Investigations/2024/2023-CA00011/2023-CA00011.pdf#page=11)
 
 In April 2026, Ohio’s inspector general reported that the former worker had pleaded guilty to engaging in a pattern of corrupt activity. The office published the two payment totals side by side, split at his last day. [Ohio · 2026 update](https://dam.assets.ohio.gov/image/upload/watchdog.ohio.gov/Newsroom/2026/2023-CA00011press.pdf)
 

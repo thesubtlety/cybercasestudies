@@ -8,17 +8,17 @@ When OpenAI ships a Mac app, it signs the software so the computer can recognize
 
 On March 31, 2026, a job that helped sign OpenAI’s Mac apps downloaded and ran a compromised version of a software library called Axios. The job had access to a certificate that identified OpenAI as the publisher of those apps. [OpenAI · April 10](https://openai.com/index/axios-developer-tool-compromise/)
 
-After checking when the certificate became available to the job, OpenAI thought it unlikely that the intruder had taken it. The team replaced it anyway and shipped newly signed apps. [OpenAI · April 10](https://openai.com/index/axios-developer-tool-compromise/)
+Finding Axios and the certificate in the same job left a question about timing. The certificate became available partway through the job. OpenAI compared that timing with when the compromised software ran and judged it unlikely that the certificate had been taken. It replaced the certificate anyway and shipped newly signed apps. [OpenAI · April 10](https://openai.com/index/axios-developer-tool-compromise/)
 
 OpenAI also sped up a change to how its computers installed software. One setting made them wait before accepting a newly published package. The change was still rolling out on May 11 when another project, TanStack, distributed compromised packages. [OpenAI · May 13, amended](https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack/) · [TanStack · May 11–15](https://tanstack.com/blog/npm-supply-chain-compromise-postmortem)
 
-Two employee devices were affected. OpenAI said both “did not have the updated configurations” that it believed would have prevented the download. [OpenAI · May 13, amended](https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack/)
+OpenAI found two affected employee devices. At that point the rollout had reached some machines. The two that mattered “did not have the updated configurations” that OpenAI believed would have prevented the download. [OpenAI · May 13, amended](https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack/)
 
 The intruder had taken a limited set of credentials from internal code repositories the employees could reach. OpenAI ended the affected sessions, replaced credentials and temporarily restricted software releases. [OpenAI · May 13, amended](https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack/)
 
 Once again the team had to account for the certificates it used to sign its software. It found no evidence of unauthorized changes to published apps. It began replacing signing certificates as a precaution. For Mac users, that meant another app update. An amendment to the notice extended the deadline to June 26. [OpenAI · May 13, amended](https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack/)
 
-OpenAI had already blocked new notarizations with the previous certificate. That stopped the old certificate from being used to have another app approved for distribution. People who still had an older copy on their Mac had time to move to a newly signed version. [OpenAI · May 13, amended](https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack/)
+For someone still using an older copy of the app, the deadline governed how long they had to move to a newly signed version. The deadline for putting another app through Apple’s approval process with the old certificate had already passed. OpenAI had blocked new notarizations. [OpenAI · May 13, amended](https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack/)
 
 ## Decisions in this case
 

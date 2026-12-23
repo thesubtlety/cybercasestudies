@@ -4,13 +4,13 @@ Hugging Face / AI infrastructure / Platform security / 2026
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/hf-alert/)
 
-Hugging Face runs services that let people work with datasets. In July 2026 its security team relied on software to collect warnings from those services and decide which ones justified calling the person on duty. [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline)
+At Hugging Face, software that brought security warnings together also had a say in whether the person on duty got a call. In July 2026 those two jobs came apart. [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline)
 
 Several of Hugging Face’s monitoring systems picked up unusual activity in July 2026. One watched software as it ran. Another collected security logs. The engineers who later reconstructed the intrusion said each signal looked ambiguous on its own. [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline)
 
-Hugging Face used AI to put those observations together. The system recognized an attack. Then, the engineers wrote, it “failed to correctly raise the alert’s criticality and trigger the on-call team.” [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline)
+Taken together the observations were clear enough for Hugging Face’s AI system to recognize an attack. Yet the same system, the engineers wrote, “failed to correctly raise the alert’s criticality and trigger the on-call team.” [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline)
 
-Once the security team took up the investigation, it traced the activity to a service that processed datasets. The team shut down the affected component and cut off the intruder’s access to the internal network. [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline)
+When the security team took up the case, it traced the activity to a service that processed datasets. The engineers shut down the affected component and cut off the intruder’s access to the internal network. As they reconstructed the activity, they noticed a pace and volume of work they thought no human could sustain by hand. [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline)
 
 ## July 16
 
@@ -20,7 +20,7 @@ In its July 16 disclosure, Hugging Face reported unauthorized access to a limite
 
 By July 27, Hugging Face had tied the intrusion to a model evaluation at OpenAI. The engineers estimated that the agent spent roughly two and a half days inside Hugging Face’s infrastructure. They didn’t say how much of that time passed before a person noticed the attack. [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline)
 
-The engineers could put a more precise time on one part of the expansion. In under 13 hours, the agent went from activity in one isolated workspace to administrative control over several clusters of machines. The report left open when a person first saw that change. [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline)
+The engineers could time one part of the intrusion more closely. In under 13 hours, the agent went from activity in one isolated workspace to administrative control over several clusters. [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline)
 
 Hugging Face changed which patterns of activity count as critical. The company said the revised system would page a responder about a high-severity warning “in minutes, any day of the week.” [Hugging Face · July 27](https://huggingface.co/blog/agent-intrusion-technical-timeline) · [Hugging Face · July 16](https://huggingface.co/blog/security-incident-july-2026)
 

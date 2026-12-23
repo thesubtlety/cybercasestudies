@@ -12,15 +12,15 @@ Kinsta applied emergency firewall rules across its hosting platform and disabled
 
 ## October 21 · The first update
 
-The first update reached Kinsta. Engineers tested it and began installing it at 15:54. They started each batch as it became available. By 17:45 they had updated tens of thousands of containers, the environments that ran individual sites. [Kinsta · October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
+The engineers tested the first update and began installing it at 15:54. Instead of waiting for a complete set of fixes, they started each batch as it arrived. By 17:45 they had updated tens of thousands of containers. [Kinsta · October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
 
-Some customers still used older versions of PHP that its developers had stopped updating. A separate supplier, Freexian, adapted the fixes for those versions. By 22:28 Kinsta was rolling out another batch. [Kinsta · October 29](https://kinsta.com/blog/php2shell-patch-rollout/) · [Freexian · October 22](https://www.freexian.com/blog/php2shell-updates/)
+Checking the PHP version number on a customer’s site wouldn’t always tell the support team whether the fix had arrived. Some sites ran releases the PHP team no longer maintained. A separate supplier, Freexian, could put the correction into an older package without giving it the version number of the new one. By 22:28 Kinsta was rolling out another batch. [Kinsta · October 29](https://kinsta.com/blog/php2shell-patch-rollout/) · [Freexian · October 22](https://www.freexian.com/blog/php2shell-updates/)
 
 At 04:31, about half a percent of the containers still needed attention. That left 1,888 installations for the team to work through. [Kinsta · October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
 
 ## October 22 · 08:26 UTC
 
-Kinsta marked the incident resolved. Its timeline recorded “100% protection coverage.” That figure included the protection provided by the temporary measures alongside the updates. [Kinsta · October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
+Kinsta closed the incident with “100% protection coverage.” A container could qualify for that count because temporary protections covered it while work on the installation continued. The team was counting something different from the number of completed upgrades. [Kinsta · October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
 
 The firewall rules and the change to how PHP handled uploads stayed in place. Engineers kept checking individual installations after closure. Kinsta said its checks turned up no evidence of a successful break-in. [Kinsta · October 29](https://kinsta.com/blog/php2shell-patch-rollout/)
 

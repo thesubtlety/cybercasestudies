@@ -4,19 +4,19 @@ Lain, Kostiainen & Čapkun / Workforce security / Field researchers / 2019–202
 
 [Cybersecurity Casebook](https://www.thesubtlety.com/cybercasestudies/cases/workplace-phishing/)
 
-At a company taking part in a 15-month study, employees could flag suspicious mail for review. A report gave the security team an email to examine. It could also tell them that someone might already need help. [Lain et al. · Study design](https://arxiv.org/pdf/2112.07498#page=4) · [Lain et al. · Reporting results](https://arxiv.org/pdf/2112.07498#page=11)
+At one company the button for reporting suspicious mail gave employees a box to tick. Had they already opened the link or attachment? The answer could tell security staff whether the person sending them a message might also need help. [Lain et al. · Study design](https://arxiv.org/pdf/2112.07498#page=4) · [Lain et al. · Reporting results](https://arxiv.org/pdf/2112.07498#page=11)
 
-Employees could tick a box to say they’d already opened the link or attachment. Researchers sent simulated phishing emails to 14,733 people at the company. They could compare those reports with what employees actually did. [Lain et al. · Study design](https://arxiv.org/pdf/2112.07498#page=4) · [Lain et al. · Reporting results](https://arxiv.org/pdf/2112.07498#page=11)
+For 15 months, researchers sent simulated phishing emails to 14,733 people there. They could compare what people told the security team with a record of what they’d done before they reported the message. [Lain et al. · Study design](https://arxiv.org/pdf/2112.07498#page=4) · [Lain et al. · Reporting results](https://arxiv.org/pdf/2112.07498#page=11)
 
 Some employees went as far as entering credentials. Among those who took a risky action and saw no training page giving away the simulation, 6% reported the message immediately. [Lain et al. · Reporting results](https://arxiv.org/pdf/2112.07498#page=11)
 
-Almost everyone in that small group ticked the box. And there was a surprise in the other direction. In 13% of all the reports about simulated messages, employees said they’d opened a link or attachment when the researchers’ records showed they hadn’t. [Lain et al. · Reporting results](https://arxiv.org/pdf/2112.07498#page=11)
+Of the few who reported right away, nearly everyone ticked the box. The researchers also found a discrepancy in the other direction. In 13% of all reports about simulated mail, employees said they’d opened a link or attachment when the researchers’ records showed they hadn’t. [Lain et al. · Reporting results](https://arxiv.org/pdf/2112.07498#page=11)
 
 Reporting also changed how the message was examined. A second filter could afford slower checks such as following links. The researchers said it was set to be more aggressive than the one deciding which mail should get through to everyone’s inbox. [Lain et al. · Study design](https://arxiv.org/pdf/2112.07498#page=4)
 
-Looking across the reports of simulated messages, the researchers found that on average one in ten arrived within five minutes of delivery. By 15 minutes, one in five had arrived. [Lain et al. · Reporting results](https://arxiv.org/pdf/2112.07498#page=11)
+On average, a tenth of the reports about a simulated message arrived within five minutes of delivery and a fifth within fifteen minutes. Each of those reports gave the second filter a chance to examine mail that had made it past the first. [Lain et al. · Reporting results](https://arxiv.org/pdf/2112.07498#page=11)
 
-A separate team at UC San Diego Health varied the messages it sent. With some, only one or two people in a hundred clicked. With others, more than thirty in a hundred did. [UC San Diego Health study · IEEE S&P 2025](https://www.sysnet.ucsd.edu/~voelker/pubs/phishtrain-oakland25.pdf#page=2)
+How much did the particular email matter? In a separate study at UC San Diego Health, the team varied the messages it sent. With some, only one or two people in a hundred clicked. With others, more than thirty in a hundred did. [UC San Diego Health study · IEEE S&P 2025](https://www.sysnet.ucsd.edu/~voelker/pubs/phishtrain-oakland25.pdf#page=2)
 
 ## Read alongside
 
